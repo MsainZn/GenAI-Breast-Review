@@ -1,5 +1,5 @@
 pair,rho,weight_perturbation_p2.5,weight_perturbation_p97.5,share_same_sign_weights,bootstrap_p2.5,bootstrap_p97.5,share_same_sign_bootstrap
-Data availability vs Technical maturity,0.62,0.57,0.72,1.0,0.16,0.89,0.994
-Technical maturity vs Clinical validation,0.76,0.57,0.82,1.0,0.25,0.87,0.999
-Grounding & faithfulness vs Workflow integration,0.82,0.56,0.88,1.0,0.18,0.89,0.996
-Patient-centeredness vs Data availability,-0.58,-0.62,-0.5,1.0,-0.8,-0.14,0.994
+Data availability vs Technical maturity,0.61,0.52,0.78,1.0,0.25,0.86,0.9995
+Technical maturity vs Clinical validation,0.52,-0.12,0.72,0.9464,0.03,0.79,0.9802
+Grounding & faithfulness vs Workflow integration,0.32,0.06,0.49,0.9933,-0.09,0.75,0.941
+Patient-centeredness vs Data availability,-0.57,-0.67,-0.53,1.0,-0.82,-0.12,0.9939

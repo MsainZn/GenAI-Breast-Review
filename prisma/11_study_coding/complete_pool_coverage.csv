@@ -1,0 +1,22 @@
+cohort,measure,count,denominator,proportion,record_count
+Included 209,Phase: Preoperative,142.0,209.0,0.6794258373205742,209
+Included 209,Phase: Operative,24.0,209.0,0.11483253588516747,209
+Included 209,Phase: Postoperative,43.0,209.0,0.20574162679425836,209
+Full pool 426,Phase: Preoperative,315.0,426.0,0.7394366197183099,426
+Full pool 426,Phase: Operative,40.0,426.0,0.09389671361502347,426
+Full pool 426,Phase: Postoperative,71.0,426.0,0.16666666666666666,426
+Included: generative only,Phase: Preoperative,97.0,148.0,0.6554054054054054,148
+Included: generative only,Phase: Operative,19.0,148.0,0.12837837837837837,148
+Included: generative only,Phase: Postoperative,32.0,148.0,0.21621621621621623,148
+Full pool: generative only,Phase: Preoperative,209.0,301.0,0.6943521594684385,301
+Full pool: generative only,Phase: Operative,33.0,301.0,0.10963455149501661,301
+Full pool: generative only,Phase: Postoperative,59.0,301.0,0.19601328903654486,301
+Included: generative plus masks,Phase: Preoperative,102.0,156.0,0.6538461538461539,156
+Included: generative plus masks,Phase: Operative,21.0,156.0,0.1346153846153846,156
+Included: generative plus masks,Phase: Postoperative,33.0,156.0,0.21153846153846154,156
+Full pool: generative plus masks,Phase: Preoperative,231.0,328.0,0.7042682926829268,328
+Full pool: generative plus masks,Phase: Operative,37.0,328.0,0.11280487804878049,328
+Full pool: generative plus masks,Phase: Postoperative,60.0,328.0,0.18292682926829268,328
+Full pool: overlap-family weighted,Phase: Preoperative,310.5,420.0,0.7392857142857143,426
+Full pool: overlap-family weighted,Phase: Operative,39.5,420.0,0.09404761904761905,426
+Full pool: overlap-family weighted,Phase: Postoperative,70.0,420.0,0.16666666666666666,426

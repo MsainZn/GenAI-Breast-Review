@@ -1,225 +1,485 @@
 title,path_to_fulltext
-Synergistic perception: Fusing expert knowledge and foundation models for semi-supervised mammogram segmentation,1-s2.0-S1746809425011449-main.pdf
-Automating the Observer OPTION-5 measure of shared decision making: Assessing validity by comparing large language models to human ratings,1-s2.0-S0738399125007293-main.pdf
-LLMs for Question-Answer and Synthetic Data Generation and Evaluation,978-3-031-98284-2_2.pdf
-Enhancing Medical Image Analysis: A Pipeline Combining Synthetic Image Generation and Super-Resolution,978-3-031-99568-2_10.pdf
-Multimodal histopathologic models stratify hormone receptor-positive early breast cancer,s41467-025-57283-x.pdf
-PM2: A new prompting multi-modal model paradigm for few-shot medical image classification,1-s2.0-S0169260725004596-main.pdf
-"Exploring the use of large language models for classification, clinical interpretation, and treatment recommendation in breast tumor patient records",s41598-025-16999-y.pdf
-MedCLIP-SAMv2: Towards universal text-driven medical image segmentation,1-s2.0-S1361841525002968-main.pdf
-Can machine translation match human expertise? Quantifying the performance of large language models in the translation of patient-reported outcome measures (PROMs),s41687-025-00926-w.pdf
-LLM-powered breast cancer staging from PET/CT reports: a comparative performance study,1-s2.0-S1386505625002709-main.pdf
-Implementing a chatbot to promote hereditary breast & ovarian cancer genetic screening in women’s health: identifying barriers and facilitators to screening adoption,s12889-025-23488-4.pdf
-Large language model trained on clinical oncology data predicts cancer progression,s41746-025-01780-2.pdf
-A genotype-to-drug diffusion model for generation of tailored anti-cancer small molecules,s41467-025-60763-9.pdf
-Integrating intratumor-peritumor implicit correlation and deep semantic features for ultrasound breast cancer diagnosis,1-s2.0-S1746809425005282-main.pdf
-Iterative refinement and goal articulation to optimize large language models for clinical information extraction,s41746-025-01686-z.pdf
-Building a unified model for drug synergy analysis powered by large language models,s41467-025-59822-y.pdf
-Predicting Nottingham grade in breast cancer digital pathology using a foundation model,s13058-025-02019-4.pdf
-A clinical benchmark of public self-supervised pathology foundation models,s41467-025-58796-1.pdf
-Bootstrapping BI-RADS classification using large language models and transformers in breast magnetic resonance imaging reports,42492_2025_Article_189.pdf
-SAM2Med3D: Leveraging video foundation models for 3D breast MRI segmentation,1-s2.0-S0097849325001827-main.pdf
-Ultrasound report generation with fuzzy knowledge and multi-modal large language model,1-s2.0-S0957417425021748-main.pdf
-End-to-end breast cancer radiotherapy planning via LMMs with consistency embedding,1-s2.0-S1361841525001938-main.pdf
-Large language models enable tumor-type classification and localization of cancers of unknown primary from genomic data,1-s2.0-S2666379125004057-main.pdf
-Generative Artificial Intelligence (AI) to Uncover Insights From Breast Cancer Patients’ Perceptions to Mindfulness-Based Stress Reduction (MBSR) Interventions,generative_artificial_intelligence__ai__to_uncover.8.pdf
-Agentic RAG-Driven Multi-Omics Analysis for PI3K/AKT Pathway Deregulation in Precision Medicine,algorithms-18-00545-v2.pdf
-Evaluating the Concordance Between ChatGPT and Multidisciplinary Teams in Breast Cancer Treatment Planning: A Study from Bosnia and Herzegovina,jcm-14-06460.pdf
-Transformer-Based HER2 Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model,diagnostics-15-02131.pdf
-Evaluating Large Language Models for imaging modality selection: Potential to reduce unnecessary contrast agent use and radiation exposure,1-s2.0-S0899707125001731-main.pdf
-Artificial Intelligence Language Models to Translate Professional Radiology Mammography Reports Into Plain Language – Impact on Interpretability and Perception by Patients,1-s2.0-S1076633225005434-main.pdf
-Appropriateness of acute breast symptom recommendations provided by ChatGPT,1-s2.0-S0899707125001494-main.pdf
-"Classifying the clinical significance of common breast pain symptoms using a large language model, ChatGPT (GPT-4)",1-s2.0-S0899707125001251-main.pdf
-Improved Osteoporosis Prediction in Breast Cancer Patients Using a Novel Semi-Foundational Model,10278_2024_Article_1337.pdf
-Assessing the Accuracy and Readability of Large Language Model Guidance for Patients on Breast Cancer Surgery Preparation and Recovery,jcm-14-05411.pdf
-Ionic Cell Microscopy: A new modality for visualizing cells using microfluidic impedance cytometry and generative artificial intelligence,1-s2.0-S2590137025000469-main.pdf
-Suitability of ChatGPT as a Source of Patient Information for Screening Mammography,10.1177_15248399241285060.pdf
-Using Open-Source Large Language Models to Identify Access to Germline Genetic Testing in Veterans with Breast Cancer from Unstructured Text,cci-9-e2400263.pdf
-A visual–omics foundation model to bridge histopathology with spatial transcriptomics,s41592-025-02707-1.pdf
-Patient-Centered Research Through Artificial Intelligence to Identify Priorities in Cancer Care,jamaoncology_kim_2025_oi_250011_1749251717.65472.pdf
-Improving polygenic prediction from whole-genome sequencing data by leveraging predicted epigenomic features,pnas.202419202.pdf
-Scientific hypothesis generation by large language models: Laboratory validation in breast cancer treatment,rsif.2024.0674.pdf
-MammoVLM: A generative large vision–language model for mammography-related diagnostic assistance,1-s2.0-S1566253525000715-main.pdf
-Large language models in breast cancer reconstruction: A framework for patient-specific recovery and predictive insights,1-s2.0-S2472630325000433-main.pdf
-Enhancing radiomics features via a large language model for classifying benign and malignant breast tumors in mammography,1-s2.0-S0169260725001828-main.pdf
-A segment anything model-guided and match-based semi-supervised segmentation framework for medical imaging,MP-52-4513.pdf
-A Study on Breast Cancer Patient Care Using Chatbot and Video Education for Radiation Therapy: A Randomized Controlled Trial,1-s2.0-S0360301624037325-main.pdf
-Artificial Intelligence as a Potential Tool for Predicting Surgical Margin Status in Early Breast Cancer Using Mammographic Specimen Images,diagnostics-15-01276.pdf
-Benchmarking pathology foundation models: Adaptation strategies and scenarios,1-s2.0-S0010482525003828-main.pdf
-Assessing the predictive accuracy of ChatGPT-based image analysis in forecasting long-term scar characteristics from 3-month assessments – A pilot study,1-s2.0-S174868152500186X-main.pdf
-"Enhancing patient education in breast surgery: artificial intelligence-powered guidance for mastopexy, augmentation, reduction, and reconstruction",tbcr-06-12.pdf
-Leveraging Guideline-Based Clinical Decision Support Systems with Large Language Models: A Case Study with Breast Cancer,a-2528-4299.pdf
-When multiple instance learning meets foundation models: Advancing histological whole slide image analysis,1-s2.0-S1361841525000040-main.pdf
-Performance of Artificial Intelligence Chatbots in Answering Clinical Questions on Japanese Practical Guidelines for Implant-based Breast Reconstruction,s00266-024-04515-y.pdf
-"BIO25-024: Real-Time Clinical Trial Data Library in Non-Small Cell Lung (NSCLC), Prostate (PC), and Breast Cancer (BC) to Support Informed Treatment Decisions: Now a Reality With a Fine-Tuned Large Language Model (LLM)",
-Evaluating text and visual diagnostic capabilities of large language models on questions related to the Breast Imaging Reporting and Data System Atlas 5th edition,DiagnIntervRadiol-31-2-111.pdf
-Tissue concepts: Supervised foundation models in computational pathology,1-s2.0-S0010482524017062-main.pdf
-Large Language Models as Decision-Making Tools in Oncology: Comparing Artificial Intelligence Suggestions and Expert Recommendations,cci-9-e2400230.pdf
-A vision–language foundation model for precision oncology,s41586-024-08378-w.pdf
-The Potential of Gemini and GPTs for Structured Report Generation based on Free-Text 18F-FDG PET/CT Breast Cancer Reports,1-s2.0-S1076633224006159-main.pdf
-Simulation training in mammography with AI-generated images: a multireader study,s00330-024-11005-x.pdf
-Accelerating breast MRI acquisition with generative AI models,s00330-024-10853-x.pdf
-Exploring Patient Data Requirements in Training Effective AI Models for MRI-Based Breast Cancer Classification,978-3-031-77789-9_8.pdf
-Breast Cancer Molecular Subtyping from H&E Whole Slide Images Using Foundation Models and Transformers,978-3-031-77789-9_16.pdf
-Multimodal Breast MRI Language-Image Pretraining (MLIP): An Exploration of a Breast MRI Foundation Model,978-3-031-77789-9_5.pdf
-Multi-modal Longitudinal Representation Learning for Predicting Neoadjuvant Therapy Response in Breast Cancer Treatment,Multi-Modal_Longitudinal_Representation_Learning_for_Predicting_Neoadjuvant_Therapy_Response_in_Breast_Cancer_Treatment.pdf
-Patient2Trial: From patient to participant in clinical trials using large language models,1-s2.0-S2352914825000036-main.pdf
-TuneVLSeg: Prompt Tuning Benchmark for Vision-Language Segmentation Models,978-981-96-0908-6_3.pdf
-Frozen Large-Scale Pretrained Vision-Language Models are the Effective Foundational Backbone for Multimodal Breast Cancer Prediction,Frozen_Large-Scale_Pretrained_Vision-Language_Models_are_the_Effective_Foundational_Backbone_for_Multimodal_Breast_Cancer_Prediction.pdf
-Combining Segment Anything Model with Domain-Specific Knowledge for Semi-Supervised Learning in Medical Image Segmentation,978-981-97-8496-7_24.pdf
-Generative Artificial Intelligence Approaches for Synthesizing High-Fidelity Breast Thermal Images,978-3-031-76584-1_4.pdf
-Out-of-distribution detection in digital pathology: Do foundation models bring the end to reconstruction-based approaches?,1-s2.0-S0010482524014124-main.pdf
-Multi-Organ Foundation Model for Universal Ultrasound Image Segmentation With Task Prompt and Anatomical Prior,Multi-Organ_Foundation_Model_for_Universal_Ultrasound_Image_Segmentation_With_Task_Prompt_and_Anatomical_Prior.pdf
-Generative artificial intelligence as a source of breast cancer information for patients: Proceed with caution,Cancer - 2024 - Park - Generative artificial intelligence as a source of breast cancer information for patients Proceed.pdf
-"Bridging Technology and Pretest Genetic Services: Quantitative Study of Chatbot Interaction Patterns, User Characteristics, and Genetic Testing Decisions",jmir-2025-1-e73391.pdf
-Pathological Complete Response Classification on HER2-Positive Breast Cancer Patients with Double-View Graph Contrastive Learning,s41598-025-99496-6.pdf
-Interpreting BI-RADS-Free Breast MRI Reports Using a Large Language Model: Automated BI-RADS Classification From Narrative Reports Using ChatGPT,1-s2.0-S1076633225007962-main.pdf
-Evaluating a Chatbot as a Companion for Patients With Breast Cancer: Collaborative Pilot Study,cancer-2025-1-e68426.pdf
-Grounding DINO-US-SAM: Text-Prompted Multi-Organ Segmentation in Ultrasound with LoRA-Tuned Vision–Language Models,Grounding_DINO-US-SAM_Text-Prompted_Multiorgan_Segmentation_in_Ultrasound_With_LoRA-Tuned_VisionLanguage_Models.pdf
-"Natural language processing for local, regional, and distant breast cancer relapse identification in pathology reports",s10549-025-07801-8.pdf
-Structured Report Generation for Breast Cancer Imaging Based on Large Language Modeling: A Comparative Analysis of GPT-4 and DeepSeek,1-s2.0-S1076633225007159-main.pdf
-Hybrid framework for automated generation of mammography radiology reports,1-s2.0-S200103702500282X-main.pdf
-"Reducing Global Breast Cancer Mortality with Early, Low-Cost Diagnosis Using Generative AI and Hybrid DL Architecture",Reducing_Global_Breast_Cancer_Mortality_with_Early_Low-Cost_Diagnosis_Using_Generative_AI_and_Hybrid_DL_Architecture.pdf
-Parallel Multimodal Language Model: Enhanced Breast Nodule Diagnosis through Parallel Multimodal Representations and Large Language Models,Advanced Intelligent Systems - 2025 - Zheng - Parallel Multimodal Language Model Enhanced Breast Nodule Diagnosis through.pdf
-Fusion of Vision and Text Features for Breast Cancer Classification Using a Few-Shot Approach,Fusion_of_Vision_and_Text_Features_for_Breast_Cancer_Classification_Using_a_Few-Shot_Approach.pdf
-Lesion-Aware Generative Artificial Intelligence for Virtual Contrast-Enhanced Mammography in Breast Cancer,Lesion-Aware_Generative_Artificial_Intelligence_fo.pdf
-Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography,2506.13964v1.pdf
-Out-of-Distribution Detection in Point-of-Care Ultrasound Breast Imaging Using Variational Autoencoders,978-3-031-95911-0_9.pdf
-Breast-CRAG: A Breast Cancer Large Language Model Leveraging Retrieval-Augmented Generation,978-3-031-95841-0_19.pdf
-Do They Really Know? Evaluating Large Language Models’ Ability to Reference and Cite Oncology Guidelines,978-3-031-95841-0_6.pdf
-Comparative analysis of convolutional neural networks and transformer architectures for breast cancer histopathological image classification,fmed-12-1606336.pdf
-Using a Large Language Model for Breast Imaging Reporting and Data System Classification and Malignancy Prediction to Enhance Breast Ultrasound Diagnosis: Retrospective Study,medinform-2025-1-e70924.pdf
-MedFocusCLIP : Improving few shot classification in medical datasets using pixel wise attention,2501.03839v1.pdf
-Enhancing Biomedical Image Segmentation with Fine-Tuned Segment Anything Model,978-3-031-90194-2_28.pdf
-Large Language Models as a Consulting Hotline for Patients With Breast Cancer and Specialists in China: Cross-Sectional Questionnaire Study,medinform-2025-1-e66429.pdf
-Visual Prompting and Adaptation of Vision Language Models for Tumor Classification in Breast Ultrasound,Visual_Prompting_and_Adaptation_of_Vision_Language_Models_for_Tumor_Classification_in_Breast_Ultrasound.pdf
-Multi-Distribution Mammogram Classification: Leveraging Clip for Enhanced Generalization Across Diverse Datasets,Multi-Distribution_Mammogram_Classification_Leveraging_Clip_for_Enhanced_Generalization_Across_Diverse_Datasets.pdf
-Deep Learning-Based Cosmetic Evaluation of Breast Cancer Conservative Treatment,Deep_Learning-Based_Cosmetic_Evaluation_of_Breast_Cancer_Conservative_Treatment.pdf
-Few-shot medical image classification with simple shape and texture text descriptors using vision-language models,o10734.pdf
-Development of a GPT-4–Powered Virtual Simulated Patient and Communication Training Platform for Medical Students to Practice Discussing Abnormal Mammogram Results With Patients: Multiphase Study,formative_v9i1e65670.pdf
-Enhancing Physician-Patient Communication in Oncology Using GPT-4 Through Simplified Radiology Reports: Multicenter Quantitative Study,jmir-2025-1-e63786.pdf
-Utility-based Analysis of Statistical Approaches and Deep Learning Models for Synthetic Data Generation With Focus on Correlation Structures: Algorithm Development and Validation,ai-2025-1-e65729.pdf
-Aligning knowledge concepts to whole slide images for precise histopathology image analysis,s41746-024-01411-2.pdf
-ChatGPT’s Agreement with the Recommendations from the 18th St. Gallen International Consensus Conference on the Treatment of Early Breast Cancer,cancers-16-04163.pdf
-Evaluation of the integration of retrieval-augmented generation in large language model for breast cancer nursing care responses,s41598-024-81052-3.pdf
-In-context learning enables multimodal large language models to classify cancer pathology images,s41467-024-51465-9.pdf
-Probing clarity: AI-generated simplified breast imaging reports for enhanced patient comprehension powered by ChatGPT-4o,s41747-024-00526-1.pdf
-"TECRR: a benchmark dataset of radiological reports for BI-RADS classification with machine learning, deep learning, and large language model baselines",s12911-024-02717-7.pdf
-LLM-driven multimodal target volume contouring in radiation oncology,s41467-024-53387-y.pdf
-ChatGPT for improving postoperative instructions in multiple fields of plastic surgery,1-s2.0-S174868152400531X-main.pdf
-Validation of large language models for detecting pathologic complete response in breast cancer using population-based pathology reports,s12911-024-02677-y.pdf
-BURExtract-Llama: An LLM for Clinical Concept Extraction in Breast Ultrasound Reports,3688868.3689200.pdf
-A pathology foundation model for cancer diagnosis and prognosis prediction,s41586-024-07894-z.pdf
-"Proof-of-concept study of a small language model chatbot for breast cancer decision support – a transparent, source-controlled, explainable and data-secure approach",s00432-024-05964-3.pdf
-FuseLinker: Leveraging LLM's pre-trained text embeddings and domain knowledge to enhance GNN-based link prediction on biomedical knowledge graphs,1-s2.0-S1532046424001485-main.pdf
-A comparative study of large language model-based zero-shot inference and task-specific supervised classification of breast cancer pathology reports,ocae146.pdf
-Constructing a Large Language Model to Generate Impressions from Findings in Radiology Reports,zhang-et-al-2024-constructing-a-large-language-model-to-generate-impressions-from-findings-in-radiology-reports.pdf
-Comparing Patient Perception and Physician's Records: Generative AI Performance Evaluation,SHTI-316-SHTI240503.pdf
-Automated Extraction of Patient-Centered Outcomes After Breast Cancer Treatment: An Open-Source Large Language Model–Based Toolkit,nihms-2024965.pdf
-Utility and Comparative Performance of Current Artificial Intelligence Large Language Models as Postoperative Medical Support Chatbots in Aesthetic Surgery,sjae025.pdf
-Evaluating Large Language Model (LLM) Performance on Established Breast Classification Systems,diagnostics-14-01491.pdf
-Enhancing Medical Imaging Segmentation with GB-SAM: A Novel Approach to Tissue Segmentation Using Granular Box Prompts,cancers-16-02391-v2.pdf
-Latent Diffusion Models with Image-Derived Annotations for Enhanced AI-Assisted Cancer Diagnosis in Histopathology,diagnostics-14-01442-v2.pdf
-Evolution of publicly available large language models for complex decision-making in breast cancer care,404_2024_Article_7565.pdf
-The Application of Large Language Models for Radiologic Decision Making,1-s2.0-S1546144024000565.pdf
-Enhanced AI for Science using Diffusion-based Generative AI - A Case Study on Ultrasound Computing Tomography,3649476.3660360.pdf
-Chat-ePRO: Development and pilot study of an electronic patient-reported outcomes system based on ChatGPT,1-s2.0-S1532046424000698-main.pdf
-"Evaluation of large language models in breast cancer clinical scenarios: a comparative analysis based on ChatGPT-3.5, ChatGPT-4.0, and Claude2",js9-110-1941.pdf
-Extracting Structure Information from Narrative Medical Reports based on LLMs,Extracting_Structure_Information_from_Narrative_Medical_Reports_based_on_LLMs.pdf
-MedGen: An Explainable Multi-Agent Architecture for Clinical Decision Support through Multisource Knowledge Fusion,MedGen_An_Explainable_Multi-Agent_Architecture_for_Clinical_Decision_Support_through_Multisource_Knowledge_Fusion.pdf
-"PICOAS: A clinical knowledge linking model for delivering up-to-date, interrelated, and personalized decision support",PICOAS_a_clinical_knowledge_linking_model_for_delivering_up-to-date_interrelated_and_personalized_decision_support.pdf
-Accelerating Complex Disease Treatment Through Network Medicine and GenAI: A Case Study on Drug Repurposing for Breast Cancer,Accelerating_Complex_Disease_Treatment_Through_Network_Medicine_and_GenAI_A_Case_Study_on_Drug_Repurposing_for_Breast_Cancer.pdf
-Reinforcement Explainability of ChatGPT Prompts by Embedding Breast Cancer Self-Screening Rules into AI Responses,Reinforcement_Explainability_of_ChatGPT_Prompts_by_Embedding_Breast_Cancer_Self-Screening_Rules_into_AI_Responses.pdf
-LlamaMTS: Optimizing Metastasis Detection with Llama Instruction Tuning and BERT-Based Ensemble in Italian Clinical Reports,2024.clinicalnlp-1.13.pdf
-Automated Identification of Breast Cancer Relapse in Computed Tomography Reports Using Natural Language Processing,cci-8-e2400107.pdf
-Overview of the 2024 Shared Task on Chemotherapy Treatment Timeline Extraction,2024.clinicalnlp-1.53.pdf
-Deep Learning Based Discovery of New Breast Cancer Stages: StyleGAN3 and Swin Transformer Approach,Deep_Learning_Based_Discovery_of_New_Breast_Cancer_Stages_StyleGAN3_and_Swin_Transformer_Approach.pdf
-Evaluating the Accuracy of Large Language Model (ChatGPT) in Providing Information on Metastatic Breast Cancer,apb-14-499.pdf
-Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography,978-3-031-72390-2_59.pdf
-MedCLIP-SAM: Bridging Text and Image Towards Universal Medical Image Segmentation,978-3-031-72390-2_60.pdf
-Ontology extension by online clustering with large language model agents,fdata-07-1463543.pdf
-Assessing the performance of large language models (LLMs) in answering medical questions regarding breast cancer in the Chinese context,10.1177_20552076241284771.pdf
-Automatic detection of contextual laterality in Mammography Reports using Large Language Models,Automatic_detection_of_contextual_laterality_in_Mammography_Reports_using_Large_Language_Models.pdf
-SEETrials: Leveraging large language models for safety and efficacy extraction in oncology clinical trials,1-s2.0-S2352914824001461-main.pdf
-Breast Cancer Detection Using Transfer Learning with DCGAN for dataset imbalance,Breast_Cancer_Detection_Using_Transfer_Learning_with_DCGAN_for_dataset_imbalance.pdf
-InVERGe: Intelligent Visual Encoder for Bridging Modalities in Report Generation,InVERGe_Intelligent_Visual_Encoder_for_Bridging_Modalities_in_Report_Generation.pdf
-Unlocking The Potential Of Vision-Language Models For Mammography Analysis,Unlocking_The_Potential_Of_Vision-Language_Models_For_Mammography_Analysis.pdf
-Diffusion Model for Mammography Anomaly Detection,Diffusion_Model_for_Mammography_Anomaly_Detection.pdf
-Mammographic Breast Composition Classification Using Swin Transformer Network,SM3646.pdf
-Clinical Utility of Breast Ultrasound Images Synthesized by a Generative Adversarial Network,medicina-60-00014-v2.pdf
-Mammo-SAM: Adapting Foundation Segment Anything Model for Automatic Breast Mass Segmentation in Whole Mammograms,978-3-031-45673-2_18.pdf
-Segmentation of Ultrasound Images Using Customized Finetuning Strategies Based on Foundation Model,Segmentation_of_Ultrasound_Images_Using_Customized_Finetuning_Strategies_Based_on_Foundation_Model.pdf
-Cross Prompting Consistency with Segment Anything Model for Semi-supervised Medical Image Segmentation,978-3-031-72120-5_16.pdf
-Exposing Vulnerabilities in Clinical LLMs Through Data Poisoning Attacks: Case Study in Breast Cancer,nihpp-2024.03.20.24304627v1.pdf
-Enhancing Cancer Detection with Fine-Tuned Large Language Models: A Comparative Study on Low-Rank Adaptation,Enhancing_Cancer_Detection_with_Fine-Tuned_Large_Language_Models_A_Comparative_Study_on_Low-Rank_Adaptation.pdf
-Generating High-quality Synthetic Mammogram Images Using Denoising Diffusion Probabilistic Models: A Novel Approach for Augmenting Deep Learning Datasets,Generating_High-quality_Synthetic_Mammogram_Images_Using_Denoising_Diffusion_Probabilistic_Models_a_Novel_Approach_for_Augmenting_Deep_Learning_Datasets.pdf
-Challenging ChatGPT 3.5 in Senology—An Assessment of Concordance with Breast Cancer Tumor Board Decision Making,jpm-13-01502.pdf
-The Rise of AI Language Pathologists: Exploring Two-level Prompt Learning for Few-shot Weakly-supervised Whole Slide Image Classification,2305.17891v2.pdf
-Enhancing Breast Cancer Diagnosis Through Segmentation-Driven Generative Adversarial Networks for Synthetic Mammogram Generation,Enhancing_Breast_Cancer_Diagnosis_Through_Segmentation-Driven_Generative_Adversarial_Networks_for_Synthetic_Mammogram_Generation.pdf
-Developing prompts from large language model for extracting clinical information from pathology and ultrasound reports in breast cancer,roj-2023-00633.pdf
-SAM Driven Robust Breast Lesion Segmentation via Adversarial Prompt Engineering,SAM_Driven_Robust_Breast_Lesion_Segmentation_via_Adversarial_Prompt_Engineering.pdf
-AMVLM: Alignment-Multiplicity Aware Vision-Language Model for Semi-Supervised Medical Image Segmentation,AMVLM_Alignment-Multiplicity_Aware_Vision-Language_Model_for_Semi-Supervised_Medical_Image_Segmentation.pdf
-CytoFM: The First Cytology Foundation Model,Ivezic_CytoFM_The_first_cytology_foundation_model_CVPRW_2025_paper.pdf
-Sam-Driven Weakly Supervised Nodule Segmentation with Uncertainty-Aware Cross Teaching,Sam-Driven_Weakly_Supervised_Nodule_Segmentation_with_Uncertainty-Aware_Cross_Teaching.pdf
-Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-supervised Medical Image Segmentation,Konwer_Enhancing_SAM_with_Efficient_Prompting_and_Preference_Optimization_for_Semi-supervised_CVPR_2025_paper.pdf
-Clip-Medfake: Synthetic Data Augmentation With AI-Generated Content for Improved Medical Image Classification,Clip-Medfake_Synthetic_Data_Augmentation_With_AI-Generated_Content_for_Improved_Medical_Image_Classification.pdf
-Benchmarking Supervised and Self-Supervised Learning Methods in A Large Ultrasound Muti-task Images Dataset,Benchmarking_Supervised_and_Self-Supervised_Learning_Methods_in_a_Large_Ultrasound_Muti-Task_Images_Dataset.pdf
-D-Cube: Exploiting Hyper-Features of Diffusion Model for Robust Medical Classification,D-Cube_Exploiting_Hyper-Features_of_Diffusion_Model_for_Robust_Medical_Classification.pdf
-FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification,Guo_FOCUS_Knowledge-enhanced_Adaptive_Visual_Compression_for_Few-shot_Whole_Slide_Image_CVPR_2025_paper.pdf
-Bridging Domains in Melanoma Diagnostics: Predicting BRAF Mutations and Sentinel Lymph Node Positivity with Attention-Based Models in Histological Images,Bridging_Domains_in_Melanoma_Diagnostics_Predicting_BRAF_Mutations_and_Sentinel_Lymph_Node_Positivity_with_Attention-Based_Models_in_Histological_Images.pdf
-Generative AI impact on protein stability prediction in breast cancer genes,2024.06.03.597089v1.full.pdf
-Assessment of Appearance-related Questions About Breast Reconstruction Generated by Chat Generative Pre-trained Transformer,gox-13-e6625.pdf
-Knowledge-driven AI-generated data for accurate and interpretable breast ultrasound diagnoses,2407.16634v1.pdf
-Mitigating annotation shift in cancer classification using single-image generative models,2405.19754v1.pdf
-Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules,2510.01480v1.pdf
-Unsupervised Generative Approach for Anomaly Detection to Enhance the Quality of Unseen Medical Datasets,Zhang_Unsupervised_Generative_Approach_for_Anomaly_Detection_to_Enhance_the_Quality_WACVW_2025_paper.pdf
-EPG-GAN: edge-guided progressive growing generative adversarial network for mammogram synthesis,aimat20250007.pdf
-MAMBO: High-Resolution Generative Approach for Mammography Images,2506.08677v3.pdf
-GEMDiff: a diffusion workflow bridges between normal and tumor gene expression states: a breast cancer case study,bbaf093.pdf
-Federated Breast Cancer Detection Enhanced by Synthetic Ultrasound Image Augmentation,2506.23334v2.pdf
-Generating a potent inhibitor against MCF7 breast cancer cell through artificial intelligence based virtual screening and molecular docking studies,IJBB353-auth-corr.pdf
-Sharing generative models instead of private data: a simulation study on mammography patch classification,2203.04961v2.pdf
-"Exploratory multi-cohort, multi-reader study on the clinical utility of a deep learning model for transforming cryosectioned to formalin-fixed, paraffin-embedded (FFPE) images in breast lesion diagnosis",s13058-025-02064-z.pdf
-A machine and human reader study on AI diagnosis model safety under attacks of adversarial images,s41467-021-27577-x.pdf
-Physician Assessment of ChatGPT and Bing Answers to American Cancer Society’s Questions to Ask About Your Cancer,nihms-1931594.pdf
-AI assisted method for efficiently generating breast ultrasound screening reports,2107.13431v2.pdf
-Augmented Intelligence for Multimodal Virtual Biopsy in Breast Cancer Using Generative Artificial Intelligence,1-s2.0-S153204642500200X-main.pdf
-G2L:From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Knowledge Distillation,2510.11176v3.pdf
-A Versatile Foundation Model for AI-enabled Mammogram Interpretation,2509.20271v1.pdf
-Toward a robust lesion detection model in breast DCE-MRI: adapting foundation models to high-risk women,2509.02710v1.pdf
-Towards interpretable prediction of recurrence risk in breast cancer using pathology foundation models,s41746-025-02334-2.pdf
-Towards Affordable Tumor Segmentation and Visualization for 3D Breast MRI Using SAM2,978-3-032-05559-0_9.pdf
-Mammo-SAE: Interpreting Breast Cancer Concept Learning with Sparse Autoencoders,978-3-032-05559-0_2.pdf
-Are Vision Foundation Models Ready for Out-of-the-Box Medical Image Registration?,978-3-032-05559-0_11.pdf
-Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation,2506.21444v2.pdf
-Adapting Vision-Language Foundation Model for Next Generation Medical Ultrasound Image Analysis,2506.08849v3.pdf
-Bias and Generalizability of Foundation Models across Datasets in Breast Mammography,978-3-032-05185-1_3.pdf
-MedForge: Building Medical Foundation Models Like Open Source Software Development,2502.16055v1.pdf
-MGPATH: Vision-Language Model with Multi-Granular Prompt Learning for Few-Shot WSI Classification,4842_MGPATH_A_Vision_Language_.pdf
-"ECTIL: Label-efficient Computational Tumour Infiltrating Lymphocyte (TIL) assessment in breast cancer: Multicentre validation in 2,340 patients with breast cancer",PIIS2589750025001037.pdf
-MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis,2501.13277v1.pdf
-A Foundational Generative Model for Breast Ultrasound Image Analysis,2501.06869v1.pdf
-Multi-modal AI for comprehensive breast cancer prognostication,2410.21256v2.pdf
-EP-SAM: Weakly Supervised Histopathology Segmentation via Enhanced Prompt with Segment Anything,2410.13621v4.pdf
-"Ultrasound-based detection and malignancy prediction of breast lesions eligible for biopsy: A multi-center clinical-scenario study using nomograms, large language models, and radiologist evaluation",2509.00946v1.pdf
-Is ChatGPT-5 Ready for Mammogram VQA?,2508.11628v1.pdf
-Benchmarking Open-Source Large Language Models on Healthcare Text Classification Tasks,s41467-025-56989-2.pdf
-Expertise Is What We Want,2502.20335v1.pdf
-Leveraging large language models for structured information extraction from pathology reports,1-s2.0-S2153353925001075-main.pdf
-Developing an Artificial Intelligence Tool for Personalized Breast Cancer Treatment Plans based on the NCCN Guidelines,2502.15698v1.pdf
-Exploring Large Language Models for Specialist-level Oncology Care,2411.03395v1.pdf
-RadioRAG: Online Retrieval-augmented Generation for Radiology Question Answering,2407.15621v3.pdf
-A Large Language Model Pipeline for Breast Cancer Oncology,2406.06455v2.pdf
-A comparative study of zero-shot inference with large language models and supervised modeling in breast cancer pathology classification,nihpp-rs3914899v1.pdf
-Breast Ultrasound Report Generation using LangChain,1-s2.0-S089561112500206X-main.pdf
-CORAL: Expert-Curated medical Oncology Reports to Advance Language Model Inference,nihms-2055376.pdf
-GLAM: Geometry-Guided Local Alignment for Multi-View VLP in Mammography,2509.10344v1.pdf
-UltraAD: Fine-Grained Ultrasound Anomaly Classification via Few-Shot CLIP Adaptation,1250_paper.pdf
-Few-Shot Learning from Gigapixel Images via Hierarchical Vision-Language Alignment and Modeling,417_Few_Shot_Learning_from_Gig.pdf
-ImmunoFOMO: Are Language Models missing what oncologists see?,2506.11478v1.pdf
-Knowledge-guided Contextual Gene Set Analysis Using Large Language Models,nihpp-2506.04303v1.pdf
-LIDDIA: Language-based Intelligent Drug Discovery Agent,nihms-2117844.pdf
-Understanding Breast Cancer Survival: Using Causality and Language Models on Multi-omics Data,2305.18410v1.pdf
-A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records,1-s2.0-S2001037023002933-main.pdf
-Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning,2501.09294v1.pdf
-Mammo-CLIP: Leveraging Contrastive Language-Image Pre-training (CLIP) for Enhanced Breast Cancer Diagnosis with Multi-view Mammography,2404.15946v1.pdf
+Synergistic perception: Fusing expert knowledge and foundation models for semi-supervised mammogram segmentation,https://doi.org/10.1016/j.bspc.2025.108633
+Automating the Observer OPTION-5 measure of shared decision making: Assessing validity by comparing large language models to human ratings,https://doi.org/10.1016/j.pec.2025.109362
+LLMs for Question-Answer and Synthetic Data Generation and Evaluation,https://doi.org/10.1007/978-3-031-98284-2_2
+Enhancing Medical Image Analysis: A Pipeline Combining Synthetic Image Generation and Super-Resolution,https://doi.org/10.1007/978-3-031-99568-2_10
+Multimodal histopathologic models stratify hormone receptor-positive early breast cancer,https://doi.org/10.1038/s41467-025-57283-x
+"A preliminary investigation into the potential, pitfalls, and limitations of large language models for mammography interpretation",https://doi.org/10.1007/s12672-025-02005-4
+"Evaluating large language models for surgical chart review of second stage implant-based breast reconstruction: a comparative analysis of manual review, GPT-3.5 Turbo, and GPT-4 Turbo",https://doi.org/10.1007/s00238-025-02274-w
+Benchmarking LLM chatbots’ oncological knowledge with the Turkish Society of Medical Oncology’s annual board examination questions,https://doi.org/10.1186/s12885-025-13596-0
+PM2: A new prompting multi-modal model paradigm for few-shot medical image classification,https://doi.org/10.1016/j.cmpb.2025.109042
+Pancancer outcome prediction via a unified weakly supervised deep learning model,https://doi.org/10.1038/s41392-025-02374-w
+"Exploring the use of large language models for classification, clinical interpretation, and treatment recommendation in breast tumor patient records",https://doi.org/10.1038/s41598-025-16999-y
+MedCLIP-SAMv2: Towards universal text-driven medical image segmentation,https://doi.org/10.1016/j.media.2025.103749
+Can machine translation match human expertise? Quantifying the performance of large language models in the translation of patient-reported outcome measures (PROMs),https://doi.org/10.1186/s41687-025-00926-w
+LLM-powered breast cancer staging from PET/CT reports: a comparative performance study,https://doi.org/10.1016/j.ijmedinf.2025.106053
+Large language model trained on clinical oncology data predicts cancer progression,https://doi.org/10.1038/s41746-025-01780-2
+A genotype-to-drug diffusion model for generation of tailored anti-cancer small molecules,https://doi.org/10.1038/s41467-025-60763-9
+Integrating intratumor-peritumor implicit correlation and deep semantic features for ultrasound breast cancer diagnosis,https://doi.org/10.1016/j.bspc.2025.108017
+Iterative refinement and goal articulation to optimize large language models for clinical information extraction,https://doi.org/10.1038/s41746-025-01686-z
+Building a unified model for drug synergy analysis powered by large language models,https://doi.org/10.1038/s41467-025-59822-y
+Predicting Nottingham grade in breast cancer digital pathology using a foundation model,https://doi.org/10.1186/s13058-025-02019-4
+A clinical benchmark of public self-supervised pathology foundation models,https://doi.org/10.1038/s41467-025-58796-1
+Bootstrapping BI-RADS classification using large language models and transformers in breast magnetic resonance imaging reports,https://doi.org/10.1186/s42492-025-00189-8
+Using Generative AI to Extract Structured Information from Free Text Pathology Reports,https://doi.org/10.1007/s10916-025-02167-2
+SAM2Med3D: Leveraging video foundation models for 3D breast MRI segmentation,https://doi.org/10.1016/j.cag.2025.104341
+Ultrasound report generation with fuzzy knowledge and multi-modal large language model,https://doi.org/10.1016/j.eswa.2025.128555
+When does ChatGPT refer someone to a plastic surgeon?,https://doi.org/10.1016/j.bjps.2025.07.038
+End-to-end breast cancer radiotherapy planning via LMMs with consistency embedding,https://doi.org/10.1016/j.media.2025.103646
+Large language models enable tumor-type classification and localization of cancers of unknown primary from genomic data,https://doi.org/10.1016/j.xcrm.2025.102332
+Generative Artificial Intelligence (AI) to Uncover Insights From Breast Cancer Patients’ Perceptions to Mindfulness-Based Stress Reduction (MBSR) Interventions,https://doi.org/10.1097/HNP.0000000000000677
+GPT for medical entity recognition in Spanish,https://doi.org/10.1007/s11042-024-19209-5
+Agentic RAG-Driven Multi-Omics Analysis for PI3K/AKT Pathway Deregulation in Precision Medicine,https://doi.org/10.3390/a18090545
+Evaluating the Concordance Between ChatGPT and Multidisciplinary Teams in Breast Cancer Treatment Planning: A Study from Bosnia and Herzegovina,https://doi.org/10.3390/jcm14186460
+Transformer-Based HER2 Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model,https://doi.org/10.3390/diagnostics15172131
+Evaluating Large Language Models for imaging modality selection: Potential to reduce unnecessary contrast agent use and radiation exposure,
+Artificial Intelligence Language Models to Translate Professional Radiology Mammography Reports Into Plain Language – Impact on Interpretability and Perception by Patients,https://doi.org/10.1016/j.acra.2025.05.065
+Appropriateness of acute breast symptom recommendations provided by ChatGPT,https://doi.org/10.1016/j.clinimag.2025.110549
+"Classifying the clinical significance of common breast pain symptoms using a large language model, ChatGPT (GPT-4)",https://doi.org/10.1016/j.clinimag.2025.110525
+"Assessing the quality of Japanese online breast cancer treatment information using large language models: a comparison of ChatGPT, Claude, and expert evaluations",https://doi.org/10.1007/s12282-025-01719-1
+"Can ""ChatGPT Prompt Formula"" Support Patients with Breast Cancer in Information Needs Inquery?",https://doi.org/10.3233/SHTI251355
+Assessing the Accuracy and Readability of Large Language Model Guidance for Patients on Breast Cancer Surgery Preparation and Recovery,https://doi.org/10.3390/jcm14155411
+Multimodal deep learning for enhanced breast cancer diagnosis on sonography,https://doi.org/10.1016/j.compbiomed.2025.110466
+Ionic Cell Microscopy: A new modality for visualizing cells using microfluidic impedance cytometry and generative artificial intelligence,https://doi.org/10.1016/j.biosx.2025.100619
+Suitability of ChatGPT as a Source of Patient Information for Screening Mammography,https://doi.org/10.1177/15248399241285060
+Using Open-Source Large Language Models to Identify Access to Germline Genetic Testing in Veterans with Breast Cancer from Unstructured Text,https://doi.org/10.1200/CCI-24-00263
+A visual–omics foundation model to bridge histopathology with spatial transcriptomics,https://doi.org/10.1038/s41592-025-02707-1
+Evaluating Large Language Model's accuracy in current procedural terminology coding given operative note templates across various plastic surgery sub-specialties,https://doi.org/10.1016/j.bjps.2025.04.025
+Patient-Centered Research Through Artificial Intelligence to Identify Priorities in Cancer Care,https://doi.org/10.1001/jamaoncol.2025.0694
+Improving polygenic prediction from whole-genome sequencing data by leveraging predicted epigenomic features,https://doi.org/10.1073/pnas.2419202122
+Scientific hypothesis generation by large language models: Laboratory validation in breast cancer treatment,https://doi.org/10.1098/rsif.2024.0674
+MammoVLM: A generative large vision–language model for mammography-related diagnostic assistance,https://doi.org/10.1016/j.inffus.2025.102998
+Open-Source Hybrid Large Language Model Integrated System for Extraction of Breast Cancer Treatment Pathway From Free-Text Clinical Notes,https://doi.org/10.1200/CCI-25-00002
+Evaluating Google Gemini's AI generated responses to questions after breast reconstruction,https://doi.org/10.1016/j.bjps.2025.04.021
+Large language models in breast cancer reconstruction: A framework for patient-specific recovery and predictive insights,https://doi.org/10.1016/j.slast.2025.100285
+Enhancing radiomics features via a large language model for classifying benign and malignant breast tumors in mammography,https://doi.org/10.1016/j.cmpb.2025.108765
+A segment anything model-guided and match-based semi-supervised segmentation framework for medical imaging,
+"AI Chatbot for Cancer Patient Support: Development and Evaluation Using Llama 3.1, Mistral 7B, and PHI 3B",https://doi.org/10.3233/SHTI250494
+CfMethylPre: Deep transfer learning enhances cancer detection based on circulating cell-free DNA methylation profiling,https://doi.org/10.1093/bib/bbaf303
+Artificial Intelligence as a Potential Tool for Predicting Surgical Margin Status in Early Breast Cancer Using Mammographic Specimen Images,https://doi.org/10.3390/diagnostics15101276
+Benchmarking pathology foundation models: Adaptation strategies and scenarios,https://doi.org/10.1016/j.compbiomed.2025.110031
+Assessing the predictive accuracy of ChatGPT-based image analysis in forecasting long-term scar characteristics from 3-month assessments – A pilot study,https://doi.org/10.1016/j.bjps.2025.03.021
+"Enhancing patient education in breast surgery: artificial intelligence-powered guidance for mastopexy, augmentation, reduction, and reconstruction",https://doi.org/10.21037/tbcr-24-67
+Leveraging Guideline-Based Clinical Decision Support Systems with Large Language Models: A Case Study with Breast Cancer,https://doi.org/10.1055/a-2528-4299
+MISTIC: a novel approach for metastasis classification in Italian electronic health records using transformers,https://doi.org/10.1186/s12911-025-02994-w
+When multiple instance learning meets foundation models: Advancing histological whole slide image analysis,https://doi.org/10.1016/j.media.2025.103456
+Performance of Artificial Intelligence Chatbots in Answering Clinical Questions on Japanese Practical Guidelines for Implant-based Breast Reconstruction,https://doi.org/10.1007/s00266-024-04515-y
+Bridging Gaps in Cancer Care: Utilizing Large Language Models for Accessible Dietary Recommendations,https://doi.org/10.3390/nu17071176
+Evaluating text and visual diagnostic capabilities of large language models on questions related to the Breast Imaging Reporting and Data System Atlas 5th edition,https://doi.org/10.4274/dir.2024.242876
+Tissue concepts: Supervised foundation models in computational pathology,https://doi.org/10.1016/j.compbiomed.2024.109621
+Large Language Models as Decision-Making Tools in Oncology: Comparing Artificial Intelligence Suggestions and Expert Recommendations,https://doi.org/10.1200/CCI-24-00230
+NSSC: a neuro-symbolic AI system for enhancing accuracy of named entity recognition and linking from oncologic clinical notes,https://doi.org/10.1007/s11517-024-03227-4
+A vision–language foundation model for precision oncology,https://doi.org/10.1038/s41586-024-08378-w
+The Potential of Gemini and GPTs for Structured Report Generation based on Free-Text 18F-FDG PET/CT Breast Cancer Reports,https://doi.org/10.1016/j.acra.2024.08.052
+Simulation training in mammography with AI-generated images: a multireader study,https://doi.org/10.1007/s00330-024-11005-x
+Accelerating breast MRI acquisition with generative AI models,https://doi.org/10.1007/s00330-024-10853-x
+Exploring Patient Data Requirements in Training Effective AI Models for MRI-Based Breast Cancer Classification,https://doi.org/10.1007/978-3-031-77789-9_8
+Breast Cancer Molecular Subtyping from H&E Whole Slide Images Using Foundation Models and Transformers,https://doi.org/10.1007/978-3-031-77789-9_16
+Multimodal Breast MRI Language-Image Pretraining (MLIP): An Exploration of a Breast MRI Foundation Model,https://doi.org/10.1007/978-3-031-77789-9_5
+Multi-modal Longitudinal Representation Learning for Predicting Neoadjuvant Therapy Response in Breast Cancer Treatment,https://doi.org/10.1109/JBHI.2025.3540574
+Advancing breast cancer detection in ultrasound images using a novel hybrid ensemble deep learning model,https://doi.org/10.1016/j.ibmed.2025.100222
+Patient2Trial: From patient to participant in clinical trials using large language models,https://doi.org/10.1016/j.imu.2025.101615
+TuneVLSeg: Prompt Tuning Benchmark for Vision-Language Segmentation Models,https://doi.org/10.1007/978-981-96-0908-6_3
+Frozen Large-Scale Pretrained Vision-Language Models are the Effective Foundational Backbone for Multimodal Breast Cancer Prediction,https://doi.org/10.1109/JBHI.2024.3507638
+Evaluation of a Task-Specific Self-Supervised Learning Framework in Digital Pathology Relative to Transfer Learning Approaches and Existing Foundation Models,https://doi.org/10.1016/j.modpat.2024.100636
+Combining Segment Anything Model with Domain-Specific Knowledge for Semi-Supervised Learning in Medical Image Segmentation,https://doi.org/10.1007/978-981-97-8496-7_24
+Generative Artificial Intelligence Approaches for Synthesizing High-Fidelity Breast Thermal Images,
+Out-of-distribution detection in digital pathology: Do foundation models bring the end to reconstruction-based approaches?,https://doi.org/10.1016/j.compbiomed.2024.109327
+Can ChatGPT generate surgical multiple-choice questions comparable to those written by a surgeon?,https://doi.org/10.1080/08998280.2024.2418752
+Multi-Organ Foundation Model for Universal Ultrasound Image Segmentation With Task Prompt and Anatomical Prior,https://doi.org/10.1109/TMI.2024.3472672
+Generative artificial intelligence as a source of breast cancer information for patients: Proceed with caution,https://doi.org/10.1002/cncr.35521
+Pathological Complete Response Classification on HER2-Positive Breast Cancer Patients with Double-View Graph Contrastive Learning,https://doi.org/10.1145/3721201.3725439
+Interpreting BI-RADS-Free Breast MRI Reports Using a Large Language Model: Automated BI-RADS Classification From Narrative Reports Using ChatGPT,
+Evaluating a Chatbot as a Companion for Patients With Breast Cancer: Collaborative Pilot Study,https://doi.org/10.2196/68426
+Grounding DINO-US-SAM: Text-Prompted Multi-Organ Segmentation in Ultrasound with LoRA-Tuned Vision–Language Models,
+"Natural language processing for local, regional, and distant breast cancer relapse identification in pathology reports",https://doi.org/10.1007/s10549-025-07801-8
+Structured Report Generation for Breast Cancer Imaging Based on Large Language Modeling: A Comparative Analysis of GPT-4 and DeepSeek,https://doi.org/10.1016/j.acra.2025.07.046
+Evaluation of the Diagnostic Accuracy of Two AI Models for Analyzing Mammographic Images,https://doi.org/10.17770/etr2025vol2.8572
+Hybrid framework for automated generation of mammography radiology reports,https://doi.org/10.1016/j.csbj.2025.07.018
+The Use of ChatGPT-4.0 to Simplify Breast Pathology Reports: A Study on Readability and Accuracy,https://doi.org/10.1245/s10434-025-17860-2
+"Reducing Global Breast Cancer Mortality with Early, Low-Cost Diagnosis Using Generative AI and Hybrid DL Architecture",https://doi.org/10.1109/CAI64502.2025.00089
+Parallel Multimodal Language Model: Enhanced Breast Nodule Diagnosis through Parallel Multimodal Representations and Large Language Models,https://doi.org/10.1002/aisy.202500085
+Application of GANs for Augmentation of the Mammography Repository,https://doi.org/10.13053/CyS-29-2-5664
+Fusion of Vision and Text Features for Breast Cancer Classification Using a Few-Shot Approach,https://doi.org/10.1109/CBMS65348.2025.00066
+Lesion-Aware Generative Artificial Intelligence for Virtual Contrast-Enhanced Mammography in Breast Cancer,https://doi.org/10.1109/CBMS65348.2025.00039
+Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography,https://doi.org/10.1109/CBMS65348.2025.00132
+Out-of-Distribution Detection in Point-of-Care Ultrasound Breast Imaging Using Variational Autoencoders,https://doi.org/10.1007/978-3-031-95911-0_9
+Breast-CRAG: A Breast Cancer Large Language Model Leveraging Retrieval-Augmented Generation,https://doi.org/10.1007/978-3-031-95841-0_19
+Do They Really Know? Evaluating Large Language Models’ Ability to Reference and Cite Oncology Guidelines,https://doi.org/10.1007/978-3-031-95841-0_6
+Comparative analysis of convolutional neural networks and transformer architectures for breast cancer histopathological image classification,https://doi.org/10.3389/fmed.2025.1606336
+Using a Large Language Model for Breast Imaging Reporting and Data System Classification and Malignancy Prediction to Enhance Breast Ultrasound Diagnosis: Retrospective Study,
+MedFocusCLIP : Improving few shot classification in medical datasets using pixel wise attention,https://doi.org/10.1109/ICASSP49660.2025.10889617
+Using Natural Language Processing to Explore Patient Perspectives on AI Avatars in Support Materials for Patients With Breast Cancer: Survey Study,https://doi.org/10.2196/70971
+Chatbot for the Return of Positive Genetic Screening Results for Hereditary Cancer Syndromes: Prompt Engineering Project,https://doi.org/10.2196/65848
+Enhancing Biomedical Image Segmentation with Fine-Tuned Segment Anything Model,https://doi.org/10.1007/978-3-031-90194-2_28
+Exploring the potential of AI-powered applications for clinical decision-making in gynecologic oncology,https://doi.org/10.1002/ijgo.70251
+Large Language Models as a Consulting Hotline for Patients With Breast Cancer and Specialists in China: Cross-Sectional Questionnaire Study,https://doi.org/10.2196/66429
+Visual Prompting and Adaptation of Vision Language Models for Tumor Classification in Breast Ultrasound,
+Multi-Distribution Mammogram Classification: Leveraging Clip for Enhanced Generalization Across Diverse Datasets,https://doi.org/10.1109/ISBI60581.2025.10981260
+Deep Learning-Based Cosmetic Evaluation of Breast Cancer Conservative Treatment,https://doi.org/10.1109/ISBI60581.2025.10981276
+Few-shot medical image classification with simple shape and texture text descriptors using vision-language models,
+Enhancing Bidirectional Encoder Representations From Transformers (BERT) With Frame Semantics to Extract Clinically Relevant Information From German Mammography Reports: Algorithm Development and Validation,https://doi.org/10.2196/68427
+Development of a GPT-4–Powered Virtual Simulated Patient and Communication Training Platform for Medical Students to Practice Discussing Abnormal Mammogram Results With Patients: Multiphase Study,https://doi.org/10.2196/65670
+Enhancing Physician-Patient Communication in Oncology Using GPT-4 Through Simplified Radiology Reports: Multicenter Quantitative Study,https://doi.org/10.2196/63786
+Utility-based Analysis of Statistical Approaches and Deep Learning Models for Synthetic Data Generation With Focus on Correlation Structures: Algorithm Development and Validation,https://doi.org/10.2196/65729
+Analyzing the precision and readability of a healthcare focused artificial intelligence platform on common questions regarding breast augmentation,https://doi.org/10.20517/ais.2024.53
+Aligning knowledge concepts to whole slide images for precise histopathology image analysis,
+ChatGPT’s Agreement with the Recommendations from the 18th St. Gallen International Consensus Conference on the Treatment of Early Breast Cancer,
+Evaluation of the integration of retrieval-augmented generation in large language model for breast cancer nursing care responses,https://doi.org/10.1038/s41598-024-81052-3
+In-context learning enables multimodal large language models to classify cancer pathology images,
+Probing clarity: AI-generated simplified breast imaging reports for enhanced patient comprehension powered by ChatGPT-4o,
+"TECRR: a benchmark dataset of radiological reports for BI-RADS classification with machine learning, deep learning, and large language model baselines",
+LLM-driven multimodal target volume contouring in radiation oncology,https://doi.org/10.1038/s41467-024-53387-y
+ChatGPT for improving postoperative instructions in multiple fields of plastic surgery,
+Validation of large language models for detecting pathologic complete response in breast cancer using population-based pathology reports,https://doi.org/10.1186/s12911-024-02677-y
+Using AI-predicted protein structures as a reference to predict loss-of-function activity in tumor suppressor breast cancer genes,https://doi.org/10.1016/j.csbj.2024.10.008
+Harnessing Large Language Models for Structured Reporting in Breast Ultrasound: A Comparative Study of Open AI (GPT-4.0) and Microsoft Bing (GPT-4),https://doi.org/10.1016/j.ultrasmedbio.2024.07.007
+Evaluation of ChatGPT-Generated Educational Patient Pamphlets for Common Interventional Radiology Procedures,https://doi.org/10.1016/j.acra.2024.05.024
+BURExtract-Llama: An LLM for Clinical Concept Extraction in Breast Ultrasound Reports,https://doi.org/10.1145/3688868.3689200
+A pathology foundation model for cancer diagnosis and prognosis prediction,https://doi.org/10.1038/s41586-024-07894-z
+"Proof-of-concept study of a small language model chatbot for breast cancer decision support – a transparent, source-controlled, explainable and data-secure approach",https://doi.org/10.1007/s00432-024-05964-3
+FuseLinker: Leveraging LLM's pre-trained text embeddings and domain knowledge to enhance GNN-based link prediction on biomedical knowledge graphs,
+A comparative study of large language model-based zero-shot inference and task-specific supervised classification of breast cancer pathology reports,https://doi.org/10.1093/jamia/ocae146
+"How do large language models answer breast cancer quiz questions? A comparative study of GPT-3.5, GPT-4 and Google Gemini",https://doi.org/10.1007/s11547-024-01872-1
+Perforator Selection with Computed Tomography Angiography for Unilateral Breast Reconstruction: A Clinical Multicentre Analysis,https://doi.org/10.3390/medicina60091500
+Constructing a Large Language Model to Generate Impressions from Findings in Radiology Reports,
+Use of ChatGPT to Assign BI-RADS Assessment Categories to Breast Imaging Reports,https://doi.org/10.2214/AJR.24.31093
+Comparing Patient Perception and Physician's Records: Generative AI Performance Evaluation,https://doi.org/10.3233/SHTI240503
+Visualizing Future Breast Cancer Prognosis by Generative AI,https://doi.org/10.3233/SHTI240516
+Automated Extraction of Patient-Centered Outcomes After Breast Cancer Treatment: An Open-Source Large Language Model–Based Toolkit,https://doi.org/10.1200/CCI.23.00258
+Utility and Comparative Performance of Current Artificial Intelligence Large Language Models as Postoperative Medical Support Chatbots in Aesthetic Surgery,https://doi.org/10.1093/asj/sjae025
+Evaluating Large Language Model (LLM) Performance on Established Breast Classification Systems,
+A BERT-GNN Approach for Metastatic Breast Cancer Prediction Using Histopathology Reports,https://doi.org/10.3390/diagnostics14131365
+Enhancing Medical Imaging Segmentation with GB-SAM: A Novel Approach to Tissue Segmentation Using Granular Box Prompts,
+Latent Diffusion Models with Image-Derived Annotations for Enhanced AI-Assisted Cancer Diagnosis in Histopathology,https://doi.org/10.3390/diagnostics14131442
+Comparing Diagnostic Accuracy of Radiologists versus GPT-4V and Gemini Pro Vision Using Image Inputs from Diagnosis Please Cases,https://doi.org/10.1148/radiol.240273
+Evolution of publicly available large language models for complex decision-making in breast cancer care,
+The Application of Large Language Models for Radiologic Decision Making,
+Performance of Large Language Models on Medical Oncology Examination Questions,https://pmc.ncbi.nlm.nih.gov/articles/PMC11185976/
+Enhanced AI for Science using Diffusion-based Generative AI - A Case Study on Ultrasound Computing Tomography,
+Chat-ePRO: Development and pilot study of an electronic patient-reported outcomes system based on ChatGPT,https://doi.org/10.1016/j.jbi.2024.104651
+Evaluating Artificial Intelligence's Role in Teaching the Reporting and Interpretation of Computed Tomographic Angiography for Preoperative Planning of the Deep Inferior Epigastric Artery Perforator Flap,https://doi.org/10.1016/j.jpra.2024.03.010
+The role of artificial intelligence in informed patient consent for radiotherapy treatments—a case report,https://doi.org/10.1007/s00066-023-02190-7
+"Identifying social determinants of health from clinical narratives: A study of performance, documentation ratio, and potential bias",https://doi.org/10.1016/j.jbi.2024.104642
+Evaluation of ChatGPT and Google Bard Using Prompt Engineering in Cancer Screening Algorithms,https://doi.org/10.1016/j.acra.2023.11.002
+Unleashing the power of AI: Assessing the reliability of ChatGPT in disseminating breast cancer awareness,https://doi.org/10.4103/jehp.jehp_1033_23
+"BI-RADS Category Assignments by GPT-3.5, GPT-4, and Google Bard: A Multilanguage Study",https://doi.org/10.1148/radiol.232133
+"Evaluation of large language models in breast cancer clinical scenarios: a comparative analysis based on ChatGPT-3.5, ChatGPT-4.0, and Claude2",
+An LLM supported approach to ontology and knowledge graph construction,https://doi.org/10.1109/BIBM62325.2024.10822222
+Extracting Structure Information from Narrative Medical Reports based on LLMs,
+MedGen: An Explainable Multi-Agent Architecture for Clinical Decision Support through Multisource Knowledge Fusion,
+"PICOAS: A clinical knowledge linking model for delivering up-to-date, interrelated, and personalized decision support",
+Wonder at Chemotimelines 2024: MedTimeline: An End-to-End NLP System for Timeline Extraction from Clinical Narratives,https://doi.org/10.18653/v1/2024.clinicalnlp-1.48
+Accelerating Complex Disease Treatment Through Network Medicine and GenAI: A Case Study on Drug Repurposing for Breast Cancer,
+Reinforcement Explainability of ChatGPT Prompts by Embedding Breast Cancer Self-Screening Rules into AI Responses,
+IITK at SemEval-2024 Task 2: Exploring the Capabilities of LLMs for Safe Biomedical Natural Language Inference for Clinical Trials,https://aclanthology.org/2024.semeval-1.201/
+LlamaMTS: Optimizing Metastasis Detection with Llama Instruction Tuning and BERT-Based Ensemble in Italian Clinical Reports,https://doi.org/10.18653/v1/2024.clinicalnlp-1.13
+Automated Identification of Breast Cancer Relapse in Computed Tomography Reports Using Natural Language Processing,https://doi.org/10.1200/CCI.24.00107
+Overview of the 2024 Shared Task on Chemotherapy Treatment Timeline Extraction,https://doi.org/10.18653/v1/2024.clinicalnlp-1.53
+Deep Learning Based Discovery of New Breast Cancer Stages: StyleGAN3 and Swin Transformer Approach,
+Evaluating the Accuracy of Large Language Model (ChatGPT) in Providing Information on Metastatic Breast Cancer,
+Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography,https://doi.org/10.1007/978-3-031-72390-2_59
+MedCLIP-SAM: Bridging Text and Image Towards Universal Medical Image Segmentation,
+Ontology extension by online clustering with large language model agents,
+Assessing the performance of large language models (LLMs) in answering medical questions regarding breast cancer in the Chinese context,https://doi.org/10.1177/20552076241284771
+Automatic detection of contextual laterality in Mammography Reports using Large Language Models,
+SEETrials: Leveraging large language models for safety and efficacy extraction in oncology clinical trials,
+Breast Cancer Detection Using Transfer Learning with DCGAN for dataset imbalance,
+InVERGe: Intelligent Visual Encoder for Bridging Modalities in Report Generation,
+Breast Cancer Image Classification: Leveraging Deep Learning and Large Language Models for Semantic Integration,https://doi.org/10.1109/INC460750.2024.10649116
+Performance Evaluation of Multimodal Large Language Models (LLaVA and GPT-4-based ChatGPT) in Medical Image Classification Tasks,https://doi.org/10.1109/ICHI61247.2024.00080
+Unlocking The Potential Of Vision-Language Models For Mammography Analysis,
+Diffusion Model for Mammography Anomaly Detection,
+Clinical Utility of Breast Ultrasound Images Synthesized by a Generative Adversarial Network,https://doi.org/10.3390/medicina60010014
+Mammo-SAM: Adapting Foundation Segment Anything Model for Automatic Breast Mass Segmentation in Whole Mammograms,https://doi.org/10.1007/978-3-031-45673-2_18
+Segmentation of Ultrasound Images Using Customized Finetuning Strategies Based on Foundation Model,
+Cross Prompting Consistency with Segment Anything Model for Semi-supervised Medical Image Segmentation,
+Exposing Vulnerabilities in Clinical LLMs Through Data Poisoning Attacks: Case Study in Breast Cancer,https://pmc.ncbi.nlm.nih.gov/articles/PMC12099371/
+Narrative Feature or Structured Feature? A Study of Large Language Models to Identify Cancer Patients at Risk of Heart Failure,https://pubmed.ncbi.nlm.nih.gov/40417538/
+Enhancing Cancer Detection with Fine-Tuned Large Language Models: A Comparative Study on Low-Rank Adaptation,
+Generating High-quality Synthetic Mammogram Images Using Denoising Diffusion Probabilistic Models: A Novel Approach for Augmenting Deep Learning Datasets,
+Large language model (ChatGPT) as a support tool for breast tumor board,https://doi.org/10.1038/s41523-023-00557-8
+Generative artificial intelligence fails to provide sufficiently accurate recommendations when compared to established breast reconstruction surgery guidelines,https://doi.org/10.1016/j.bjps.2023.09.030
+Challenging ChatGPT 3.5 in Senology—An Assessment of Concordance with Breast Cancer Tumor Board Decision Making,
+Applications of Artificial Intelligence and Large Language Models to Plastic Surgery Research,https://doi.org/10.1093/asj/sjad210
+Evaluating GPT as an Adjunct for Radiologic Decision Making: GPT-4 Versus GPT-3.5 in a Breast Imaging Pilot,https://doi.org/10.1016/j.jacr.2023.05.003
+The Rise of AI Language Pathologists: Exploring Two-level Prompt Learning for Few-shot Weakly-supervised Whole Slide Image Classification,https://arxiv.org/abs/2305.17891v2
+Enhancing Breast Cancer Diagnosis Through Segmentation-Driven Generative Adversarial Networks for Synthetic Mammogram Generation,
+Developing prompts from large language model for extracting clinical information from pathology and ultrasound reports in breast cancer,
+SAM Driven Robust Breast Lesion Segmentation via Adversarial Prompt Engineering,
+"Cancer Stage Discovery with StyleGAN3, Swin Transformer, and Multimodal LLM",https://doi.org/10.1109/TIPTEKNO63488.2024.10755469
+Learning in Medical Image Segmentation: SAM Fine-Tuning vs. U-Net Training for Breast Ultrasound,https://doi.org/10.1109/IRASET64571.2025.11008226
+CytoFM: The First Cytology Foundation Model,https://doi.org/10.1109/CVPRW67362.2025.00461
+Sam-Driven Weakly Supervised Nodule Segmentation with Uncertainty-Aware Cross Teaching,
+Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-supervised Medical Image Segmentation,
+Clip-Medfake: Synthetic Data Augmentation With AI-Generated Content for Improved Medical Image Classification,
+Benchmarking Supervised and Self-Supervised Learning Methods in A Large Ultrasound Muti-task Images Dataset,
+D-Cube: Exploiting Hyper-Features of Diffusion Model for Robust Medical Classification,https://doi.org/10.1109/ICDM59182.2024.00081
+FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification,https://doi.org/10.1109/CVPR52734.2025.01453
+Assessment of Appearance-related Questions About Breast Reconstruction Generated by Chat Generative Pre-trained Transformer,
+ChatGPT Virtual Assistant for Breast Reconstruction: Assessing Preferences for a Traditional Chatbot versus a Human AI VideoBot,https://doi.org/10.1097/GOX.0000000000006202
+Mitigating annotation shift in cancer classification using single-image generative models,https://doi.org/10.1117/12.3025548
+Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules,
+Unsupervised Generative Approach for Anomaly Detection to Enhance the Quality of Unseen Medical Datasets,https://doi.org/10.1109/WACVW65960.2025.00035
+EPG-GAN: edge-guided progressive growing generative adversarial network for mammogram synthesis,
+GEMDiff: a diffusion workflow bridges between normal and tumor gene expression states: a breast cancer case study,https://doi.org/10.1093/bib/bbaf093
+Federated Breast Cancer Detection Enhanced by Synthetic Ultrasound Image Augmentation,https://arxiv.org/abs/2506.23334v2
+Generating a potent inhibitor against MCF7 breast cancer cell through artificial intelligence based virtual screening and molecular docking studies,
+Sharing generative models instead of private data: a simulation study on mammography patch classification,https://doi.org/10.1117/12.2625781
+"Exploratory multi-cohort, multi-reader study on the clinical utility of a deep learning model for transforming cryosectioned to formalin-fixed, paraffin-embedded (FFPE) images in breast lesion diagnosis",https://doi.org/10.1186/s13058-025-02064-z
+A machine and human reader study on AI diagnosis model safety under attacks of adversarial images,https://doi.org/10.1038/s41467-021-27577-x
+Improving Image Quality and Reducing Scan Time for Synthetic MRI of Breast by Using Deep Learning Reconstruction,https://doi.org/10.1155/2022/3125426
+A generalist vision-language foundation model for diverse biomedical tasks,https://doi.org/10.1038/s41591-024-03185-2
+Physician Assessment of ChatGPT and Bing Answers to American Cancer Society’s Questions to Ask About Your Cancer,
+Foundation model based multimodal transformer framework for survival analysis in HER2 stratified breast cancer,https://doi.org/10.1088/1361-6560/ae0be6
+Large language model processing capabilities of ChatGPT 4.0 to generate molecular tumor board recommendations-a critical evaluation on real world data,https://doi.org/10.1093/oncolo/oyaf293
+AI-driven MRI biomarker for triple-class HER2 expression classification in breast cancer: a large-scale multicenter study,https://doi.org/10.1186/s13058-025-02118-2
+Specialized Artificial Intelligence Clinical Decision Support System for Aesthetic Surgery: Aesthetic Surgery Using Retrieval Augmentation (AURA),https://doi.org/10.1093/asj/sjaf120
+"Deep learning on histopathological images to predict breast cancer recurrence risk and chemotherapy benefit: a multicentre, model development and validation study",https://doi.org/10.1016/S1470-2045(25)00727-2
+Preoperative Patient Guidance and Education in Aesthetic Breast Plastic Surgery: A Novel Proposed Application of Artificial Intelligence Large Language Models,https://doi.org/10.1093/asjof/ojae062
+Benchmarking foundation models as feature extractors for weakly supervised computational pathology,https://doi.org/10.1038/s41551-025-01516-3
+Augmented Intelligence for Multimodal Virtual Biopsy in Breast Cancer Using Generative Artificial Intelligence,https://doi.org/10.1016/j.jbi.2025.104971
+G2L:From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Knowledge Distillation,https://arxiv.org/abs/2510.11176v3
+A Versatile Foundation Model for AI-enabled Mammogram Interpretation,https://github.com/fuxianghuang1/VersaMammo/commit/137b428e9566
+Toward a robust lesion detection model in breast DCE-MRI: adapting foundation models to high-risk women,https://doi.org/10.1117/12.3085839
+Towards interpretable prediction of recurrence risk in breast cancer using pathology foundation models,https://doi.org/10.1038/s41746-025-02334-2
+Towards Affordable Tumor Segmentation and Visualization for 3D Breast MRI Using SAM2,https://doi.org/10.1007/978-3-032-05559-0_9
+Mammo-SAE: Interpreting Breast Cancer Concept Learning with Sparse Autoencoders,https://doi.org/10.1007/978-3-032-05559-0_2
+Are Vision Foundation Models Ready for Out-of-the-Box Medical Image Registration?,https://doi.org/10.1007/978-3-032-05559-0_11
+Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation,https://doi.org/10.59275/j.melba.2026-6c1g
+Adapting Vision-Language Foundation Model for Next Generation Medical Ultrasound Image Analysis,https://arxiv.org/abs/2506.08849v3
+Bias and Generalizability of Foundation Models across Datasets in Breast Mammography,https://doi.org/10.1007/978-3-032-05185-1_3
+MedForge: Building Medical Foundation Models Like Open Source Software Development,https://arxiv.org/abs/2502.16055v1
+MGPATH: Vision-Language Model with Multi-Granular Prompt Learning for Few-Shot WSI Classification,
+"ECTIL: Label-efficient Computational Tumour Infiltrating Lymphocyte (TIL) assessment in breast cancer: Multicentre validation in 2,340 patients with breast cancer",https://doi.org/10.1016/j.landig.2025.100921
+MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis,https://arxiv.org/abs/2501.13277v1
+A Foundational Generative Model for Breast Ultrasound Image Analysis,https://doi.org/10.1038/s41551-026-01639-1
+Multi-modal AI for comprehensive breast cancer prognostication,https://doi.org/10.1038/s41467-026-73088-y
+EP-SAM: Weakly Supervised Histopathology Segmentation via Enhanced Prompt with Segment Anything,https://arxiv.org/abs/2410.13621v4
+"Ultrasound-based detection and malignancy prediction of breast lesions eligible for biopsy: A multi-center clinical-scenario study using nomograms, large language models, and radiologist evaluation",https://doi.org/10.1016/j.acra.2026.03.009
+Is ChatGPT-5 Ready for Mammogram VQA?,https://arxiv.org/abs/2508.11628v1
+Benchmarking Open-Source Large Language Models on Healthcare Text Classification Tasks,
+Expertise Is What We Want,https://arxiv.org/abs/2502.20335v1
+Leveraging large language models for structured information extraction from pathology reports,https://doi.org/10.1016/j.jpi.2025.100521
+Developing an Artificial Intelligence Tool for Personalized Breast Cancer Treatment Plans based on the NCCN Guidelines,https://arxiv.org/abs/2502.15698v1
+Exploring Large Language Models for Specialist-level Oncology Care,https://doi.org/10.1056/AIcs2500025
+RadioRAG: Online Retrieval-augmented Generation for Radiology Question Answering,https://arxiv.org/abs/2407.15621v3
+A Large Language Model Pipeline for Breast Cancer Oncology,https://arxiv.org/abs/2406.06455v2
+Breast Ultrasound Report Generation using LangChain,https://doi.org/10.1016/j.compmedimag.2025.102697
+CORAL: Expert-Curated medical Oncology Reports to Advance Language Model Inference,
+GLAM: Geometry-Guided Local Alignment for Multi-View VLP in Mammography,https://arxiv.org/abs/2509.10344v1
+UltraAD: Fine-Grained Ultrasound Anomaly Classification via Few-Shot CLIP Adaptation,https://doi.org/10.1007/978-3-032-04971-1_59
+Few-Shot Learning from Gigapixel Images via Hierarchical Vision-Language Alignment and Modeling,
+ImmunoFOMO: Are Language Models missing what oncologists see?,https://arxiv.org/abs/2506.11478v1
+Knowledge-guided Contextual Gene Set Analysis Using Large Language Models,https://arxiv.org/abs/2506.04303v1
+LIDDIA: Language-based Intelligent Drug Discovery Agent,https://doi.org/10.18653/v1/2025.emnlp-main.603
+Understanding Breast Cancer Survival: Using Causality and Language Models on Multi-omics Data,https://arxiv.org/abs/2305.18410v1
+A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records,https://doi.org/10.1016/j.csbj.2023.08.018
+Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning,https://arxiv.org/abs/2501.09294v1
+Mammo-CLIP: Leveraging Contrastive Language-Image Pre-training (CLIP) for Enhanced Breast Cancer Diagnosis with Multi-view Mammography,https://doi.org/10.1002/mp.70261
+Two-level breast tumor classification with multi-view imaging and pathology-aware large language models: A fuzzy KNN and ensemble learning framework,https://doi.org/10.1016/j.asoc.2026.115210
+"Harnessing Adversarial Distillation to Customise Debiased, Disease-Specific Pathology Foundation Models for Breast Cancer",https://doi.org/10.1007/978-3-032-38224-5_20
+Diagnostic Accuracy and Reproducibility of ChatGPT-4o for HER2 Immunohistochemistry Scoring in Equivocal Breast Cancer Cases,https://doi.org/10.31557/APJCP.2026.27.5.1703
+Benchmarking large language models in breast cancer care: agreement with radiology-led multidisciplinary tumor board decisions,https://doi.org/10.1186/s12911-026-03556-4
+High Concordance Between GPT-4o and Multidisciplinary Tumor Board Decisions in Breast Cancer: A Retrospective Decision Support Analysis,https://doi.org/10.1007/s10916-025-02314-9
+Anatomically and Clinically Informed Deep Generative Model for Breast Surgery Outcome Prediction,https://doi.org/10.1007/978-3-032-05559-0_19
+Comparative evaluation of ChatGPT and gemini responses to patient-oriented questions on breast cancer,https://doi.org/10.1371/journal.pone.0358325
+BLADE: Breast Lesion Analysis with Domain Expertise for DCE-MRI Diagnosis,https://doi.org/10.1109/JBHI.2026.3684147
+Can Small Open-Source Language Models With Retrieval-Augmented Generation Match GPT-4 Performance in Breast Cancer Clinical Decision Support?,https://doi.org/10.1200/CCI-25-00361
+Breast Cancer Diagnosis Method Based on Phase Congruency and Dual-Branch Feature Modeling,https://doi.org/10.3390/app16115280
+Simulation-Based Evaluation of a Large Language Model–Enabled Clinical Decision Support Platform in Oncology,https://doi.org/10.1200/CCI-25-00244
+A navigation-guided 3D breast ultrasound scanning and reconstruction system for automated multi-lesion spatial localization and diagnosis,https://doi.org/10.1016/j.media.2026.103965
+Integrating Large Language Models with Deep Learning for Breast Cancer Treatment Decision Support,https://doi.org/10.3390/diagnostics16030394
+Benchmarking Open-Source Pathology Foundation Models for Breast Cancer Biomarker Prediction from H&E Whole-Slide Images,https://doi.org/10.3390/cancers18152475
+Oncoverse: A Multi-Agent Conversational System for Breast Cancer Detection,https://doi.org/10.1109/ICITIIT68860.2026.11499704
+Interpretable Medical Image Diagnosis via VLM-Based Concept Alignment and Graph Reasoning,https://doi.org/10.1007/978-3-032-38098-2_32
+Breast cancer patients’ questions about radiotherapy-induced skin toxicity: A comparative analysis of ChatGPT-4.0 and Gemini 2.5 flash,https://doi.org/10.1016/j.radi.2026.103469
+Comparative Study of Closed Vision-Language Models for Ki-67 Index Prediction in Breast Cancer Histopathology Images,https://doi.org/10.1007/978-3-032-16758-3_26
+Performance of large language models in ambiguous treatment scenarios of early breast cancer,https://doi.org/10.1016/j.breast.2026.104932
+Breast-Rehab: A Postoperative Breast Cancer Rehabilitation Training Assessment System Based on Human Action Recognition,https://doi.org/10.1007/978-981-95-7299-1_9
+GANs vs. Diffusion Models for Virtual Staining with the HER2match Dataset,https://doi.org/10.1007/978-3-032-05472-2_12
+Segment Anything for Breast Cancer Ultrasound Image,https://doi.org/10.1007/s11760-025-05032-4
+"An Evaluation of Breast Augmentation: Accuracy, Utility, and Accessibility of Knowledge for Patient Education and Consultation with Artificial Intelligence",https://doi.org/10.1007/s00266-026-06063-z
+"Domain Generalization of Histopathology Foundation Models in Multicenter, Multi-Scanner Cohorts: A Comparative Benchmark",https://doi.org/10.3390/jimaging12080381
+"Large language models for breast cancer treatment planning: a blinded real-world evaluation of DeepSeek, ChatGPT, and oncologist recommendations",https://doi.org/10.3389/fdgth.2026.1862730
+The Virtual Tissues foundation model resolves spatial proteomics across scales,https://doi.org/10.1038/s41586-026-10884-y
+DynamicBUS: restoring temporal dynamics from static ultrasound for improved breast cancer diagnosis,https://doi.org/10.1038/s41523-026-01038-4
+St. Gallen International Breast Cancer Consensus-Based Clinical Decision Validation: Concordance Assessment Between Deep Large Language Model Outputs and Global Expert Panel Recommendations,https://doi.org/10.1245/s10434-026-19176-1
+Content analysis of output from generative artificial intelligence chatbots when prompted about breast cancer and alcohol consumption,https://doi.org/10.1016/j.puhe.2026.106278
+Domain generalisation challenges in breast cancer molecular classification using foundation models: a cross-cohort exploratory study,https://doi.org/10.1007/s11517-026-03590-4
+Building a Clinically Relevant and Technically Robust Synthetic Histopathology Dataset for Breast and Gastric Cancer,https://doi.org/10.1007/s10916-026-02421-1
+Using Large Language Models to Automate the Comparison and Integration of Evolving Clinical Practice Guidelines into Clinical Decision Support Systems,https://doi.org/10.3233/SHTI260168
+A dual-branch generative model for enhancing pathological diagnosis using unpaired frozen sections and formalin-fixed and paraffin-embedded images,https://doi.org/10.1016/j.bspc.2026.111384
+Automated generation of structured breast ultrasound reports using BreastViT and ChatGPT,https://doi.org/10.1186/s12911-026-03677-w
+Prognostic RNA-splicing archetypes in breast cancer identified by extended pre-training of histopathology foundation models,https://doi.org/10.1038/s41467-026-75217-z
+Can Language Models Identify Side Effects of Breast Cancer Radiation Treatments?,https://proceedings.mlr.press/v333/
+Development of a machine learning model for automatic data extraction from breast cancer pathology reports,https://doi.org/10.1038/s41598-025-23461-6
+Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study,https://doi.org/10.1093/jamiaopen/ooag016
+Prediction residuals in spatial transcriptomics reveal microenvironmental heterogeneity in cancer,https://doi.org/10.1016/j.compbiomed.2026.111995
+Enhancing Mammogram-Based Breast Cancer Prediction from Pretrained Vision-Language Models: The Role of Soft Prompts and Bidirectional Fusion,https://doi.org/10.1109/ISBI61048.2026.11515820
+A framework for extraction of clinical information from radiological mammography reports using large language models and retrieval augmented generation,https://doi.org/10.1186/s12911-026-03633-8
+Analytical Validation of Multimodal AI Test Predicting Breast Cancer Recurrence Risk (Ataraxis Breast RISK),https://doi.org/10.3390/diagnostics16071023
+Evaluating AI in postoperative rehabilitation of axillary web syndrome after breast cancer surgery: ChatGPT vs DeepSeek,https://doi.org/10.1080/01443615.2026.2695784
+Enhancing Predictive Modeling of Breast Cancer Drug Response Via Multi-Dataset Fusion and Comparative Imputation Methods,https://doi.org/10.1109/ICCA69280.2026.11485650
+MMDC-CLIP-F: Vision-language multi-view mammogram density classification with uncertainty assessment,https://doi.org/10.1016/j.neucom.2026.134795
+A multi-expert deep learning framework with LLM-guided arbitration for multimodal histopathology prediction,https://doi.org/10.1016/j.compmedimag.2026.102704
+Enabling DCIS subtyping: leveraging foundation models for robust grading and molecular biomarker scoring,https://doi.org/10.1038/s41523-026-00957-6
+Analysis of Large Language Model Decision Making in Hormone Receptor–Positive/Human Epidermal Growth Factor Receptor 2–Negative Early Breast Cancer,https://doi.org/10.1200/CCI-25-00230
+An Ethical AI Approach for Disease Diagnosis Using Prompt-Based History Summarisation,https://doi.org/10.53898/josse2026631
+Development of a large language model–based knowledge graph for chemotherapy-induced nausea and vomiting in breast cancer and its implications for nursing,https://doi.org/10.1016/j.ijnss.2025.10.010
+Comparing the Readability and Content Quality of Online Patient Education Materials and ChatGPT-Generated Patient Education Materials for Breast Cancer Surgery and Reconstruction,https://doi.org/10.1055/a-2794-9984
+Artificial Intelligence in Cancer Research: Modality Dependence and Limited Visual–Spatial Integration in Multimodal Large Language Models for Breast Cancer Histopathology,https://doi.org/10.3390/life16050763
+A comparative performance analysis of regular expressions and a large language model-based approach to extract the BI-RADS score from radiological reports,https://doi.org/10.1093/jamiaopen/ooaf128
+Human-Centered Explainable Multimodal AI for Personalized Healthcare Diagnosis in Aging Populations,https://doi.org/10.1109/TCSS.2025.3623200
+Large language models driven neural architecture search for universal and lightweight disease diagnosis on histopathology slide images,https://doi.org/10.1038/s41746-025-02042-x
+Beyond classical models: LLM-driven survival analysis for breast cancer prognosis using European cancer registry data,https://doi.org/10.1186/s12911-026-03619-6
+Knowledge-distilled diffusion models for improving cone-beam CT image quality with meta-learning under imbalanced data,https://doi.org/10.1002/mp.70530
+Craniocaudal Mammograms Generation Using Image-to-Image Translation Techniques,https://doi.org/10.1109/JBHI.2025.3599641
+Pressure-Tuned Auditor for Sycophancy-Resistant Breast Ultrasound VLM Diagnosis,https://doi.org/10.1007/978-3-032-38098-2_52
+Real-World Breast Cancer Imaging Data—LLM Led Analytics for Insights and Evidence Generation,https://doi.org/10.1007/978-981-96-8126-6_2
+An Explainable Multimodal Framework for Breast Ultrasound Report Generation Using Vision-Language Transformers,https://doi.org/10.3390/jimaging12080338
+"Deep Fusion of BERT, GPT and CNN for Medical Data Analysis",https://doi.org/10.1007/978-981-95-1365-9_18
+Prompt-level contrastive learning for context-aware multi-modal image representation in medical diagnosis,https://doi.org/10.1016/j.patcog.2025.113027
+Large Language Models as Decision-support Tools for Adjuvant Therapy Planning in Early-stage Hormone Receptor–positive Breast Cancer,https://doi.org/10.21873/cdp.10555
+A centralized decision-making support consultation response for fertility preservation in breast cancer patients: benchmark performance of generative large language models in terms of reliability and readability,https://doi.org/10.3389/fpubh.2026.1845389
+Assessing CNNs and LoRA-Fine-Tuned Vision–Language Models for Breast Cancer Histopathology Image Classification,https://doi.org/10.3390/jimaging12040168
+Semiautomated breast ultrasound report generation using multimodal large language models and deep learning,https://doi.org/10.3389/fmed.2026.1679203
+A multimodal framework to identify molecular mechanisms driving patient group-associated morphology through the integration of spatial transcriptomics and whole slide imaging,https://doi.org/10.1038/s44387-025-00050-6
+XBusNet: Text-Guided Breast Ultrasound Segmentation via Multimodal Vision–Language Learning,https://doi.org/10.3390/diagnostics15222849
+Comparative Evaluation of Artificial Intelligence Large Language Models for Breast Reconstruction Patient Education; [L’évaluation comparative des grands modèles de langage de l’intelligence artificielle pour l’éducation des patientes en vue d’une reconstruction mammaire],https://doi.org/10.1177/22925503261446323
+MedMask: A Self-supervised Vision Foundation Model for Breast Cancer Detection Using Mammograms,https://doi.org/10.1007/978-3-032-05559-0_34
+AI Health message intervention: The role of message customization and message source in breast cancer screening among women of color,https://doi.org/10.1016/j.pec.2026.109807
+Enhancing Translation of H&E to IHC with Robust Tumor-Infiltrating Lymphocytes Quantification Using Deep Generative Models: A Feasibility Study,https://doi.org/10.1007/s10278-026-02043-6
+Patch-Level Tissue Context Improves Learning from Frozen Pathology Foundation Model Embeddings,https://doi.org/10.1145/3807503.3820870
+BREAST AI-PLAN: Prompt-Driven AI Assistance for Breast Surgery Planning - A Retrospective Single-center Study,https://doi.org/10.21873/invivo.14126
+Evaluation of Large Language Models for Radiologists’ Support in Multidisciplinary Breast Cancer Teams: Comparative Study,https://doi.org/10.2196/68182
+Extraction of distant recurrence sites for breast cancer patients from free-text clinical notes using large language models,https://doi.org/10.1016/j.jbi.2026.105032
+Leveraging Medical Foundation Model Features in Graph Neural Network-Based Retrieval of Breast Histopathology Images,https://doi.org/10.1002/ima.70346
+Evaluating the utility of AI-generated mammography images in breast cancer analysis,https://doi.org/10.1038/s41598-026-58260-0
+Prediction of OncotypeDX recurrence score using hematoxylin and eosin-stained whole slide images,https://doi.org/10.1038/s41523-026-00937-w
+Contrastive report and multiparametric dual-region magnetic resonance imaging learning for the preoperative prediction of axillary lymph node metastasis in breast cancer,https://doi.org/10.21037/qims-2025-1485
+"Fusion model of GPT-2, BERT and CNN for enhancing multimodal breast cancer document classification",https://doi.org/10.1016/j.ibmed.2026.100456
+MKSFA-Net: a integrating structural priors for breast cancer segmentation based on multi-scale kernel selection fusion attention network,https://doi.org/10.1007/s10044-026-01737-5
+Spatially guided translation from histology images to transcriptomic profiles using foundation model-driven contrastive learning,https://doi.org/10.1371/JOURNAL.PCBI.1014762
+AI-enabled clinical decision support in breast cancer care: a blinded multicenter benchmarking study comparing medically specialized with a general-purpose system,https://doi.org/10.1007/s10916-026-02434-w
+CaPaMoE: A clinical-aware pathology mixture-of-experts framework for predicting Neoadjuvant chemotherapy response in breast cancer,https://doi.org/10.1016/j.jvcir.2026.104976
+Evaluating the Performance of Large Language Models for Breast Cancer Patient Education: A Comparative Study,https://doi.org/10.1007/s13187-026-02918-w
+Simulating dynamic tumor contrast enhancement in breast MRI using conditional generative adversarial networks,https://doi.org/10.1117/1.JMI.12.S2.S22014
+GE2Hist: Generating Histology Images from Single-Cell Gene Expression via Cross-Modal Generative Network,https://doi.org/10.1007/978-3-032-05141-7_24
+Large language models could be applied in personalized out-of-hospital management for breast cancer: a prospective randomized single blind study,https://doi.org/10.1038/s41598-025-18759-4
+PathoSynth-XR: Biomedical Text-Conditioned Diffusion with Cross-Attention for Rare Cancer Histopathology,https://doi.org/10.1109/ESIC68176.2026.11495851
+DBT-DINO: Toward Foundation Model-Based Analysis of Digital Breast Tomosynthesis,https://doi.org/10.1148/radiol.254034
+Artificial Intelligence-Generated Electronic Medical Record Summarization in Breast Surgical Oncology,https://doi.org/10.1245/s10434-026-20170-w
+Comparative evaluation of treatment recommendations generated by generative AI and breast cancer specialists for advanced and recurrent breast cancer: a multidimensional assessment of evidence interpretation and clinical decision support,https://doi.org/10.1007/s12282-026-01858-z
+Integrating Vision Transformers and Generative Models for High Accuracy Breast Cancer Detection from Histopathology Images,https://doi.org/10.1109/ICMI68585.2026.11539789
+Evaluating GPT-4’s ability to generate informed consent material for genetic testing,https://doi.org/10.1038/s44387-025-00036-4
+Perceived inequalities and cultural inclusivity in UK Breast Cancer Information and Care: a mixed method study,https://doi.org/10.1016/j.jpra.2026.07.022
+Comparing Conditional Diffusion Models for Synthesizing Contrast-Enhanced Breast MRI from Pre-contrast Images,https://doi.org/10.1007/978-3-032-05559-0_23
+"Comparative Evaluation of BI-RADS Classification, Clinical Management, and Diagnostic Performance in Breast Ultrasound Reports Using ChatGPT-4o and DeepSeek-V3",https://doi.org/10.1053/j.sult.2025.10.002
+Distilling Foundation Models for Robust and Efficient Models in Digital Pathology,https://doi.org/10.1007/978-3-032-04981-0_16
+Virtual patient modeling for generative-AI-assisted treatment decision-making in lymphedema care: AI tends to favor more aggressive treatment,https://doi.org/10.1016/j.ejso.2026.111391
+Self-calibrated pixel-attention autoencoder: A strategy for contrast-enhanced spectral mammography image-to-image translation,https://doi.org/10.1177/20552076261420932
+Breast Tumor Segmentation in Ultrasound Imaging using the Segment Anything Model: A Foundation Model Approach,https://doi.org/10.1109/ICSCSS69635.2026.11645683
+A workflow-aligned multimodal framework for interpretable breast cancer diagnosis and molecular subtyping,https://doi.org/10.1016/j.eswa.2026.134108
+Optimizing Cancer Classification in High-Dimensional Data by Integrating Generative AI with Feature Selection,https://doi.org/10.1109/ICDH72779.2026.00048
+An agentic framework for autonomous scientific discovery in cancer pathology,https://doi.org/10.1038/s41591-026-04357-y
+AI-Powered Predictions of Breast Ductal in Situ Carcinoma Morphology and Surgical Outcomes,https://doi.org/10.21614/Chirurgia.3254
+On the transfer learning behavior of domain-specific vision–language models in screening mammography,https://doi.org/10.1016/j.jbi.2026.104986
+Text-based prediction of ımmunohistochemical biomarkers in breast cancer using a generative large language model: a retrospective study,https://doi.org/10.1007/s13755-025-00398-8
+Oncology data extraction with large language models from real-world breast cancer electronic health records in Spanish,https://doi.org/10.1016/j.mlwa.2026.100837
+Integrating Generative AI into Nomograms for Breast Cancer Nodal Risk Predictions,https://doi.org/10.1245/s10434-026-19482-8
+Deriving Real-World Evidence from Non-English Electronic Medical Records in Hormone Receptor-Positive Breast Cancer Using Large Language Models,https://doi.org/10.3390/cancers17233836
+A Dual-Stage Multimodal Alignment Approach for Robust Breast Cancer Diagnosis via Visual–Textual Computing,https://doi.org/10.3390/app16125934
+Deep-learning-based breast cancer stage prediction from H&E-stained whole-slide images in resource-constrained settings,https://doi.org/10.1016/j.jpi.2026.100644
+An Agentic AI Framework for Automated Machine Learning with LLM Generated Explanations,https://doi.org/10.1007/978-3-032-30005-8_15
+Augmenting Large Language Models With National Comprehensive Cancer Network Guidelines for Improved and Standardized Adjuvant Therapy Recommendations in Postoperative Breast Cancer Cases,https://doi.org/10.1200/CCI-24-00243
+Machine learning for chemotherapy decision-making in breast cancer using large language model,https://doi.org/10.3389/fdgth.2026.1738346
+"Separating Ranking Signal, Incremental Feature Value, and Evaluation-Induced Optimism in Breast MRI Treatment-Effect Analysis: Foundation Model and Radiomic Representations",https://doi.org/10.1007/s10278-026-02344-w
+From Unimodal to Multimodal: Expanding the Breast Cancer Dataset via RAG-Driven Synthetic Patient Complaint Generation,https://doi.org/10.1109/IBI68858.2026.11604103
+Lightweight Medical SAM with Self-prompting for Ultrasound Breast Tumor Segmentation,https://doi.org/10.1016/j.bspc.2026.111184
+Large Language Models as Decision Support in Breast Cancer Management: A Comparison with Multidisciplinary Team Decision-Making,https://doi.org/10.3390/jcm15197533
+Segmenting Invasive and In Situ Carcinoma in Breast WSIs with a Pretrained Histopathology Transformer,https://doi.org/10.1007/978-3-032-05559-0_17
+Evaluation of ChatGPT accuracy and reliability in answering questions about exercise recommendations for breast cancer survivors,https://doi.org/10.1016/j.physio.2025.101838
+Breast cancer radiogenomics analysis via computational perturbation on AI-driven multi-omics guided image synthesis,https://doi.org/10.1109/CCECE68150.2026.11610465
+End-to-end multimodal pathology foundation model with clinical dialogue,https://doi.org/10.1038/s41591-026-04521-4
+Privacy-Preserving Generation of Synthetic Pathology Reports for Information Extraction,https://doi.org/10.1007/978-3-032-30710-1_8
+Extracting structured data from unstructured breast imaging reports with transformer-based models,https://doi.org/10.3389/fdgth.2025.1718330
+Can Large Language Models Predict Breast Cancer Distant Recurrence Risk?,https://doi.org/10.1109/ICHI69079.2026.00180
+How successful is GPT-4o in Mammography Reporting?,https://doi.org/10.33880/EJFM.2026150209
+A Benchmark for Breast Cancer Screening and Diagnosis in Mammogram Visual Question Answering,https://doi.org/10.1038/s41467-025-66507-z
+"Large Language Models for Breast Cancer Education: A Comparative Analysis of Quality, Reliability and Readability",https://doi.org/10.1177/15533506261488588
+Adaptive diagnostic reasoning framework for pathology with multimodal large language models,https://doi.org/10.1038/s43856-026-01491-z
+Using Consensus-Based Reasoning and Large Language Models to Extract Structured Data From Surgical Pathology Reports,https://doi.org/10.1016/j.labinv.2025.104272
+The Role of Advanced Language Models in Medical Diagnostics: A Case Study on Breast Cancer Prediction,https://doi.org/10.9781/ijimai.2026.2221
+An interpretable AI system reduces false-positive MRI diagnoses by stratifying high-risk breast lesions,https://doi.org/10.1038/s41467-026-69212-7
+Using Diffusion Models to Synthesize Patches of Histological Images Based on Nuclear Atypia Score,https://doi.org/10.1007/978-3-032-07989-3_24
+Longitudinal Synthetic Data Generation by Artificial Intelligence to Accelerate Clinical and Translational Research in Breast Cancer,https://doi.org/10.1200/CCI-25-00033
+ChatGPT Versus DeepSeek for Breast Cancer Information Retrieval: Quantitative Comparative Study,https://doi.org/10.2196/72839
+Segment anything in pathology images with natural language,https://doi.org/10.1038/s43588-026-01042-5
+From Label-Free Multiphoton Imaging to Pathological Reports: A Vision-Language Breast Cancer Margin Pathological Diagnosis System,https://doi.org/10.1002/advs.75709
+Do Foundation Models Truly Outperform Domain-Specific Models? Evidence from Digital Pathology,https://doi.org/10.3390/make8060164
+Optimizing the Mammography AI Pipeline: From Data Filtering to Vision-Language Models,https://doi.org/10.3390/informatics13080125
+Dynamic model scaling based on segmented tumor size for breast cancer detection,https://doi.org/10.1016/j.bspc.2025.109118
+Privacy-Preserving Synthetic Mammograms: A Generative Model Approach to Privacy-Preserving Breast Imaging Datasets,https://doi.org/10.3390/informatics12040112
+Breast Cancer Recurrence Status Assessment in 5 Years Using Multimodal Integrated Learning: A Feasibility Study,https://doi.org/10.1007/s10278-026-02252-z
+Benchmarking of closed vision-language models for Ki-67 index prediction in breast cancer histopathology images,https://doi.org/10.1016/j.eswa.2025.130196
+Improved Tumor Segmentation Using Selective Synthetic Augmentation for Enhanced Surgical Planning in Breast MRI,https://doi.org/10.1007/978-3-032-05141-7_31
+"Automating the segmentation, date extraction, and classification of multi-report PDFs in outside medical records using optical character recognition and generative artificial intelligence",https://doi.org/10.1093/jamiaopen/ooag027
+A mixture of experts (MoE) model to improve AI-based computational pathology prediction performance under variable levels of image blur,https://doi.org/10.1186/s12880-025-01974-w
+Context-Grounded PET-CT Report Generation Using LoRA-Fine-Tuned BioMedLM with Physician Validation and Safety Evaluation,https://doi.org/10.25259/IJNM_104_2026
+ResViT-GANNet: a deep learning framework for classifying breast cancer histopathology images using multimodal attention and GAN-based augmentation,https://doi.org/10.1186/s12880-025-01940-6
+Prompting large language models and evaluating inter- and intra-rater agreement for cancer progression assessment from radiology reports,https://doi.org/10.1016/j.esmorw.2026.100689
+Digital Registrar: A Schema-First Framework for Multi-Cancer Privacy-Preserving Pathology Abstraction via Local LLMs,https://doi.org/10.3390/diagnostics16111644
+Estimation of histopathological types from breast MRI findings using a large language model,https://doi.org/10.1007/s11548-026-03619-x
+Development and Assessment of a Pipeline for Extracting Structured Data From Free-Text Medical Reports Using a Large Language Model,https://doi.org/10.1200/CCI-25-00133
+"Clinical Performance Tradeoffs of ChatGPT-5.2 Thinking (OpenAI) Compared with Radiologist Interpretation in Biopsy-Referred Mammography: Cancer Detection, False Positives, and Laterality",https://doi.org/10.3390/tomography12040045
+Anatomically and biochemically guided deep image prior for sodium MRI denoising,https://doi.org/10.1016/j.compmedimag.2026.102791
+Generating crossmodal gene expression from cancer histopathology improves multimodal AI predictions,https://doi.org/10.1038/s41467-025-66961-9
+Using Virtual Agents and LLMs to Generate Tailored Health Education Pamphlets,https://doi.org/10.1145/3717511.3747088
+DiffBoost: Enhancing Medical Image Segmentation via Text-Guided Diffusion Model,https://doi.org/10.1109/TMI.2024.3519307
+Joint Holistic and Lesion Controllable Mammogram Synthesis via Gated Conditional Diffusion Model,https://doi.org/10.1145/3746027.3755292
+Evaluating Vision Language Models for Ki-67 Index Prediction in Breast Cancer Histopathology Images,https://doi.org/10.1109/ColBioCAS66416.2025.11276154
+Assessing Visual Reasoning of Multimodal Language Models in Biomedical Applications,https://doi.org/10.1109/SPMB67169.2025.11345419
+Enhancing the Utility of Privacy-Preserving Cancer Classification Using Synthetic Data,https://doi.org/10.1007/978-3-031-77789-9_6
+"Performance of ChatGPT-4o, Claude 3 Opus, and DeepSeek-R1 in BI-RADS Category 4 Classification and Malignancy Prediction From Mammography Reports: Retrospective Diagnostic Study",https://doi.org/10.2196/80182
+EMRs2CSP: Mining Clinical Status Pathway from Electronic Medical Records,https://doi.org/10.18653/v1/2025.findings-acl.886
+AI-assisted sentinel lymph node examination and metastatic detection in breast cancer: the potential of ChatGPT for digital pathology research,https://doi.org/10.32074/1591-951X-N1068
+Self-Supervised Pathology Foundation Models based Feature Encoder and Multiple Instance Learning for Breast and Skin Cancer Diagnosis,https://doi.org/10.1109/ICECET63943.2025.11472161
+Diffusion model-based contrast-enhanced CT synthesis for breast cancer radiotherapy: Pursuing contrast-free imaging,https://doi.org/10.1177/00368504251399577
+Pathology Made Simple: ChatGPT's Summarization of Pathology Reports,https://doi.org/10.5858/arpa.2025-0072-OA
+Artificial Intelligence Chatbot as a Companion for Cancer Patients About Most Common Questions: Analysis of Readability and Quality,https://doi.org/10.4274/ahot.galenos.2024.2024-8-2
+ArcTEX—a novel clinical data enrichment pipeline to support real-world evidence oncology studies,https://doi.org/10.3389/fdgth.2025.1561358
+Med-Agent: A Hybrid AI Agent for Multimodal Cancer Diagnosis,https://doi.org/10.1016/j.procs.2025.09.454
+Classification of Combined MLO and CC Mammographic Views Using Vision–Language Models,https://doi.org/10.23950/jcmk/17449
+Synthesizing late-stage contrast enhancement in breast MRI: A comprehensive pipeline leveraging temporal contrast enhancement dynamics,https://doi.org/10.1016/j.compbiomed.2025.110660
+Fat-Suppressed Breast MRI Synthesis for Domain Adaptation in Tumour Segmentation,https://doi.org/10.1007/978-3-031-77789-9_20
+Wavelet-Attentive Diffusion for Mammogram Generation: Anatomical Structure-Constrained Mammogram Synthesis,https://doi.org/10.1109/BIBM66473.2025.11357103
+Simulating Post-Neoadjuvant Chemotherapy Breast Cancer MRI via Diffusion Model with Prompt Tuning,https://doi.org/10.1109/ISBI60581.2025.10981225
+"Multimodal large language models in ultrasound diagnosis of breast masses: a multicenter comparative analysis based on GPT-4o, radiologists, and convolutional neural network (CNN)",https://doi.org/10.21037/qims-2025-92
+A disentangled generative model for improved drug response prediction in patients via sample synthesis,https://doi.org/10.1016/j.jpha.2024.101128
+Style Transfer as Data Augmentation: Evaluating Unpaired Image-to-Image Translation Models in Mammography,https://doi.org/10.1109/EMBC58623.2025.11253212
+Self-supervision enhances instance-based multiple instance learning methods in digital pathology: a benchmark study,https://doi.org/10.1117/1.JMI.12.6.061404
+MV-MLM: Bridging Multi-View Mammography and Language for Breast Cancer Diagnosis and Risk Prediction,https://doi.org/10.1109/ICCVW69036.2025.00131
+A Breast Cancer Biomarker Prediction Method Based on Cross-Modal Adaptive Attention Collaboration,https://doi.org/10.1109/BIBM66473.2025.11356194
+Benchmarking Large Language Models for Italian Medical Text Classification: Are Generative Models the Best Choice?,https://doi.org/10.3233/SHTI251486
+Large Language Model Versus Manual Review for Clinical Data Curation in Breast Cancer: Retrospective Comparative Study,https://doi.org/10.2196/73605
+CAT-VAE: A Cross-Attention Transformer-Enhanced Variational Autoencoder for Improved Image Synthesis,https://doi.org/10.19139/soic-2310-5070-2546
+Swin Transformer Applied to Breast MRI Super-Resolution in a Cross-Cohort Dataset,https://doi.org/10.1109/CBMS65348.2025.00037
+Diffusion Model-Based Data Augmentation Method for Mammograms,https://doi.org/10.1007/978-981-96-9961-2_7
+High-Resolution Histopathology Whole Slide Image Generation Using Wavelet Diffusion Model,https://doi.org/10.1109/ISBI60581.2025.10981258
+Breast Cancer Detection in Thermographic Images via Diffusion-Based Augmentation and Nonlinear Feature Fusion,https://doi.org/10.1109/BHI67747.2025.11269465
+The Accuracy And Clinical Relevance of Chat GPT-4 in Triple Negative Breast Cancer Research,https://doi.org/10.5455/aim.2025.33.220-224
+Trustworthy image-to-image translation: evaluating uncertainty calibration in unpaired training scenarios,https://doi.org/10.1109/IJCNN64981.2025.11229379
+Correlated Multiple IHC Virtual Staining for Breast Histopathological Images,https://doi.org/10.1109/ICASSP49660.2025.10889239
+Seeing More with Less: Meta-learning and Diffusion Models for Tumor Characterization in Low-Data Settings,https://doi.org/10.1007/978-3-031-73376-5_5
+A Disentangled Approach to Predict the Aesthetic Outcomes of Breast Cancer Treatment,https://doi.org/10.1007/978-3-031-91838-4_19
+Towards utilizing robust radiance fields for 3D reconstruction of breast aesthetics,https://doi.org/10.1007/978-3-032-05559-0_28
+Conditional probabilistic diffusion model driven synthetic radiogenomic applications in breast cancer,https://doi.org/10.1371/journal.pcbi.1012490
+FAME: A privacy-preserving dual-stage deep learning framework for breast ultrasound imaging using federated transfer and synthetic learning,
+Towards Robust Breast Segmentation: Leveraging Depth Awareness and Convexity Optimization For Tackling Data Scarcity,https://doi.org/10.1007/978-3-032-05559-0_5
+Predicting Aesthetic Outcomes in Breast Cancer Surgery: A Multimodal Retrieval Approach,
+Conditional Generative Adversarial Network for Predicting the Aesthetic Outcomes of Breast Cancer Treatment,https://doi.org/10.1109/EMBC58623.2025.11254016
+Reproducing Asymmetries Caused by Breast Cancer Treatment in Pre-Operative Breast Images,
+Predicting Aesthetic Outcomes of Breast Cancer Surgery: A Robust and Explainable Image Retrieval Approach,https://doi.org/10.1007/978-3-032-05559-0_27
+Comprehensive Benchmark Dataset for Pathological Lymph Node Metastasis in Breast Cancer Sections,https://doi.org/10.1038/s41597-025-05586-5
+Deep learning for predicting future lesion emergence in high-risk breast MRI screening: a feasibility study,https://doi.org/10.1186/s41747-023-00343-y

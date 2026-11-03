@@ -1,0 +1,177 @@
+cohort,characteristic,category,count,denominator,proportion
+Included 209,algorithm,3D modeling & XR,1.0,209.0,0.004784688995215311
+Included 209,algorithm,Diffusions/GANs,39.0,209.0,0.18660287081339713
+Included 209,algorithm,Foundational model,53.0,209.0,0.2535885167464115
+Included 209,algorithm,Large Language Model (LLM),67.0,209.0,0.32057416267942584
+Included 209,algorithm,RAG & Agentic Systems,17.0,209.0,0.08133971291866028
+Included 209,algorithm,Vision-Language-Model (VLM),32.0,209.0,0.15311004784688995
+Included 209,training,Inference-only / prompting,80.0,209.0,0.3827751196172249
+Included 209,training,Others (semi-/unsupervised; federated),20.0,209.0,0.09569377990430622
+Included 209,training,Self-supervised pretraining,10.0,209.0,0.04784688995215311
+Included 209,training,Supervised training / fine-tuning,80.0,209.0,0.3827751196172249
+Included 209,training,Weakly-supervised learning,19.0,209.0,0.09090909090909091
+Included 209,scope_category,A,1.0,209.0,0.004784688995215311
+Included 209,scope_category,E,52.0,209.0,0.24880382775119617
+Included 209,scope_category,G,148.0,209.0,0.7081339712918661
+Included 209,scope_category,M,8.0,209.0,0.03827751196172249
+Included 209,Clinical data modalities (nonexclusive),CT,6.0,209.0,0.028708133971291867
+Included 209,Clinical data modalities (nonexclusive),Clinical / guideline text,106.0,209.0,0.507177033492823
+Included 209,Clinical data modalities (nonexclusive),Clinical variables,12.0,209.0,0.05741626794258373
+Included 209,Clinical data modalities (nonexclusive),Exterior breast (RGB),7.0,209.0,0.03349282296650718
+Included 209,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,7.0,209.0,0.03349282296650718
+Included 209,Clinical data modalities (nonexclusive),Histopathology / Pathology,43.0,209.0,0.20574162679425836
+Included 209,Clinical data modalities (nonexclusive),MRI,18.0,209.0,0.0861244019138756
+Included 209,Clinical data modalities (nonexclusive),Mammogram,25.0,209.0,0.11961722488038277
+Included 209,Clinical data modalities (nonexclusive),Ultrasound,20.0,209.0,0.09569377990430622
+Full pool 426,algorithm,3D modeling & XR,1.0,426.0,0.002347417840375587
+Full pool 426,algorithm,Diffusions/GANs,67.0,426.0,0.1572769953051643
+Full pool 426,algorithm,Foundational model,93.0,426.0,0.21830985915492956
+Full pool 426,algorithm,Large Language Model (LLM),157.0,426.0,0.3685446009389671
+Full pool 426,algorithm,Other generative model,1.0,426.0,0.002347417840375587
+Full pool 426,algorithm,RAG & Agentic Systems,34.0,426.0,0.07981220657276995
+Full pool 426,algorithm,Vision-Language-Model (VLM),73.0,426.0,0.17136150234741784
+Full pool 426,training,Inference-only / prompting,182.0,426.0,0.4272300469483568
+Full pool 426,training,Others (semi-/unsupervised; federated),36.0,426.0,0.08450704225352113
+Full pool 426,training,Self-supervised pretraining,18.0,426.0,0.04225352112676056
+Full pool 426,training,Supervised training / fine-tuning,162.0,426.0,0.38028169014084506
+Full pool 426,training,Weakly-supervised learning,28.0,426.0,0.06572769953051644
+Full pool 426,scope_category,A,1.0,426.0,0.002347417840375587
+Full pool 426,scope_category,E,97.0,426.0,0.22769953051643194
+Full pool 426,scope_category,G,301.0,426.0,0.7065727699530516
+Full pool 426,scope_category,M,27.0,426.0,0.06338028169014084
+Full pool 426,Clinical data modalities (nonexclusive),Biomedical knowledge graphs / ontology,1.0,426.0,0.002347417840375587
+Full pool 426,Clinical data modalities (nonexclusive),Breast imaging (modality not separately reported),1.0,426.0,0.002347417840375587
+Full pool 426,Clinical data modalities (nonexclusive),CT,7.0,426.0,0.01643192488262911
+Full pool 426,Clinical data modalities (nonexclusive),Clinical / guideline text,209.0,426.0,0.49061032863849763
+Full pool 426,Clinical data modalities (nonexclusive),Clinical variables,24.0,426.0,0.056338028169014086
+Full pool 426,Clinical data modalities (nonexclusive),Exterior breast (RGB),9.0,426.0,0.02112676056338028
+Full pool 426,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,18.0,426.0,0.04225352112676056
+Full pool 426,Clinical data modalities (nonexclusive),Histopathology / Pathology,83.0,426.0,0.19483568075117372
+Full pool 426,Clinical data modalities (nonexclusive),Impedance cytometry,1.0,426.0,0.002347417840375587
+Full pool 426,Clinical data modalities (nonexclusive),MRI,26.0,426.0,0.06103286384976526
+Full pool 426,Clinical data modalities (nonexclusive),Mammogram,51.0,426.0,0.11971830985915492
+Full pool 426,Clinical data modalities (nonexclusive),Thermal imaging,1.0,426.0,0.002347417840375587
+Full pool 426,Clinical data modalities (nonexclusive),Ultrasound,52.0,426.0,0.12206572769953052
+Included: generative only,algorithm,3D modeling & XR,1.0,148.0,0.006756756756756757
+Included: generative only,algorithm,Diffusions/GANs,39.0,148.0,0.2635135135135135
+Included: generative only,algorithm,Foundational model,4.0,148.0,0.02702702702702703
+Included: generative only,algorithm,Large Language Model (LLM),66.0,148.0,0.44594594594594594
+Included: generative only,algorithm,RAG & Agentic Systems,17.0,148.0,0.11486486486486487
+Included: generative only,algorithm,Vision-Language-Model (VLM),21.0,148.0,0.14189189189189189
+Included: generative only,training,Inference-only / prompting,77.0,148.0,0.5202702702702703
+Included: generative only,training,Others (semi-/unsupervised; federated),19.0,148.0,0.12837837837837837
+Included: generative only,training,Self-supervised pretraining,3.0,148.0,0.02027027027027027
+Included: generative only,training,Supervised training / fine-tuning,47.0,148.0,0.31756756756756754
+Included: generative only,training,Weakly-supervised learning,2.0,148.0,0.013513513513513514
+Included: generative only,scope_category,G,148.0,148.0,1.0
+Included: generative only,Clinical data modalities (nonexclusive),CT,4.0,148.0,0.02702702702702703
+Included: generative only,Clinical data modalities (nonexclusive),Clinical / guideline text,93.0,148.0,0.6283783783783784
+Included: generative only,Clinical data modalities (nonexclusive),Clinical variables,4.0,148.0,0.02702702702702703
+Included: generative only,Clinical data modalities (nonexclusive),Exterior breast (RGB),5.0,148.0,0.033783783783783786
+Included: generative only,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,4.0,148.0,0.02702702702702703
+Included: generative only,Clinical data modalities (nonexclusive),Histopathology / Pathology,15.0,148.0,0.10135135135135136
+Included: generative only,Clinical data modalities (nonexclusive),MRI,10.0,148.0,0.06756756756756757
+Included: generative only,Clinical data modalities (nonexclusive),Mammogram,16.0,148.0,0.10810810810810811
+Included: generative only,Clinical data modalities (nonexclusive),Ultrasound,14.0,148.0,0.0945945945945946
+Full pool: generative only,algorithm,3D modeling & XR,1.0,301.0,0.0033222591362126247
+Full pool: generative only,algorithm,Diffusions/GANs,67.0,301.0,0.22259136212624583
+Full pool: generative only,algorithm,Foundational model,6.0,301.0,0.019933554817275746
+Full pool: generative only,algorithm,Large Language Model (LLM),149.0,301.0,0.4950166112956811
+Full pool: generative only,algorithm,Other generative model,1.0,301.0,0.0033222591362126247
+Full pool: generative only,algorithm,RAG & Agentic Systems,34.0,301.0,0.11295681063122924
+Full pool: generative only,algorithm,Vision-Language-Model (VLM),43.0,301.0,0.14285714285714285
+Full pool: generative only,training,Inference-only / prompting,177.0,301.0,0.5880398671096345
+Full pool: generative only,training,Others (semi-/unsupervised; federated),30.0,301.0,0.09966777408637874
+Full pool: generative only,training,Self-supervised pretraining,3.0,301.0,0.009966777408637873
+Full pool: generative only,training,Supervised training / fine-tuning,86.0,301.0,0.2857142857142857
+Full pool: generative only,training,Weakly-supervised learning,5.0,301.0,0.016611295681063124
+Full pool: generative only,scope_category,G,301.0,301.0,1.0
+Full pool: generative only,Clinical data modalities (nonexclusive),Breast imaging (modality not separately reported),1.0,301.0,0.0033222591362126247
+Full pool: generative only,Clinical data modalities (nonexclusive),CT,4.0,301.0,0.013289036544850499
+Full pool: generative only,Clinical data modalities (nonexclusive),Clinical / guideline text,190.0,301.0,0.6312292358803987
+Full pool: generative only,Clinical data modalities (nonexclusive),Clinical variables,10.0,301.0,0.03322259136212625
+Full pool: generative only,Clinical data modalities (nonexclusive),Exterior breast (RGB),6.0,301.0,0.019933554817275746
+Full pool: generative only,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,10.0,301.0,0.03322259136212625
+Full pool: generative only,Clinical data modalities (nonexclusive),Histopathology / Pathology,33.0,301.0,0.10963455149501661
+Full pool: generative only,Clinical data modalities (nonexclusive),Impedance cytometry,1.0,301.0,0.0033222591362126247
+Full pool: generative only,Clinical data modalities (nonexclusive),MRI,14.0,301.0,0.046511627906976744
+Full pool: generative only,Clinical data modalities (nonexclusive),Mammogram,31.0,301.0,0.10299003322259136
+Full pool: generative only,Clinical data modalities (nonexclusive),Thermal imaging,1.0,301.0,0.0033222591362126247
+Full pool: generative only,Clinical data modalities (nonexclusive),Ultrasound,25.0,301.0,0.08305647840531562
+Included: generative plus masks,algorithm,3D modeling & XR,1.0,156.0,0.00641025641025641
+Included: generative plus masks,algorithm,Diffusions/GANs,39.0,156.0,0.25
+Included: generative plus masks,algorithm,Foundational model,10.0,156.0,0.0641025641025641
+Included: generative plus masks,algorithm,Large Language Model (LLM),66.0,156.0,0.4230769230769231
+Included: generative plus masks,algorithm,RAG & Agentic Systems,17.0,156.0,0.10897435897435898
+Included: generative plus masks,algorithm,Vision-Language-Model (VLM),23.0,156.0,0.14743589743589744
+Included: generative plus masks,training,Inference-only / prompting,77.0,156.0,0.4935897435897436
+Included: generative plus masks,training,Others (semi-/unsupervised; federated),20.0,156.0,0.1282051282051282
+Included: generative plus masks,training,Self-supervised pretraining,3.0,156.0,0.019230769230769232
+Included: generative plus masks,training,Supervised training / fine-tuning,54.0,156.0,0.34615384615384615
+Included: generative plus masks,training,Weakly-supervised learning,2.0,156.0,0.01282051282051282
+Included: generative plus masks,scope_category,G,148.0,156.0,0.9487179487179487
+Included: generative plus masks,scope_category,M,8.0,156.0,0.05128205128205128
+Included: generative plus masks,Clinical data modalities (nonexclusive),CT,5.0,156.0,0.03205128205128205
+Included: generative plus masks,Clinical data modalities (nonexclusive),Clinical / guideline text,94.0,156.0,0.6025641025641025
+Included: generative plus masks,Clinical data modalities (nonexclusive),Clinical variables,4.0,156.0,0.02564102564102564
+Included: generative plus masks,Clinical data modalities (nonexclusive),Exterior breast (RGB),6.0,156.0,0.038461538461538464
+Included: generative plus masks,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,4.0,156.0,0.02564102564102564
+Included: generative plus masks,Clinical data modalities (nonexclusive),Histopathology / Pathology,16.0,156.0,0.10256410256410256
+Included: generative plus masks,Clinical data modalities (nonexclusive),MRI,11.0,156.0,0.07051282051282051
+Included: generative plus masks,Clinical data modalities (nonexclusive),Mammogram,18.0,156.0,0.11538461538461539
+Included: generative plus masks,Clinical data modalities (nonexclusive),Ultrasound,16.0,156.0,0.10256410256410256
+Full pool: generative plus masks,algorithm,3D modeling & XR,1.0,328.0,0.003048780487804878
+Full pool: generative plus masks,algorithm,Diffusions/GANs,67.0,328.0,0.20426829268292682
+Full pool: generative plus masks,algorithm,Foundational model,29.0,328.0,0.08841463414634146
+Full pool: generative plus masks,algorithm,Large Language Model (LLM),149.0,328.0,0.45426829268292684
+Full pool: generative plus masks,algorithm,Other generative model,1.0,328.0,0.003048780487804878
+Full pool: generative plus masks,algorithm,RAG & Agentic Systems,34.0,328.0,0.10365853658536585
+Full pool: generative plus masks,algorithm,Vision-Language-Model (VLM),47.0,328.0,0.14329268292682926
+Full pool: generative plus masks,training,Inference-only / prompting,178.0,328.0,0.5426829268292683
+Full pool: generative plus masks,training,Others (semi-/unsupervised; federated),34.0,328.0,0.10365853658536585
+Full pool: generative plus masks,training,Self-supervised pretraining,3.0,328.0,0.009146341463414634
+Full pool: generative plus masks,training,Supervised training / fine-tuning,105.0,328.0,0.3201219512195122
+Full pool: generative plus masks,training,Weakly-supervised learning,8.0,328.0,0.024390243902439025
+Full pool: generative plus masks,scope_category,G,301.0,328.0,0.9176829268292683
+Full pool: generative plus masks,scope_category,M,27.0,328.0,0.08231707317073171
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Breast imaging (modality not separately reported),1.0,328.0,0.003048780487804878
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),CT,6.0,328.0,0.018292682926829267
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Clinical / guideline text,191.0,328.0,0.5823170731707317
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Clinical variables,11.0,328.0,0.03353658536585366
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Exterior breast (RGB),7.0,328.0,0.021341463414634148
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,10.0,328.0,0.03048780487804878
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Histopathology / Pathology,36.0,328.0,0.10975609756097561
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Impedance cytometry,1.0,328.0,0.003048780487804878
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),MRI,17.0,328.0,0.051829268292682924
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Mammogram,33.0,328.0,0.10060975609756098
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Thermal imaging,1.0,328.0,0.003048780487804878
+Full pool: generative plus masks,Clinical data modalities (nonexclusive),Ultrasound,42.0,328.0,0.12804878048780488
+Full pool: overlap-family weighted,algorithm,3D modeling & XR,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,algorithm,Diffusions/GANs,66.0,420.0,0.15714285714285714
+Full pool: overlap-family weighted,algorithm,Foundational model,92.0,420.0,0.21904761904761905
+Full pool: overlap-family weighted,algorithm,Large Language Model (LLM),155.5,420.0,0.37023809523809526
+Full pool: overlap-family weighted,algorithm,Other generative model,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,algorithm,RAG & Agentic Systems,33.5,420.0,0.07976190476190476
+Full pool: overlap-family weighted,algorithm,Vision-Language-Model (VLM),71.0,420.0,0.16904761904761906
+Full pool: overlap-family weighted,training,Inference-only / prompting,179.0,420.0,0.4261904761904762
+Full pool: overlap-family weighted,training,Others (semi-/unsupervised; federated),36.0,420.0,0.08571428571428572
+Full pool: overlap-family weighted,training,Self-supervised pretraining,18.0,420.0,0.04285714285714286
+Full pool: overlap-family weighted,training,Supervised training / fine-tuning,159.0,420.0,0.37857142857142856
+Full pool: overlap-family weighted,training,Weakly-supervised learning,28.0,420.0,0.06666666666666667
+Full pool: overlap-family weighted,scope_category,A,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,scope_category,E,96.0,420.0,0.22857142857142856
+Full pool: overlap-family weighted,scope_category,G,296.0,420.0,0.7047619047619048
+Full pool: overlap-family weighted,scope_category,M,27.0,420.0,0.06428571428571428
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Biomedical knowledge graphs / ontology,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Breast imaging (modality not separately reported),1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),CT,7.0,420.0,0.016666666666666666
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Clinical / guideline text,207.0,420.0,0.4928571428571429
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Clinical variables,23.5,420.0,0.055952380952380955
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Exterior breast (RGB),7.0,420.0,0.016666666666666666
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Genomics/Transcriptomics,18.0,420.0,0.04285714285714286
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Histopathology / Pathology,81.0,420.0,0.19285714285714287
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Impedance cytometry,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),MRI,26.0,420.0,0.06190476190476191
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Mammogram,51.0,420.0,0.12142857142857143
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Thermal imaging,1.0,420.0,0.002380952380952381
+Full pool: overlap-family weighted,Clinical data modalities (nonexclusive),Ultrasound,52.0,420.0,0.12380952380952381

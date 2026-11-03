@@ -1,18 +1,19 @@
-characteristic,category,eligible_n,eligible_pct,prioritized_n,prioritized_pct,included_n,included_pct,p_prioritized_vs_rest,p_included_vs_rest
-Model family,Language models,103,46.0,48,52.7,42,60.0,0.028,0.002
-Model family,Vision-language models,42,18.8,14,15.4,12,17.1,0.028,0.002
-Model family,Foundation models,36,16.1,13,14.3,7,10.0,0.028,0.002
-Model family,Diffusion models and GANs,30,13.4,8,8.8,5,7.1,0.028,0.002
-Model family,Other,8,3.6,3,3.3,0,0.0,0.028,0.002
-Model family,Retrieval-augmented and agentic,5,2.2,5,5.5,4,5.7,0.028,0.002
-Data modality,Text only,92,41.1,42,46.2,34,48.6,0.334,0.055
-Data modality,Imaging only,73,32.6,25,27.5,15,21.4,0.334,0.055
-Data modality,Image and text,59,26.3,24,26.4,21,30.0,0.334,0.055
-Modality scope,Unimodal,159,71.0,63,69.2,46,65.7,0.743,0.311
-Modality scope,Multimodal,65,29.0,28,30.8,24,34.3,0.743,0.311
-Workflow phase,Preoperative and treatment planning,200,89.3,78,85.7,59,84.3,0.226,0.162
-Workflow phase,Postoperative and follow-up,24,10.7,13,14.3,11,15.7,0.226,0.162
-Training strategy,Training-based only,115,51.3,37,40.7,24,34.3,0.012,0.001
-Training strategy,In-context learning or inference,109,48.7,54,59.3,46,65.7,0.012,0.001
-Publication year,2025--2026,142,63.4,64,70.3,46,65.7,0.101,0.736
-Publication year,Before 2025,82,36.6,27,29.7,24,34.3,0.101,0.736
+characteristic,category,quality_passed_n,quality_passed_pct,included_n,included_pct,population_scope,classification_basis,quality_passed_denominator,included_denominator
+Model family,Language models,200,48.0,91,45.0,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Model family,Vision-language models,70,16.8,32,15.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Model family,Foundation models,65,15.6,35,17.3,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Model family,Diffusion models and GANs,61,14.6,32,15.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Model family,Retrieval-augmented and agentic,13,3.1,9,4.5,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Model family,Other,8,1.9,3,1.5,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Data modality,Text only,186,44.6,86,42.6,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Data modality,Imaging only,134,32.1,70,34.7,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Data modality,Image and text,97,23.3,46,22.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Modality scope,Unimodal,309,74.1,152,75.2,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Modality scope,Multimodal,108,25.9,50,24.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Workflow phase,Preoperative and treatment planning,366,87.8,166,82.2,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Workflow phase,Postoperative and follow-up,51,12.2,36,17.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Training strategy,In-context learning or inference,225,54.0,100,49.5,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Training strategy,Training-based only,192,46.0,102,50.5,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Publication year,2025--2027,327,78.4,164,81.2,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Publication year,Before 2025,89,21.3,38,18.8,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202
+Publication year,Not recorded in export,1,0.2,0,0.0,Database-search route only; manual-search records excluded,Original database-export categorization; distinct from validated209-study coding,417,202

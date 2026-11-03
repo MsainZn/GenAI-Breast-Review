@@ -1,78 +1,210 @@
 key,title,primary_subdomain,secondary_subdomain,patient_facing,patient_endpoint,personalized,source_controlled,extraction,faithfulness_audited,open_generation,public_data,specialized,benchmarking,external_validation,workflow_proximity,integrated_pipeline,deployed,real_clinical,human_eval,prospective,sample_size
-selvaraj2025automating,Automating the Observer OPTION-5 measure of shared decision making: Assessing validity by comparing large language models to human ratings,SDM,,0,1,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,287
-spitzl2025llm,LLM-powered breast cancer staging from PET/CT reports: a comparative performance study,MDT,,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,111
-liu2025bootstrapping,Bootstrapping BI-RADS classification using large language models and transformers in breast magnetic resonance imaging reports,ID,,0,0,0,1,1,0,0,0,1,1,1,1,1,0,1,0,0,16927
-chen2025structured,Structured Report Generation for Breast Cancer Imaging Based on Large Language Modeling: A Comparative Analysis of GPT-4 and DeepSeek,ID,MDT,0,0,0,1,1,1,0,0,0,1,1,1,1,0,1,1,0,501
-sanli2025interpreting,Interpreting BI-RADS-Free Breast MRI Reports Using a Large Language Model: Automated BI-RADS Classification From Narrative Reports Using ChatGPT,ID,,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,352
-li2025using,Using Open-Source Large Language Models to Identify Access to Germline Genetic Testing in Veterans With Breast Cancer From Unstructured Text,MDT,,0,0,0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,1201
-cheligeer2024validation,Validation of large language models for detecting pathologic complete response in breast cancer using population-based pathology reports,POC,,0,0,0,0,1,0,0,0,1,1,0,1,0,0,1,0,0,351
-hein2025iterative,Iterative refinement and goal articulation to optimize large language models for clinical information extraction,ID,,0,0,0,1,1,1,0,1,0,1,1,1,1,0,1,0,0,2350
-sushil2024comparative,A comparative study of large language model-based zero-shot inference and task-specific supervised classification of breast cancer pathology reports,ID,,0,0,0,1,1,1,0,0,0,1,0,1,0,0,1,0,0,769
-umihanic2025evaluating,Evaluating the Concordance Between ChatGPT and Multidisciplinary Teams in Breast Cancer Treatment Planning: A Study from Bosnia and Herzegovina,SAS,MDT,0,0,1,0,0,1,1,0,0,1,0,1,0,0,1,1,0,91
-ah2025large,Large Language Models as Decision-Making Tools in Oncology: Comparing Artificial Intelligence Suggestions and Expert Recommendations,POC,,0,0,1,0,0,1,1,0,0,1,0,1,0,0,1,1,0,112
-griewing2024proof,"Proof-of-concept study of a small language model chatbot for breast cancer decision support – a transparent, source-controlled, explainable and data-secure approach",SAS,MDT,0,0,1,1,0,1,1,1,1,1,0,1,1,0,0,0,0,100
-nabieva2024chatgpt,ChatGPT’s Agreement with the Recommendations from the 18th St. Gallen International Consensus Conference on the Treatment of Early Breast Cancer,SAS,MDT,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,127
-kim2025end,End-to-end breast cancer radiotherapy planning via LMMs with consistency embedding,POC,,0,0,1,0,0,0,1,1,1,1,1,1,1,0,1,1,0,5674
-pisarcik2025artificial,Artificial Intelligence Language Models to Translate Professional Radiology Mammography Reports Into Plain Language – Impact on Interpretability and Perception by Patients,SDM,,1,1,0,0,0,1,1,0,0,1,0,1,0,0,0,1,1,40
-maroncelli2024probing,Probing clarity: AI-generated simplified breast imaging reports for enhanced patient comprehension powered by ChatGPT-4o,SDM,,1,1,0,0,0,1,1,0,0,0,0,1,0,0,1,1,1,21
-palmarin2025assessing,Assessing the Accuracy and Readability of Large Language Model Guidance for Patients on Breast Cancer Surgery Preparation and Recovery,COM,,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,15
-zhu2025large,Large language model trained on clinical oncology data predicts cancer progression,FUP,,0,0,1,0,1,0,0,0,1,1,1,1,0,0,1,0,0,3402
-ferber2024context,In-context learning enables multimodal large language models to classify cancer pathology images,AXL,,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,0,0,120
-koleilat2025medclip,MedCLIP-SAMv2: Towards universal text-driven medical image segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,943
-cao2025mammovlm,MammoVLM: A generative large vision-language model for mammography-related diagnostic assistance,TPA,,1,0,1,0,0,1,1,0,1,1,1,1,1,0,1,1,0,30495
-chen2025visual,A visual-omics foundation model to bridge histopathology with spatial transcriptomics,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,1007
-zhao2024aligning,Aligning knowledge concepts to whole slide images for precise histopathology image analysis,TPA,,0,0,0,1,0,0,0,1,1,1,0,0,1,0,1,0,0,933
-wang2025pm2,PM2: A new prompting multi-modal model paradigm for few-shot medical image classification,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,400
-rasaee2025grounding,Grounding DINO-US-SAM: Text-Prompted Multi-Organ Segmentation in Ultrasound with LoRA-Tuned Vision–Language Models,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,5000
-gao2025multi,Multi-modal Longitudinal Representation Learning for Predicting Neoadjuvant Therapy Response in Breast Cancer Treatment,TPA,,0,0,1,0,0,0,0,1,1,1,1,1,1,0,1,0,0,1420
-yan2025multi,Multi-Distribution Mammogram Classification: Leveraging Clip for Enhanced Generalization Across Diverse Datasets,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,3000
-ghosh2024mammo,Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,13829
-lee2025benchmarking,Benchmarking pathology foundation models: Adaptation strategies and scenarios,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,5000
-kim2025predicting,Predicting Nottingham grade in breast cancer digital pathology using a foundation model,TPA,,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,0,0,496
-chen10704697,Multi-Organ Foundation Model for Universal Ultrasound Image Segmentation With Task Prompt and Anatomical Prior,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,7039
-miao2024cross,Cross Prompting Consistency with Segment Anything Model for Semi-supervised Medical Image Segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,647
-xu2025segment,A segment anything model-guided and match-based semi-supervised segmentation framework for medical imaging,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,647
-huang2026synergistic,Synergistic perception: Fusing expert knowledge and foundation models for semi-supervised mammogram segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,500
-okolie2025accelerating,Accelerating breast MRI acquisition with generative AI models,TPA,,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,5086
-osorio2024latent,Latent Diffusion Models with Image-Derived Annotations for Enhanced AI-Assisted Cancer Diagnosis in Histopathology,TPA,AXL,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,1,0,10000
-pocevivciute2025out,Out-of-distribution detection in digital pathology: Do foundation models bring the end to reconstruction-based approaches?,AXL,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1000
-boie2025evaluating,Evaluating a Chatbot as a Companion for Patients With Breast Cancer: Collaborative Pilot Study,COM,,1,1,1,1,0,1,1,1,1,0,0,1,1,0,1,1,0,104
-xu2024evaluation,Evaluation of the integration of retrieval-augmented generation in large language model for breast cancer nursing care responses,COM,,1,1,0,1,0,1,1,1,1,1,0,1,1,0,1,1,0,15
-chen2025breast,Breast-CRAG: A Breast Cancer Large Language Model Leveraging Retrieval-Augmented Generation,COM,,1,0,0,1,0,0,1,1,1,1,0,0,1,0,1,0,0,1000
-tayebi2025radiorag,RadioRAG: Online Retrieval-augmented Generation for Radiology Question Answering,ID,,0,0,0,1,0,1,1,1,1,1,0,0,1,0,0,1,0,104
-mohammed2025developing,Developing an Artificial Intelligence Tool for Personalized Breast Cancer Treatment Plans based on the NCCN Guidelines,SAS,,0,0,1,1,0,1,1,1,1,1,0,1,1,0,0,1,0,16
-liu2024medgen,MedGen: An Explainable Multi-Agent Architecture for Clinical Decision Support through Multisource Knowledge Fusion,POC,,0,0,1,1,0,0,1,1,1,0,0,0,1,0,0,0,0,1
-liu2024picoas,"PICOAS: A clinical knowledge linking model for delivering up-to-date, interrelated, and personalized decision support",POC,,0,0,1,1,0,0,1,1,1,1,0,0,1,0,0,1,0,350
-huh2025wholistic,Breast Ultrasound Report Generation using LangChain,ID,,0,0,0,1,0,0,1,1,1,1,0,1,1,0,1,1,0,750
-belligoli2025they,Do They Really Know? Evaluating Large Language Models’ Ability to Reference and Cite Oncology Guidelines,MDT,,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,50
-nakka2025mammo,Mammo-SAE: Interpreting Breast Cancer Concept Learning with Sparse Autoencoders,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,5000
-das2024exposing,Exposing Vulnerabilities in Clinical LLMs Through Data Poisoning Attacks: Case Study in Breast Cancer,POC,,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,26692
-chen2025sam2med3d,SAM2Med3D: Leveraging video foundation models for 3D breast MRI segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,0,0,165
-andras2025artificial,Artificial Intelligence as a Potential Tool for Predicting Surgical Margin Status in Early Breast Cancer Using Mammographic Specimen Images,MAR,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,100
-zheng2025large,Large language models in breast cancer reconstruction: A framework for patient-specific recovery and predictive insights,REC,,0,0,1,0,0,0,1,1,1,1,0,1,1,0,0,0,0,500
-shiraishi2025performance,Performance of Artificial Intelligence Chatbots in Answering Clinical Questions on Japanese Practical Guidelines for Implant-based Breast Reconstruction,REC,,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,1,0,5
-gonzalez2025assessment,Assessment of Appearance-related Questions About Breast Reconstruction Generated by Chat Generative Pre-trained Transformer,REC,SDM,1,1,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,26
-marcaccini2025enhancing,"Enhancing patient education in breast surgery: artificial intelligence-powered guidance for mastopexy, augmentation, reduction, and reconstruction",REC,SDM,1,1,0,0,0,1,1,0,0,0,0,1,0,0,1,1,1,40
-lee2025study,A Study on Breast Cancer Patient Care Using Chatbot and Video Education for Radiation Therapy: A Randomized Controlled Trial,COM,,1,1,0,1,0,0,0,0,1,1,0,1,0,1,1,0,1,145
-chen2024chat,Chat-ePRO: Development and pilot study of an electronic patient-reported outcomes system based on ChatGPT,COM,FUP,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,256
-luo2024automated,Automated Extraction of Patient-Centered Outcomes After Breast Cancer Treatment: An Open-Source Large Language Model–Based Toolkit,COM,FUP,0,1,0,0,1,0,0,0,1,1,1,1,0,0,1,0,0,6373
-miao2025exploring,"Exploring the use of large language models for classification, clinical interpretation, and treatment recommendation in breast tumor patient records",MDT,,0,0,1,0,0,0,1,0,0,1,0,1,0,0,1,1,0,45
-delourme2024leveraging,Leveraging Guideline-Based Clinical Decision Support Systems with Large Language Models: A Case Study with Breast Cancer,MDT,,0,0,1,1,1,0,0,0,0,1,0,1,1,0,1,0,0,230
-griewing2023challenging,Challenging ChatGPT 3.5 in Senology—An Assessment of Concordance with Breast Cancer Tumor Board Decision Making,MDT,SAS,0,0,1,0,0,0,1,0,0,1,0,1,0,0,0,0,0,20
-deng2024evaluation,"Evaluation of large language models in breast cancer clinical scenarios: a comparative analysis based on ChatGPT-3.5, ChatGPT-4.0, and Claude2",POC,COM,0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,1,0,9
 pinto2025towards,Towards utilizing robust radiance fields for 3D reconstruction of breast aesthetics,REC,,0,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,1
-allison2020breast3d,Breast3D: An augmented reality system for breast CT and MRI,SAS,MDT,0,0,0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,1
-montenegro2024disentangled,A disentangled approach to predict the aesthetic outcomes of breast cancer treatment,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,7666
-santos2025anatomically,Anatomically and clinically informed deep generative model for breast surgery outcome prediction,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,1038
 chen2024conditional,Conditional probabilistic diffusion model driven synthetic radiogenomic applications in breast cancer,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,754
-raheem2025fame,FAME: A privacy-preserving dual-stage deep learning framework for breast ultrasound imaging using federated transfer and synthetic learning,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,1193
-ling2025comprehensive,Comprehensive Benchmark Dataset for Pathological Lymph Node Metastasis in Breast Cancer Sections,AXL,,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,1350
-lee2025natural,"Natural language processing for local, regional, and distant breast cancer relapse identification in pathology reports",FUP,,0,0,0,0,1,0,0,0,1,0,0,1,0,0,1,0,0,993
-choi2023developing,Developing prompts from large language model for extracting clinical information from pathology and ultrasound reports in breast cancer,ID,POC,0,0,0,1,1,0,0,0,0,1,0,1,1,0,1,0,0,2931
-oh2024llm,LLM-driven multimodal target volume contouring in radiation oncology,POC,,0,0,1,0,0,0,0,0,1,1,1,1,1,0,1,1,0,1391
+zolfagharnasab2025towards,Towards Robust Breast Segmentation: Leveraging Depth Awareness and Convexity Optimization For Tackling Data Scarcity,REC,,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,0,36
+montenegro2025conditional,Conditional Generative Adversarial Network for Predicting the Aesthetic Outcomes of Breast Cancer Treatment,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,150
+ferreira2025towards,Predicting Aesthetic Outcomes of Breast Cancer Surgery: A Robust and Explainable Image Retrieval Approach,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,
+ling2025comprehensive,Comprehensive Benchmark Dataset for Pathological Lymph Node Metastasis in Breast Cancer Sections,AXL,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1350
+burger2023future,Deep learning for predicting future lesion emergence in high-risk breast MRI screening: a feasibility study,FUP,,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,31
+huang2026synergistic,Synergistic perception: Fusing expert knowledge and foundation models for semi-supervised mammogram segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,30
+selvaraj2025automating,Automating the Observer OPTION-5 measure of shared decision making: Assessing validity by comparing large language models to human ratings,SDM,,0,1,0,1,0,0,0,0,0,1,0,1,0,0,1,1,0,247
+boehm2025multimodal,Multimodal histopathologic models stratify hormone receptor-positive early breast cancer,TPA,POC,0,0,1,0,0,0,0,0,1,1,1,0,1,0,1,0,0,2056
+lakhlani2025evaluating,"Evaluating large language models for surgical chart review of second stage implant-based breast reconstruction: a comparative analysis of manual review, GPT-3.5 Turbo, and GPT-4 Turbo",REC,,0,0,0,1,1,0,0,0,0,1,0,1,0,0,1,0,0,101
+yuan2025pancancer,Pancancer outcome prediction via a unified weakly supervised deep learning model,TPA,FUP,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,3316
+koleilat2025medclip,MedCLIP-SAMv2: Towards universal text-driven medical image segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,113
+spitzl2025llm,LLM-powered breast cancer staging from PET/CT reports: a comparative performance study,MDT,,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,111
+zhu2025large,Large language model trained on clinical oncology data predicts cancer progression,FUP,,0,0,0,0,1,0,0,0,1,1,1,1,0,0,1,0,0,200
+kim2025genotype,A genotype-to-drug diffusion model for generation of tailored anti-cancer small molecules,POC,,0,0,1,0,0,0,0,1,1,1,0,0,1,0,0,0,0,15
+zheng2025integrating,Integrating intratumor-peritumor implicit correlation and deep semantic features for ultrasound breast cancer diagnosis,AXL,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,1108
+kim2025predicting,Predicting Nottingham grade in breast cancer digital pathology using a foundation model,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,128
+campanella2025clinical,A clinical benchmark of public self-supervised pathology foundation models,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,400
+liu2025bootstrapping,Bootstrapping BI-RADS classification using large language models and transformers in breast magnetic resonance imaging reports,ID,,0,0,0,1,1,0,0,0,1,1,1,1,1,0,1,0,0,7419
+chen2025sam2med3d,SAM2Med3D: Leveraging video foundation models for 3D breast MRI segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,55
+li2025ultrasound,Ultrasound report generation with fuzzy knowledge and multi-modal large language model,ID,,0,0,0,1,0,0,1,1,1,1,1,1,1,0,1,0,0,424
+kim2025end,End-to-end breast cancer radiotherapy planning via LMMs with consistency embedding,POC,,0,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0,202
+garciabarragan2024gpt,GPT for medical entity recognition in Spanish,ID,,0,0,0,1,1,0,0,0,0,1,0,1,0,0,1,0,0,545
+umihanic2025evaluating,Evaluating the Concordance Between ChatGPT and Multidisciplinary Teams in Breast Cancer Treatment Planning: A Study from Bosnia and Herzegovina,SAS,MDT,0,0,1,0,0,0,1,0,0,1,0,1,0,0,1,1,0,91
+wang2025transformer,Transformer-Based HER2 Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,66
+pisarcik2025artificial,Artificial Intelligence Language Models to Translate Professional Radiology Mammography Reports Into Plain Language – Impact on Interpretability and Perception by Patients,SDM,,1,1,0,1,0,1,1,0,0,1,0,1,0,0,0,1,1,40
+byrd2025appropriateness,Appropriateness of acute breast symptom recommendations provided by ChatGPT,SDM,,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,20
+haver2025classifying,"Classifying the clinical significance of common breast pain symptoms using a large language model, ChatGPT (GPT-4)",ID,,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,150
+spuur2024suitability,Suitability of ChatGPT as a Source of Patient Information for Screening Mammography,SDM,,1,1,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,12
+li2025using,Using Open-Source Large Language Models to Identify Access to Germline Genetic Testing in Veterans with Breast Cancer from Unstructured Text,MDT,,0,0,0,1,1,0,0,0,1,1,0,1,1,0,1,0,0,100
+kim2025patientcentered,Patient-Centered Research Through Artificial Intelligence to Identify Priorities in Cancer Care,SDM,,0,0,0,1,1,0,1,0,1,0,0,1,1,0,1,1,0,10665
+cao2025mammovlm,MammoVLM: A generative large vision–language model for mammography-related diagnostic assistance,TPA,SDM,1,0,1,0,0,1,1,0,1,1,1,1,1,0,1,1,0,601
+tariq2025opensource,Open-Source Hybrid Large Language Model Integrated System for Extraction of Breast Cancer Treatment Pathway From Free-Text Clinical Notes,MDT,,0,0,0,1,1,0,0,0,1,1,1,1,1,0,1,0,0,162
+delourme2024leveraging,Leveraging Guideline-Based Clinical Decision Support Systems with Large Language Models: A Case Study with Breast Cancer,MDT,,0,0,1,1,1,0,0,0,1,1,0,1,1,0,1,0,0,30
+xu2025multiple,When multiple instance learning meets foundation models: Advancing histological whole slide image analysis,TPA,,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,0,2384
+logan2025bridging,Bridging Gaps in Cancer Care: Utilizing Large Language Models for Accessible Dietary Recommendations,POC,,1,0,1,0,0,0,1,0,0,1,0,1,0,0,0,1,0,31
+gunes2025evaluating,Evaluating text and visual diagnostic capabilities of large language models on questions related to the Breast Imaging Reporting and Data System Atlas 5th edition,ID,,0,0,1,0,0,0,1,1,0,1,0,1,0,0,1,1,0,100
+ah2025large,Large Language Models as Decision-Making Tools in Oncology: Comparing Artificial Intelligence Suggestions and Expert Recommendations,POC,,0,0,1,0,0,1,1,0,0,1,0,1,0,0,1,1,0,112
+rangarajan2025simulation,Simulation training in mammography with AI-generated images: a multireader study,ID,,0,0,0,0,0,0,0,0,1,1,0,1,0,1,1,1,1,50
+okolie2025accelerating,Accelerating breast MRI acquisition with generative AI models,TPA,,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,100
+gao2025multi,Multi-modal Longitudinal Representation Learning for Predicting Neoadjuvant Therapy Response in Breast Cancer Treatment,TPA,,0,0,1,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+datta2025patienttrial,Patient2Trial: From patient to participant in clinical trials using large language models,MDT,,0,0,1,1,1,0,0,1,1,1,0,1,1,0,0,0,0,37
+pocevivciute2025out,Out-of-distribution detection in digital pathology: Do foundation models bring the end to reconstruction-based approaches?,AXL,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,62
+chen10704697,Multi-Organ Foundation Model for Universal Ultrasound Image Segmentation With Task Prompt and Anatomical Prior,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,232
 park2025generative,Generative artificial intelligence as a source of breast cancer information for patients: Proceed with caution,SDM,,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,20
-vo2024frozen,Frozen Large-Scale Pretrained Vision-Language Models are the Effective Foundational Backbone for Multimodal Breast Cancer Prediction,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,3000
-wang2024pathology,A pathology foundation model for cancer diagnosis and prognosis prediction,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,60530
-zama2023clinical,Clinical Utility of Breast Ultrasound Images Synthesized by a Generative Adversarial Network,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,1008
-rofena2025lesion,Lesion-Aware Generative Artificial Intelligence for Virtual Contrast-Enhanced Mammography in Breast Cancer,TPA,,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,204
-ccamur2025evaluating,Evaluating Large Language Models for imaging modality selection: Potential to reduce unnecessary contrast agent use and radiation exposure,ID,MDT,0,0,1,0,0,0,0,1,0,1,0,1,0,0,0,0,0,240
+boie2025evaluating,Evaluating a Chatbot as a Companion for Patients With Breast Cancer: Collaborative Pilot Study,COM,,1,1,0,1,0,1,1,1,1,0,0,1,1,0,0,1,0,104
+lee2025natural,"Natural language processing for local, regional, and distant breast cancer relapse identification in pathology reports",FUP,,0,0,0,0,1,0,0,0,1,0,0,1,0,0,1,0,0,
+chen2025structured,Structured Report Generation for Breast Cancer Imaging Based on Large Language Modeling: A Comparative Analysis of GPT-4 and DeepSeek,ID,MDT,0,0,0,1,1,1,0,0,0,1,1,1,1,0,1,1,0,481
+godoy2025hybrid,Hybrid framework for automated generation of mammography radiology reports,ID,,0,0,0,1,0,0,1,0,1,1,0,1,1,0,1,1,0,902
+astrom2025out,Out-of-Distribution Detection in Point-of-Care Ultrasound Breast Imaging Using Variational Autoencoders,ID,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,531
+belligoli2025they,Do They Really Know? Evaluating Large Language Models’ Ability to Reference and Cite Oncology Guidelines,MDT,,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,1,0,50
+coen2025chatbot,Chatbot for the Return of Positive Genetic Screening Results for Hereditary Cancer Syndromes: Prompt Engineering Project,SDM,,1,0,0,1,0,1,1,0,1,0,0,0,1,0,0,1,0,14
+weisman2025development,Development of a GPT-4–Powered Virtual Simulated Patient and Communication Training Platform for Medical Students to Practice Discussing Abnormal Mammogram Results With Patients: Multiphase Study,SDM,,0,1,1,0,0,0,1,0,1,0,0,1,1,0,0,1,1,15
+xu2024evaluation,Evaluation of the integration of retrieval-augmented generation in large language model for breast cancer nursing care responses,COM,,1,1,0,1,0,1,1,1,1,1,0,1,1,0,0,1,0,15
+oh2024llm,LLM-driven multimodal target volume contouring in radiation oncology,POC,,0,0,1,0,0,0,0,0,1,1,1,1,1,0,1,0,0,717
+cheligeer2024validation,Validation of large language models for detecting pathologic complete response in breast cancer using population-based pathology reports,POC,,0,0,0,0,1,0,0,0,1,1,0,1,0,0,1,0,0,351
+gnanaolivu2024using,Using AI-predicted protein structures as a reference to predict loss-of-function activity in tumor suppressor breast cancer genes,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,2813
+liu2024harnessing,Harnessing Large Language Models for Structured Reporting in Breast Ultrasound: A Comparative Study of Open AI (GPT-4.0) and Microsoft Bing (GPT-4),ID,,0,0,1,1,1,1,1,0,0,1,0,1,0,0,1,1,0,100
+chen2024burextractllama,BURExtract-Llama: An LLM for Clinical Concept Extraction in Breast Ultrasound Reports,ID,,0,0,0,1,1,0,0,0,1,1,0,1,0,0,1,0,0,120
+wang2024pathology,A pathology foundation model for cancer diagnosis and prognosis prediction,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1893
+griewing2024proof,"Proof-of-concept study of a small language model chatbot for breast cancer decision support – a transparent, source-controlled, explainable and data-secure approach",SAS,MDT,0,0,1,1,0,1,1,1,1,1,0,1,1,0,0,1,0,20
+sushil2024comparative,A comparative study of large language model-based zero-shot inference and task-specific supervised classification of breast cancer pathology reports,ID,,0,0,0,1,1,1,0,0,0,1,0,1,0,0,1,1,0,100
+seth2024perforator,Perforator Selection with Computed Tomography Angiography for Unilateral Breast Reconstruction: A Clinical Multicentre Analysis,REC,,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,1,0,10
+thawinwisan2024comparing,Comparing Patient Perception and Physician's Records: Generative AI Performance Evaluation,COM,,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,121
+luo2024automated,Automated Extraction of Patient-Centered Outcomes After Breast Cancer Treatment: An Open-Source Large Language Model–Based Toolkit,COM,FUP,0,1,0,1,1,1,0,0,1,1,1,1,0,0,1,1,0,2449
+abirafeh2024utility,Utility and Comparative Performance of Current Artificial Intelligence Large Language Models as Postoperative Medical Support Chatbots in Aesthetic Surgery,COM,,1,0,1,0,0,0,1,0,0,1,0,1,0,0,0,1,0,22
+osorio2024latent,Latent Diffusion Models with Image-Derived Annotations for Enhanced AI-Assisted Cancer Diagnosis in Histopathology,TPA,AXL,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,1,0,57486
+chen2024chat,Chat-ePRO: Development and pilot study of an electronic patient-reported outcomes system based on ChatGPT,COM,FUP,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,10
+moll2024role,The role of artificial intelligence in informed patient consent for radiotherapy treatments—a case report,SDM,,1,1,1,0,0,1,1,0,0,0,0,1,0,1,1,1,1,1
+yu2024identifying,"Identifying social determinants of health from clinical narratives: A study of performance, documentation ratio, and potential bias",COM,,0,0,0,0,1,0,0,0,1,1,1,1,1,0,1,0,0,126
+cozzi2024birads,"BI-RADS Category Assignments by GPT-3.5, GPT-4, and Google Bard: A Multilanguage Study",ID,,0,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,2400
+wang2024medtimeline,Wonder at Chemotimelines 2024: MedTimeline: An End-to-End NLP System for Timeline Extraction from Clinical Narratives,POC,,0,0,0,1,1,0,0,1,1,1,0,1,1,0,1,0,0,
+lilli2024llamamts,LlamaMTS: Optimizing Metastasis Detection with Llama Instruction Tuning and BERT-Based Ensemble in Italian Clinical Reports,FUP,,0,0,0,0,1,0,0,0,1,1,0,1,1,0,1,0,0,168
+lee2024automated,Automated Identification of Breast Cancer Relapse in Computed Tomography Reports Using Natural Language Processing,FUP,,0,0,0,1,1,0,0,0,1,0,0,1,0,0,1,0,0,887
+yao2024overview,Overview of the 2024 Shared Task on Chemotherapy Treatment Timeline Extraction,POC,,0,0,0,1,1,0,0,1,1,1,0,1,1,0,1,0,0,35
+ghosh2024mammo,Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,
+piao2024assessing,Assessing the performance of large language models (LLMs) in answering medical questions regarding breast cancer in the Chinese context,SDM,,1,0,0,0,0,1,1,0,0,1,0,1,0,0,0,1,0,60
+zama2023clinical,Clinical Utility of Breast Ultrasound Images Synthesized by a Generative Adversarial Network,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,100
+xiong2024mammo,Mammo-SAM: Adapting Foundation Segment Anything Model for Automatic Breast Mass Segmentation in Whole Mammograms,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,505
+das2024exposing,Exposing Vulnerabilities in Clinical LLMs Through Data Poisoning Attacks: Case Study in Breast Cancer,POC,,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,44
+chen2024narrative,Narrative Feature or Structured Feature? A Study of Large Language Models to Identify Cancer Patients at Risk of Heart Failure,FUP,,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,903
+saturno2023generative,Generative artificial intelligence fails to provide sufficiently accurate recommendations when compared to established breast reconstruction surgery guidelines,REC,,1,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,32
+ivezic2025cytofm,CytoFM: The First Cytology Foundation Model,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,100
+jang2024dcube,D-Cube: Exploiting Hyper-Features of Diffusion Model for Robust Medical Classification,AXL,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,27
+kim2024virtual,ChatGPT Virtual Assistant for Breast Reconstruction: Assessing Preferences for a Traditional Chatbot versus a Human AI VideoBot,REC,,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,396
+buetasarcas2024mitigating,Mitigating annotation shift in cancer classification using single-image generative models,ID,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,344
+zhang2025unsupervised,Unsupervised Generative Approach for Anomaly Detection to Enhance the Quality of Unseen Medical Datasets,ID,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,457
+szafranowska2022sharing,Sharing generative models instead of private data: a simulation study on mammography patch classification,ID,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,
+chao2025exploratory,"Exploratory multi-cohort, multi-reader study on the clinical utility of a deep learning model for transforming cryosectioned to formalin-fixed, paraffin-embedded (FFPE) images in breast lesion diagnosis",MAR,ID,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,1,0,132
+zhou2021machine,A machine and human reader study on AI diagnosis model safety under attacks of adversarial images,ID,,0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,1,0,438
+wong2025aidriven,AI-driven MRI biomarker for triple-class HER2 expression classification in breast cancer: a large-scale multicenter study,TPA,,0,0,1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1266
+shamai2026recurrence,"Deep learning on histopathological images to predict breast cancer recurrence risk and chemotherapy benefit: a multicentre, model development and validation study",POC,,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,2407
+neidlinger2026benchmarking,Benchmarking foundation models as feature extractors for weakly supervised computational pathology,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,
+rofena2026augmented,Augmented Intelligence for Multimodal Virtual Biopsy in Breast Cancer Using Generative Artificial Intelligence,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,
+huang2026versamammo,A Versatile Foundation Model for AI-enabled Mammogram Interpretation,ID,,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,1,0,500
+kaczmarzyk2026interpretable,Towards interpretable prediction of recurrence risk in breast cancer using pathology foundation models,TPA,POC,0,0,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1460
+gu2025registration,Are Vision Foundation Models Ready for Out-of-the-Box Medical Image Registration?,TPA,,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,200
+banerjee2026benchmarking,Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,179
+germani2026bias,Bias and Generalizability of Foundation Models across Datasets in Breast Mammography,ID,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,
+schirris2025ectil,Label-efficient computational tumour infiltrating lymphocyte assessment in breast cancer (ECTIL): multicentre validation in 2340 patients with breast cancer,TPA,,0,0,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,2340
+yu2026foundation,A foundation generative model for breast ultrasound image analysis,TPA,AXL,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,1,0,
+witowski2026multimodal,Multi-modal AI for comprehensive breast cancer prognostication,POC,FUP,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,3502
+abbasianardakani2026ultrasound,"Ultrasound-based detection and malignancy prediction of breast lesions eligible for biopsy: A multi-center clinical-scenario study using nomograms, large language models, and radiologist evaluation",ID,,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,0,518
+palepu2025exploring,Exploring Large Language Models for Specialist-level Oncology Care,MDT,,0,0,1,1,0,0,1,1,1,1,0,1,1,0,0,1,0,60
+huh2025wholistic,Breast Ultrasound Report Generation using LangChain,ID,,0,0,0,1,0,1,1,1,1,1,0,1,1,0,1,1,0,30
+zhou2025ultraad,UltraAD: Fine-Grained Ultrasound Anomaly Classification via Few-Shot CLIP Adaptation,ID,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,300
+zhou2023cross,A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records,TPA,,0,0,0,1,1,0,0,0,1,1,1,1,0,0,1,0,0,100
+chen2026leveraging,Leveraging pretrained vision-language model for enhanced breast cancer diagnosis with multi-view mammography,ID,,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,0,354
+charoenlap2026diagnostic,Diagnostic Accuracy and Reproducibility of ChatGPT-4o for HER2 Immunohistochemistry Scoring in Equivocal Breast Cancer Cases,TPA,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,81
+nazli2026benchmarking,Benchmarking large language models in breast cancer care: agreement with radiology-led multidisciplinary tumor board decisions,MDT,SAS,0,0,1,0,0,1,1,0,0,1,0,1,0,0,1,1,0,286
+santos2025anatomically,Anatomically and Clinically Informed Deep Generative Model for Breast Surgery Outcome Prediction,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,107
+wei2026blade,BLADE: Breast Lesion Analysis with Domain Expertise for DCE-MRI Diagnosis,ID,,0,0,0,1,0,0,0,1,1,1,1,1,1,0,1,1,0,1100
+park2026small,Can Small Open-Source Language Models With Retrieval-Augmented Generation Match GPT-4 Performance in Breast Cancer Clinical Decision Support?,POC,,0,0,0,1,0,1,1,1,1,1,0,1,1,0,0,1,0,98
+lajmi2026simulation,Simulation-Based Evaluation of a Large Language Model–Enabled Clinical Decision Support Platform in Oncology,MDT,,0,0,0,1,1,1,0,0,1,1,0,1,1,0,0,1,1,26
+zhang2026navigation,A navigation-guided 3D breast ultrasound scanning and reconstruction system for automated multi-lesion spatial localization and diagnosis,SAS,,0,0,1,0,0,0,0,1,1,1,0,1,1,1,1,1,1,43
+chen2026breast,Breast-Rehab: A Postoperative Breast Cancer Rehabilitation Training Assessment System Based on Human Action Recognition,COM,POC,1,1,1,1,0,1,1,0,1,1,0,1,1,1,1,1,1,15
+klockner2026gans,GANs vs. Diffusion Models for Virtual Staining with the HER2match Dataset,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0,5980
+akebli2026domain,"Domain Generalization of Histopathology Foundation Models in Multicenter, Multi-Scanner Cohorts: A Comparative Benchmark",TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,583
+wenckstern2026virtual,The Virtual Tissues foundation model resolves spatial proteomics across scales,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,688
+yang2026dynamicbus,DynamicBUS: restoring temporal dynamics from static ultrasound for improved breast cancer diagnosis,ID,,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,1,0,1519
+pan2026st,St. Gallen International Breast Cancer Consensus-Based Clinical Decision Validation: Concordance Assessment Between Deep Large Language Model Outputs and Global Expert Panel Recommendations,SAS,MDT,0,0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,139
+fernandezromero2026domain,Domain generalisation challenges in breast cancer molecular classification using foundation models: a cross-cohort exploratory study,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,120
+abdellaoui2026using,Using Large Language Models to Automate the Comparison and Integration of Evolving Clinical Practice Guidelines into Clinical Decision Support Systems,MDT,,0,0,0,1,1,0,0,0,1,1,0,1,1,0,0,0,0,36
+zhang2027dual,A dual-branch generative model for enhancing pathological diagnosis using unpaired frozen sections and formalin-fixed and paraffin-embedded images,MAR,,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,1,0,129
+feng2026automated,Automated generation of structured breast ultrasound reports using BreastViT and ChatGPT,ID,,0,0,0,1,0,1,1,0,1,1,1,1,1,0,1,1,0,121
+seah2026language,Can Language Models Identify Side Effects of Breast Cancer Radiation Treatments?,POC,,0,0,1,1,0,0,1,1,0,1,0,1,0,0,0,1,0,21
+kwok2025development,Development of a machine learning model for automatic data extraction from breast cancer pathology reports,TPA,,0,0,0,0,1,0,0,0,1,1,0,1,0,0,1,0,0,181
+hart2026agent,Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study,TPA,,0,0,0,1,1,1,0,0,1,1,0,1,1,0,1,1,0,90
+iesmantas2026prediction,Prediction residuals in spatial transcriptomics reveal microenvironmental heterogeneity in cancer,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,15
+dantone2026analytical,Analytical Validation of Multimodal AI Test Predicting Breast Cancer Recurrence Risk (Ataraxis Breast RISK),POC,FUP,0,0,1,0,0,0,0,0,1,1,1,0,0,0,1,0,0,160
+cheng2026evaluating,Evaluating AI in postoperative rehabilitation of axillary web syndrome after breast cancer surgery: ChatGPT vs DeepSeek,COM,,0,0,1,0,0,1,1,0,0,1,0,1,0,0,0,1,0,5
+schaffer2026mmdc,MMDC-CLIP-F: Vision-language multi-view mammogram density classification with uncertainty assessment,ID,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,1211
+debsarkar2026multi,A multi-expert deep learning framework with LLM-guided arbitration for multimodal histopathology prediction,AXL,,0,0,1,0,0,0,0,1,1,1,0,1,1,0,1,0,0,
+doyle2026enabling,Enabling DCIS subtyping: leveraging foundation models for robust grading and molecular biomarker scoring,TPA,SAS,0,0,0,0,0,0,0,0,1,1,1,0,1,0,1,0,0,1195
+buonaiuto2026analysis,Analysis of Large Language Model Decision Making in Hormone Receptor–Positive/Human Epidermal Growth Factor Receptor 2–Negative Early Breast Cancer,MDT,,0,0,1,0,0,1,1,0,0,1,1,1,0,0,1,1,0,844
+liu2025development,Development of a large language model–based knowledge graph for chemotherapy-induced nausea and vomiting in breast cancer and its implications for nursing,POC,,0,0,0,1,1,1,0,0,1,1,0,1,1,0,0,1,0,
+sriram2026comparing,Comparing the Readability and Content Quality of Online Patient Education Materials and ChatGPT-Generated Patient Education Materials for Breast Cancer Surgery and Reconstruction,SDM,,1,1,0,0,0,0,1,1,0,1,0,1,0,0,0,1,0,60
+dennstadt2025a,A comparative performance analysis of regular expressions and a large language model-based approach to extract the BI-RADS score from radiological reports,ID,,0,0,0,1,1,0,0,0,0,1,1,1,0,0,1,0,0,199
+hwang2026knowledge,Knowledge-distilled diffusion models for improving cone-beam CT image quality with meta-learning under imbalanced data,POC,,0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,19
+zhang2027pressure,Pressure-Tuned Auditor for Sycophancy-Resistant Breast Ultrasound VLM Diagnosis,ID,,0,0,0,1,0,0,0,1,1,1,0,0,1,0,1,0,0,130
+karabuga2026large,Large Language Models as Decision-support Tools for Adjuvant Therapy Planning in Early-stage Hormone Receptor–positive Breast Cancer,POC,SAS,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,1,0,411
+wang2026a,A centralized decision-making support consultation response for fertility preservation in breast cancer patients: benchmark performance of generative large language models in terms of reliability and readability,SDM,,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0,1,0,26
+zhaksylyk2026assessing,Assessing CNNs and LoRA-Fine-Tuned Vision–Language Models for Breast Cancer Histopathology Image Classification,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,82
+ozmen2026comparative,Comparative Evaluation of Artificial Intelligence Large Language Models for Breast Reconstruction Patient Education; [L’évaluation comparative des grands modèles de langage de l’intelligence artificielle pour l’éducation des patientes en vue d’une reconstruction mammaire],REC,,1,0,0,1,0,0,1,0,1,1,0,1,1,0,0,1,0,10
+he2026health,AI Health message intervention: The role of message customization and message source in breast cancer screening among women of color,SDM,,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,1,1,391
+kim2026enhancing,Enhancing Translation of H&E to IHC with Robust Tumor-Infiltrating Lymphocytes Quantification Using Deep Generative Models: A Feasibility Study,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,4
+sikha2026extraction,Extraction of distant recurrence sites for breast cancer patients from free-text clinical notes using large language models,FUP,,0,0,0,1,1,0,0,0,1,1,1,1,1,0,1,0,0,222
+linardos2026evaluating,Evaluating the utility of AI-generated mammography images in breast cancer analysis,ID,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1859
+cohen2026prediction,Prediction of OncotypeDX recurrence score using hematoxylin and eosin-stained whole slide images,TPA,POC,0,0,1,0,0,0,0,0,1,1,1,0,0,0,1,0,0,3500
+shen2026contrastive,Contrastive report and multiparametric dual-region magnetic resonance imaging learning for the preoperative prediction of axillary lymph node metastasis in breast cancer,AXL,,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,804
+huang2026spatially,Spatially guided translation from histology images to transcriptomic profiles using foundation model-driven contrastive learning,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,93
+zhang2026capamoe,CaPaMoE: A clinical-aware pathology mixture-of-experts framework for predicting Neoadjuvant chemotherapy response in breast cancer,TPA,,0,0,1,0,0,0,0,0,1,1,1,0,1,0,1,0,0,1230
+osuala2025simulating,Simulating dynamic tumor contrast enhancement in breast MRI using conditional generative adversarial networks,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,100
+dorfner2026dbt,DBT-DINO: Toward Foundation Model-Based Analysis of Digital Breast Tomosynthesis,ID,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,997
+park2026artificial,Artificial Intelligence-Generated Electronic Medical Record Summarization in Breast Surgical Oncology,MDT,SDM,0,0,0,1,1,1,1,0,1,1,0,1,1,1,1,1,1,62
+petrou2025evaluating,Evaluating GPT-4’s ability to generate informed consent material for genetic testing,SDM,,1,1,0,1,0,1,1,1,1,1,0,1,1,0,0,1,1,13
+filiot2026distilling,Distilling Foundation Models for Robust and Efficient Models in Digital Pathology,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,
+tsujimoto2026virtual,Virtual patient modeling for generative-AI-assisted treatment decision-making in lymphedema care: AI tends to favor more aggressive treatment,POC,,0,0,1,1,0,0,0,1,0,1,0,1,0,0,0,0,0,100
+zhao2027workflow,A workflow-aligned multimodal framework for interpretable breast cancer diagnosis and molecular subtyping,ID,TPA,0,0,0,1,0,0,0,0,1,1,1,0,1,0,1,0,0,196
+trost2026agentic,An agentic framework for autonomous scientific discovery in cancer pathology,TPA,,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,492
+andras2026ai,AI-Powered Predictions of Breast Ductal in Situ Carcinoma Morphology and Surgical Outcomes,MAR,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,29
+khan2026transfer,On the transfer learning behavior of domain-specific vision–language models in screening mammography,ID,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1833
+montestorres2026oncology,Oncology data extraction with large language models from real-world breast cancer electronic health records in Spanish,TPA,,0,0,0,1,1,1,0,0,0,1,0,1,0,0,1,1,0,100
+shah2026integrating,Integrating Generative AI into Nomograms for Breast Cancer Nodal Risk Predictions,AXL,,0,0,1,1,1,0,0,0,0,1,0,1,1,0,1,0,0,20
+meretukov2025deriving,Deriving Real-World Evidence from Non-English Electronic Medical Records in Hormone Receptor-Positive Breast Cancer Using Large Language Models,FUP,,0,0,0,1,1,1,0,0,0,0,0,1,1,0,1,1,0,366
+dogan2026dual,A Dual-Stage Multimodal Alignment Approach for Robust Breast Cancer Diagnosis via Visual–Textual Computing,ID,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,3018
+bedohazi2026deep,Deep-learning-based breast cancer stage prediction from H&E-stained whole-slide images in resource-constrained settings,TPA,MDT,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1324
+goh2025augmenting,Augmenting Large Language Models With National Comprehensive Cancer Network Guidelines for Improved and Standardized Adjuvant Therapy Recommendations in Postoperative Breast Cancer Cases,POC,,0,0,1,1,0,1,1,1,1,1,0,1,1,0,1,1,0,50
+nakano2026separating,"Separating Ranking Signal, Incremental Feature Value, and Evaluation-Induced Optimism in Breast MRI Treatment-Effect Analysis: Foundation Model and Radiomic Representations",POC,,0,0,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,369
+dindelegan2026large,Large Language Models as Decision Support in Breast Cancer Management: A Comparison with Multidisciplinary Team Decision-Making,SAS,MDT,0,0,1,0,0,0,1,0,0,1,0,1,0,0,1,1,0,86
+bernalutrera2026exercise,Evaluation of ChatGPT accuracy and reliability in answering questions about exercise recommendations for breast cancer survivors,FUP,,1,0,0,0,0,1,1,0,0,1,0,1,0,0,0,1,0,14
+vorontsov2026end,End-to-end multimodal pathology foundation model with clinical dialogue,TPA,AXL,0,0,0,1,1,0,1,1,1,1,1,1,1,0,1,0,0,100
+lorenzo2026privacypreserving,Privacy-Preserving Generation of Synthetic Pathology Reports for Information Extraction,TPA,,0,0,0,1,1,1,1,0,1,1,0,1,1,0,1,1,0,377
+carrileromardones2026extracting,Extracting structured data from unstructured breast imaging reports with transformer-based models,TPA,,0,0,0,1,1,1,0,0,1,1,0,1,0,0,1,1,0,70
+kuskun2026how,How successful is GPT-4o in Mammography Reporting?,ID,,0,0,0,1,0,1,1,0,0,0,0,1,0,0,1,1,0,510
+zhu2025benchmark,A Benchmark for Breast Cancer Screening and Diagnosis in Mammogram Visual Question Answering,ID,,0,0,0,1,0,0,0,1,1,1,1,0,0,0,1,0,0,26933
+liang2026interpretable,An interpretable AI system reduces false-positive MRI diagnoses by stratifying high-risk breast lesions,ID,,0,0,0,0,0,0,0,0,1,1,1,1,1,0,1,1,1,805
+zazzetti2025longitudinal,Longitudinal Synthetic Data Generation by Artificial Intelligence to Accelerate Clinical and Translational Research in Breast Cancer,FUP,,0,0,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,209
+chen2026segment,Segment anything in pathology images with natural language,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,968
+wang2026label,From Label-Free Multiphoton Imaging to Pathological Reports: A Vision-Language Breast Cancer Margin Pathological Diagnosis System,MAR,,0,0,0,1,0,1,1,0,1,1,1,1,1,0,1,1,0,26
+shodiev2025privacy,Privacy-Preserving Synthetic Mammograms: A Generative Model Approach to Privacy-Preserving Breast Imaging Datasets,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0,1000
+chang2026breast,Breast Cancer Recurrence Status Assessment in 5 Years Using Multimodal Integrated Learning: A Feasibility Study,FUP,,0,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,323
+arteagaarteaga2026benchmarking,Benchmarking of closed vision-language models for Ki-67 index prediction in breast cancer histopathology images,TPA,,0,0,0,1,0,0,0,1,0,1,0,0,0,0,1,0,0,1102
+luna2026selective,Improved Tumor Segmentation Using Selective Synthetic Augmentation for Enhanced Surgical Planning in Breast MRI,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,65
+damani2026automating,"Automating the segmentation, date extraction, and classification of multi-report PDFs in outside medical records using optical character recognition and generative artificial intelligence",MDT,,0,0,0,1,1,1,0,0,1,0,0,1,1,1,1,1,0,45
+xiang2025mixture,A mixture of experts (MoE) model to improve AI-based computational pathology prediction performance under variable levels of image blur,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,916
+kristjansson2026prompting,Prompting large language models and evaluating inter- and intra-rater agreement for cancer progression assessment from radiology reports,FUP,,0,0,0,1,1,1,0,0,1,1,0,1,0,0,1,1,0,141
+chow2026digital,Digital Registrar: A Schema-First Framework for Multi-Cancer Privacy-Preserving Pathology Abstraction via Local LLMs,TPA,,0,0,0,1,1,0,0,1,1,1,1,1,1,0,1,0,0,75
+kanasaki2026estimation,Estimation of histopathological types from breast MRI findings using a large language model,TPA,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,164
+joseph2026development,Development and Assessment of a Pipeline for Extracting Structured Data From Free-Text Medical Reports Using a Large Language Model,TPA,,0,0,0,1,1,0,0,0,1,1,0,1,1,0,1,0,0,101
+alarifi2026clinical,"Clinical Performance Tradeoffs of ChatGPT-5.2 Thinking (OpenAI) Compared with Radiologist Interpretation in Biopsy-Referred Mammography: Cancer Detection, False Positives, and Laterality",ID,,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,1,0,100
+ali2026anatomically,Anatomically and biochemically guided deep image prior for sodium MRI denoising,TPA,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,5
+dey2026generating,Generating crossmodal gene expression from cancer histopathology improves multimodal AI predictions,MDT,,0,0,1,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+fallah2025virtual,Using Virtual Agents and LLMs to Generate Tailored Health Education Pamphlets,SDM,,1,1,1,1,0,0,1,0,1,1,0,0,0,0,0,1,1,33
+zhang2025diffboost,DiffBoost: Enhancing Medical Image Segmentation via Text-Guided Diffusion Model,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,147
+osuala2025enhancing,Enhancing the Utility of Privacy-Preserving Cancer Classification Using Synthetic Data,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1508
+dai2025performance,"Performance of ChatGPT-4o, Claude 3 Opus, and DeepSeek-R1 in BI-RADS Category 4 Classification and Malignancy Prediction From Mammography Reports: Retrospective Diagnostic Study",ID,,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,1,0,307
+angelico2025ai,AI-assisted sentinel lymph node examination and metastatic detection in breast cancer: the potential of ChatGPT for digital pathology research,AXL,,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,90
+xiao2025diffusion,Diffusion model-based contrast-enhanced CT synthesis for breast cancer radiotherapy: Pursuing contrast-free imaging,POC,,0,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,72
+zabarskyshasha2026pathology,Pathology Made Simple: ChatGPT's Summarization of Pathology Reports,SDM,,1,1,0,1,0,1,1,0,0,0,0,1,0,0,1,1,0,40
+garrucho2025fat,Fat-Suppressed Breast MRI Synthesis for Domain Adaptation in Tumour Segmentation,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,47
+kim2025simulating,Simulating Post-Neoadjuvant Chemotherapy Breast Cancer MRI via Diffusion Model with Prompt Tuning,TPA,,0,0,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,43
+yao2025multimodal,"Multimodal large language models in ultrasound diagnosis of breast masses: a multicenter comparative analysis based on GPT-4o, radiologists, and convolutional neural network (CNN)",ID,,0,0,0,1,0,1,1,0,0,1,0,0,0,0,1,1,0,80
+li2025disentangled,A disentangled generative model for improved drug response prediction in patients via sample synthesis,POC,,0,0,1,0,0,0,0,1,1,1,0,0,1,0,1,0,0,239
+ahmed2025style,Style Transfer as Data Augmentation: Evaluating Unpaired Image-to-Image Translation Models in Mammography,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,10500
+kang2025large,Large Language Model Versus Manual Review for Clinical Data Curation in Breast Cancer: Retrospective Comparative Study,TPA,FUP,0,0,0,1,1,1,0,0,1,1,0,1,1,0,1,1,0,100
+sousa2025swin,Swin Transformer Applied to Breast MRI Super-Resolution in a Cross-Cohort Dataset,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,922
+montenegro2024disentangled,A Disentangled Approach to Predict the Aesthetic Outcomes of Breast Cancer Treatment,SDM,,1,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,0,50

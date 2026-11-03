@@ -1,0 +1,61 @@
+key,title,primary_subdomain,secondary_subdomain,patient_facing,patient_endpoint,personalized,source_controlled,extraction,faithfulness_audited,open_generation,public_data,specialized,benchmarking,external_validation,workflow_proximity,integrated_pipeline,deployed,real_clinical,human_eval,prospective,sample_size
+SRC-0146,Frozen Large-Scale Pretrained Vision-Language Models are the Effective Foundational Backbone for Multimodal Breast Cancer Prediction,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-0040,Large language models enable tumor-type classification and localization of cancers of unknown primary from genomic data,ID,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-1022,Classification of Combined MLO and CC Mammographic Views Using Vision–Language Models,ID,,0,0,1,1,0,0,1,1,1,1,0,0,0,0,1,0,0,
+SRC-0125,A vision–language foundation model for precision oncology,TPA,,0,0,1,1,1,0,1,1,1,1,1,1,1,0,1,0,0,
+SRC-0183,"Reducing Global Breast Cancer Mortality with Early, Low-Cost Diagnosis Using Generative AI and Hybrid DL Architecture",ID,,0,0,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,10
+SRC-0611,"Large language models for breast cancer treatment planning: a blinded real-world evaluation of DeepSeek, ChatGPT, and oncologist recommendations",SAS,POC,0,0,1,1,0,1,1,0,0,1,0,1,0,0,1,1,0,213
+SRC-1048,Diffusion Model-Based Data Augmentation Method for Mammograms,ID,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-0373,Segmentation of Ultrasound Images Using Customized Finetuning Strategies Based on Foundation Model,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,
+SRC-0094,"AI Chatbot for Cancer Patient Support: Development and Evaluation Using Llama 3.1, Mistral 7B, and PHI 3B",SDM,,1,1,1,1,0,1,1,1,1,1,0,1,1,0,0,1,0,24
+SRC-0206,Exploring the potential of AI-powered applications for clinical decision-making in gynecologic oncology,MDT,SAS,0,1,1,1,0,1,1,0,0,1,0,1,0,0,1,1,0,30
+SRC-0014,PM2: A new prompting multi-modal model paradigm for few-shot medical image classification,TPA,,0,0,0,0,0,0,1,1,1,1,0,0,1,0,1,0,0,
+SRC-0016,"Exploring the use of large language models for classification, clinical interpretation, and treatment recommendation in breast tumor patient records",MDT,ID,0,0,1,1,0,1,1,0,0,1,0,1,0,0,1,1,0,45
+SRC-0493,Towards Affordable Tumor Segmentation and Visualization for 3D Breast MRI Using SAM2,TPA,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,1,0,0,279
+SRC-0380,Large language model (ChatGPT) as a support tool for breast tumor board,MDT,SAS,0,0,1,1,1,1,1,0,0,1,0,1,0,0,1,1,0,10
+SRC-0997,EMRs2CSP: Mining Clinical Status Pathway from Electronic Medical Records,MDT,,0,0,1,1,1,0,1,1,1,1,0,1,1,0,1,0,0,120
+SRC-0534,Two-level breast tumor classification with multi-view imaging and pathology-aware large language models: A fuzzy KNN and ensemble learning framework,TPA,,0,0,0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,216
+SRC-0029,Building a unified model for drug synergy analysis powered by large language models,POC,,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,
+SRC-0076,Improving polygenic prediction from whole-genome sequencing data by leveraging predicted epigenomic features,TPA,,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,
+SRC-0883,Machine learning for chemotherapy decision-making in breast cancer using large language model,POC,,0,0,1,1,0,0,1,1,1,1,0,1,1,0,1,1,0,100
+SRC-0391,Developing prompts from large language model for extracting clinical information from pathology and ultrasound reports in breast cancer,ID,,0,0,0,1,1,1,0,0,1,1,0,1,1,0,1,1,0,340
+SRC-0208,Large Language Models as a Consulting Hotline for Patients With Breast Cancer and Specialists in China: Cross-Sectional Questionnaire Study,COM,,1,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,30
+SRC-1011,Artificial Intelligence Chatbot as a Companion for Cancer Patients About Most Common Questions: Analysis of Readability and Quality,COM,,1,1,0,0,0,0,1,1,0,0,0,1,0,0,1,1,0,11
+SRC-0909,Can Large Language Models Predict Breast Cancer Distant Recurrence Risk?,FUP,,0,0,0,1,0,0,0,1,0,1,0,0,0,0,1,0,0,906
+SRC-0835,"Comparative Evaluation of BI-RADS Classification, Clinical Management, and Diagnostic Performance in Breast Ultrasound Reports Using ChatGPT-4o and DeepSeek-V3",ID,,0,0,1,1,1,1,1,0,0,1,0,1,0,0,1,1,0,300
+SRC-0195,Breast-CRAG: A Breast Cancer Large Language Model Leveraging Retrieval-Augmented Generation,COM,,1,0,1,1,0,0,1,1,1,1,1,1,1,0,1,0,0,
+SRC-0233,Utility-based Analysis of Statistical Approaches and Deep Learning Models for Synthetic Data Generation With Focus on Correlation Structures: Algorithm Development and Validation,TPA,,0,0,0,1,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-0345,Automatic detection of contextual laterality in Mammography Reports using Large Language Models,ID,,0,0,0,1,1,0,0,0,1,1,0,1,1,0,1,0,0,377
+SRC-0164,Interpreting BI-RADS-Free Breast MRI Reports Using a Large Language Model: Automated BI-RADS Classification From Narrative Reports Using ChatGPT,ID,,0,0,1,1,1,1,1,0,0,1,0,1,0,0,1,1,0,352
+SRC-0189,Lesion-Aware Generative Artificial Intelligence for Virtual Contrast-Enhanced Mammography in Breast Cancer,TPA,,0,0,0,0,0,0,0,1,1,1,0,1,1,0,1,0,0,
+SRC-0488,G2L:From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Knowledge Distillation,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-0293,The Application of Large Language Models for Radiologic Decision Making,ID,,0,0,1,1,0,0,1,1,0,1,0,1,0,0,0,0,0,
+SRC-1038,Self-supervision enhances instance-based multiple instance learning methods in digital pathology: a benchmark study,TPA,AXL,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-1052,High-Resolution Histopathology Whole Slide Image Generation Using Wavelet Diffusion Model,TPA,,0,0,0,0,0,0,1,1,1,1,0,0,1,0,1,0,0,50
+SRC-0236,Analyzing the precision and readability of a healthcare focused artificial intelligence platform on common questions regarding breast augmentation,SDM,COM,1,1,1,0,0,1,1,1,0,1,0,1,0,0,0,1,0,40
+SRC-0331,Reinforcement Explainability of ChatGPT Prompts by Embedding Breast Cancer Self-Screening Rules into AI Responses,ID,,1,0,1,1,0,0,1,1,1,0,0,1,1,0,0,0,0,50
+SRC-0290,Comparing Diagnostic Accuracy of Radiologists versus GPT-4V and Gemini Pro Vision Using Image Inputs from Diagnosis Please Cases,ID,,0,0,1,1,0,1,1,1,1,1,0,1,1,0,1,1,1,5
+SRC-0087,Evaluating Google Gemini's AI generated responses to questions after breast reconstruction,REC,COM,1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,14
+SRC-0005,LLMs for Question-Answer and Synthetic Data Generation and Evaluation,SDM,,1,0,0,1,0,0,1,0,1,1,0,1,1,0,0,0,0,10
+SRC-0112,Performance of Artificial Intelligence Chatbots in Answering Clinical Questions on Japanese Practical Guidelines for Implant-based Breast Reconstruction,REC,,0,1,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,5
+SRC-0756,MedMask: A Self-supervised Vision Foundation Model for Breast Cancer Detection Using Mammograms,ID,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,
+SRC-0197,Comparative analysis of convolutional neural networks and transformer architectures for breast cancer histopathological image classification,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,82
+SRC-0238,ChatGPT’s Agreement with the Recommendations from the 18th St. Gallen International Consensus Conference on the Treatment of Early Breast Cancer,SAS,POC,0,0,0,1,0,0,0,1,0,1,0,1,0,0,0,1,0,127
+SRC-0286,Evaluating Large Language Model (LLM) Performance on Established Breast Classification Systems,SAS,,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,50
+SRC-0566,Comparative evaluation of ChatGPT and gemini responses to patient-oriented questions on breast cancer,SDM,,1,1,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,40
+SRC-0743,Semiautomated breast ultrasound report generation using multimodal large language models and deep learning,ID,,0,0,0,1,1,0,0,0,1,1,0,1,1,0,1,1,0,60
+SRC-0526,ImmunoFOMO: Are Language Models missing what oncologists see?,MDT,,0,0,0,1,1,0,0,1,1,1,0,0,1,0,0,1,0,188
+SRC-0714,Beyond classical models: LLM-driven survival analysis for breast cancer prognosis using European cancer registry data,FUP,,0,0,1,0,0,0,0,1,1,1,1,0,1,0,1,0,0,183304
+SRC-1039,MV-MLM: Bridging Multi-View Mammography and Language for Breast Cancer Diagnosis and Risk Prediction,ID,MDT,0,0,1,1,1,0,1,1,1,1,0,0,1,0,1,0,0,
+SRC-0241,In-context learning enables multimodal large language models to classify cancer pathology images,AXL,,0,0,1,1,0,0,1,1,1,1,0,0,1,0,1,0,0,60
+SRC-0078,Scientific hypothesis generation by large language models: Laboratory validation in breast cancer treatment,TPA,,0,0,0,1,0,0,1,1,1,1,0,0,1,0,0,0,1,
+SRC-0276,Use of ChatGPT to Assign BI-RADS Assessment Categories to Breast Imaging Reports,ID,,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,1,0,250
+SRC-0145,TuneVLSeg: Prompt Tuning Benchmark for Vision-Language Segmentation Models,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,78
+SRC-0515,RadioRAG: Online Retrieval-augmented Generation for Radiology Question Answering,ID,,0,0,0,1,1,1,1,1,1,1,0,1,1,0,1,1,0,10
+SRC-0347,SEETrials: Leveraging large language models for safety and efficacy extraction in oncology clinical trials,POC,,0,0,0,1,1,1,0,1,1,0,1,1,1,0,0,1,0,
+SRC-0291,Evolution of publicly available large language models for complex decision-making in breast cancer care,MDT,POC,0,0,1,0,0,0,1,1,0,1,0,1,0,0,0,1,0,20
+SRC-0595,Comparative Study of Closed Vision-Language Models for Ki-67 Index Prediction in Breast Cancer Histopathology Images,TPA,,0,0,0,1,0,0,0,1,0,1,0,1,0,0,1,0,0,402
+SRC-0330,Accelerating Complex Disease Treatment Through Network Medicine and GenAI: A Case Study on Drug Repurposing for Breast Cancer,POC,,0,0,0,1,1,0,0,1,1,0,0,0,1,0,0,0,0,
+SRC-0719,Craniocaudal Mammograms Generation Using Image-to-Image Translation Techniques,ID,,0,0,0,0,0,0,1,1,1,1,0,0,1,0,1,1,0,39
+SRC-0091,A segment anything model-guided and match-based semi-supervised segmentation framework for medical imaging,TPA,,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,170
+SRC-0924,The Role of Advanced Language Models in Medical Diagnostics: A Case Study on Breast Cancer Prediction,ID,,0,0,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,

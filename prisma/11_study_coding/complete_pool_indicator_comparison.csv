@@ -1,0 +1,127 @@
+cohort,indicator,count,denominator,proportion,record_count
+Included 209,patient_facing,28.0,209.0,0.1339712918660287,209
+Included 209,patient_endpoint,19.0,209.0,0.09090909090909091,209
+Included 209,personalized,59.0,209.0,0.2822966507177033,209
+Included 209,source_controlled,68.0,209.0,0.3253588516746411,209
+Included 209,extraction,45.0,209.0,0.215311004784689,209
+Included 209,faithfulness_audited,46.0,209.0,0.22009569377990432,209
+Included 209,open_generation,53.0,209.0,0.2535885167464115,209
+Included 209,public_data,93.0,209.0,0.4449760765550239,209
+Included 209,specialized,156.0,209.0,0.7464114832535885,209
+Included 209,benchmarking,188.0,209.0,0.8995215311004785,209
+Included 209,external_validation,75.0,209.0,0.3588516746411483,209
+Included 209,workflow_proximity,108.0,209.0,0.5167464114832536,209
+Included 209,integrated_pipeline,90.0,209.0,0.430622009569378,209
+Included 209,deployed,7.0,209.0,0.03349282296650718,209
+Included 209,real_clinical,173.0,209.0,0.8277511961722488,209
+Included 209,human_eval,87.0,209.0,0.41626794258373206,209
+Included 209,prospective,14.0,209.0,0.06698564593301436,209
+Included 209,joint_clinical_modalities,34.0,209.0,0.16267942583732056,209
+Full pool 426,patient_facing,62.0,426.0,0.14553990610328638,426
+Full pool 426,patient_endpoint,43.0,426.0,0.10093896713615023,426
+Full pool 426,personalized,101.0,426.0,0.23708920187793428,426
+Full pool 426,source_controlled,157.0,426.0,0.3685446009389671,426
+Full pool 426,extraction,80.0,426.0,0.18779342723004694,426
+Full pool 426,faithfulness_audited,105.0,426.0,0.24647887323943662,426
+Full pool 426,open_generation,148.0,426.0,0.3474178403755869,426
+Full pool 426,public_data,254.0,426.0,0.596244131455399,426
+Full pool 426,specialized,308.0,426.0,0.7230046948356808,426
+Full pool 426,benchmarking,387.0,426.0,0.9084507042253521,426
+Full pool 426,external_validation,96.0,426.0,0.22535211267605634,426
+Full pool 426,workflow_proximity,207.0,426.0,0.4859154929577465,426
+Full pool 426,integrated_pipeline,215.0,426.0,0.5046948356807511,426
+Full pool 426,deployed,10.0,426.0,0.023474178403755867,426
+Full pool 426,real_clinical,332.0,426.0,0.7793427230046949,426
+Full pool 426,human_eval,172.0,426.0,0.40375586854460094,426
+Full pool 426,prospective,21.0,426.0,0.04929577464788732,426
+Full pool 426,joint_clinical_modalities,51.0,426.0,0.11971830985915492,426
+Included: generative only,patient_facing,27.0,148.0,0.18243243243243243,148
+Included: generative only,patient_endpoint,19.0,148.0,0.12837837837837837,148
+Included: generative only,personalized,42.0,148.0,0.28378378378378377,148
+Included: generative only,source_controlled,65.0,148.0,0.4391891891891892,148
+Included: generative only,extraction,40.0,148.0,0.2702702702702703,148
+Included: generative only,faithfulness_audited,46.0,148.0,0.3108108108108108,148
+Included: generative only,open_generation,53.0,148.0,0.3581081081081081,148
+Included: generative only,public_data,55.0,148.0,0.3716216216216216,148
+Included: generative only,specialized,96.0,148.0,0.6486486486486487,148
+Included: generative only,benchmarking,130.0,148.0,0.8783783783783784,148
+Included: generative only,external_validation,32.0,148.0,0.21621621621621623,148
+Included: generative only,workflow_proximity,98.0,148.0,0.6621621621621622,148
+Included: generative only,integrated_pipeline,66.0,148.0,0.44594594594594594,148
+Included: generative only,deployed,6.0,148.0,0.04054054054054054,148
+Included: generative only,real_clinical,113.0,148.0,0.7635135135135135,148
+Included: generative only,human_eval,82.0,148.0,0.5540540540540541,148
+Included: generative only,prospective,12.0,148.0,0.08108108108108109,148
+Included: generative only,joint_clinical_modalities,17.0,148.0,0.11486486486486487,148
+Full pool: generative only,patient_facing,60.0,301.0,0.19933554817275748,301
+Full pool: generative only,patient_endpoint,43.0,301.0,0.14285714285714285,301
+Full pool: generative only,personalized,79.0,301.0,0.26245847176079734,301
+Full pool: generative only,source_controlled,150.0,301.0,0.4983388704318937,301
+Full pool: generative only,extraction,71.0,301.0,0.23588039867109634,301
+Full pool: generative only,faithfulness_audited,105.0,301.0,0.3488372093023256,301
+Full pool: generative only,open_generation,146.0,301.0,0.4850498338870432,301
+Full pool: generative only,public_data,163.0,301.0,0.5415282392026578,301
+Full pool: generative only,specialized,184.0,301.0,0.6112956810631229,301
+Full pool: generative only,benchmarking,265.0,301.0,0.8803986710963455,301
+Full pool: generative only,external_validation,40.0,301.0,0.132890365448505,301
+Full pool: generative only,workflow_proximity,192.0,301.0,0.6378737541528239,301
+Full pool: generative only,integrated_pipeline,145.0,301.0,0.48172757475083056,301
+Full pool: generative only,deployed,9.0,301.0,0.029900332225913623,301
+Full pool: generative only,real_clinical,209.0,301.0,0.6943521594684385,301
+Full pool: generative only,human_eval,165.0,301.0,0.5481727574750831,301
+Full pool: generative only,prospective,19.0,301.0,0.06312292358803986,301
+Full pool: generative only,joint_clinical_modalities,23.0,301.0,0.07641196013289037,301
+Included: generative plus masks,patient_facing,27.0,156.0,0.17307692307692307,156
+Included: generative plus masks,patient_endpoint,19.0,156.0,0.12179487179487179,156
+Included: generative plus masks,personalized,44.0,156.0,0.28205128205128205,156
+Included: generative plus masks,source_controlled,65.0,156.0,0.4166666666666667,156
+Included: generative plus masks,extraction,40.0,156.0,0.2564102564102564,156
+Included: generative plus masks,faithfulness_audited,46.0,156.0,0.2948717948717949,156
+Included: generative plus masks,open_generation,53.0,156.0,0.33974358974358976,156
+Included: generative plus masks,public_data,61.0,156.0,0.391025641025641,156
+Included: generative plus masks,specialized,104.0,156.0,0.6666666666666666,156
+Included: generative plus masks,benchmarking,138.0,156.0,0.8846153846153846,156
+Included: generative plus masks,external_validation,39.0,156.0,0.25,156
+Included: generative plus masks,workflow_proximity,100.0,156.0,0.6410256410256411,156
+Included: generative plus masks,integrated_pipeline,72.0,156.0,0.46153846153846156,156
+Included: generative plus masks,deployed,7.0,156.0,0.04487179487179487,156
+Included: generative plus masks,real_clinical,121.0,156.0,0.7756410256410257,156
+Included: generative plus masks,human_eval,83.0,156.0,0.532051282051282,156
+Included: generative plus masks,prospective,13.0,156.0,0.08333333333333333,156
+Included: generative plus masks,joint_clinical_modalities,18.0,156.0,0.11538461538461539,156
+Full pool: generative plus masks,patient_facing,60.0,328.0,0.18292682926829268,328
+Full pool: generative plus masks,patient_endpoint,43.0,328.0,0.13109756097560976,328
+Full pool: generative plus masks,personalized,81.0,328.0,0.24695121951219512,328
+Full pool: generative plus masks,source_controlled,150.0,328.0,0.4573170731707317,328
+Full pool: generative plus masks,extraction,71.0,328.0,0.21646341463414634,328
+Full pool: generative plus masks,faithfulness_audited,105.0,328.0,0.3201219512195122,328
+Full pool: generative plus masks,open_generation,146.0,328.0,0.4451219512195122,328
+Full pool: generative plus masks,public_data,186.0,328.0,0.5670731707317073,328
+Full pool: generative plus masks,specialized,211.0,328.0,0.6432926829268293,328
+Full pool: generative plus masks,benchmarking,292.0,328.0,0.8902439024390244,328
+Full pool: generative plus masks,external_validation,52.0,328.0,0.15853658536585366,328
+Full pool: generative plus masks,workflow_proximity,194.0,328.0,0.5914634146341463,328
+Full pool: generative plus masks,integrated_pipeline,162.0,328.0,0.49390243902439024,328
+Full pool: generative plus masks,deployed,10.0,328.0,0.03048780487804878,328
+Full pool: generative plus masks,real_clinical,236.0,328.0,0.7195121951219512,328
+Full pool: generative plus masks,human_eval,166.0,328.0,0.5060975609756098,328
+Full pool: generative plus masks,prospective,20.0,328.0,0.06097560975609756,328
+Full pool: generative plus masks,joint_clinical_modalities,25.0,328.0,0.07621951219512195,328
+Full pool: overlap-family weighted,patient_facing,60.0,420.0,0.14285714285714285,426
+Full pool: overlap-family weighted,patient_endpoint,43.0,420.0,0.10238095238095238,426
+Full pool: overlap-family weighted,personalized,98.0,420.0,0.23333333333333334,426
+Full pool: overlap-family weighted,source_controlled,154.0,420.0,0.36666666666666664,426
+Full pool: overlap-family weighted,extraction,79.0,420.0,0.1880952380952381,426
+Full pool: overlap-family weighted,faithfulness_audited,104.5,420.0,0.2488095238095238,426
+Full pool: overlap-family weighted,open_generation,146.33333333333334,420.0,0.34841269841269845,426
+Full pool: overlap-family weighted,public_data,251.00000000000003,420.0,0.5976190476190477,426
+Full pool: overlap-family weighted,specialized,304.5,420.0,0.725,426
+Full pool: overlap-family weighted,benchmarking,381.0,420.0,0.9071428571428571,426
+Full pool: overlap-family weighted,external_validation,96.0,420.0,0.22857142857142856,426
+Full pool: overlap-family weighted,workflow_proximity,203.16666666666669,420.0,0.4837301587301588,426
+Full pool: overlap-family weighted,integrated_pipeline,211.83333333333334,420.0,0.5043650793650793,426
+Full pool: overlap-family weighted,deployed,10.0,420.0,0.023809523809523808,426
+Full pool: overlap-family weighted,real_clinical,327.0,420.0,0.7785714285714286,426
+Full pool: overlap-family weighted,human_eval,169.5,420.0,0.4035714285714286,426
+Full pool: overlap-family weighted,prospective,21.0,420.0,0.05,426
+Full pool: overlap-family weighted,joint_clinical_modalities,50.5,420.0,0.12023809523809524,426

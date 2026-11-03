@@ -1,0 +1,14 @@
+stage,database_n,manual_n,total_n,note
+Identified,1834,12,1846,Source representations before consolidation
+Duplicate records removed,778,1,779,767 cross-source representations plus12 individually linked duplicate/version records
+Title screened,1056,0,1056,Database route
+Title excluded,275,0,275,
+Abstract screened,781,0,781,Database route
+Abstract excluded,182,0,182,
+Full-text screened,599,11,610,
+Full-text excluded,125,1,126,
+Methodological quality appraised,474,10,484,
+Methodological quality excluded,57,1,58,
+Qualitative synthesis assessed,417,9,426,
+Qualitative synthesis not selected,215,2,217,
+Included,202,7,209,

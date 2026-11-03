@@ -1,0 +1,19 @@
+phase,dimension,weighted_study_total,score
+Preoperative,Patient-centeredness,139.5,1.536
+Preoperative,Grounding & faithfulness,139.5,2.425
+Preoperative,Data availability,139.5,3.138
+Preoperative,Technical maturity,139.5,3.938
+Preoperative,Workflow integration,139.5,2.41
+Preoperative,Clinical validation,139.5,2.971
+Operative,Patient-centeredness,24.5,1.576
+Operative,Grounding & faithfulness,24.5,2.102
+Operative,Data availability,24.5,2.352
+Operative,Technical maturity,24.5,3.289
+Operative,Workflow integration,24.5,2.714
+Operative,Clinical validation,24.5,2.83
+Postoperative,Patient-centeredness,45.0,1.962
+Postoperative,Grounding & faithfulness,45.0,2.689
+Postoperative,Data availability,45.0,2.254
+Postoperative,Technical maturity,45.0,3.63
+Postoperative,Workflow integration,45.0,3.1
+Postoperative,Clinical validation,45.0,2.728

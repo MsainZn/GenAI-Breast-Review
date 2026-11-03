@@ -1,0 +1,72 @@
+group,category,n,denominator,percentage
+Primary subdomain,REC,7,209,3.35
+Primary subdomain,TPA,68,209,32.54
+Primary subdomain,SDM,20,209,9.57
+Primary subdomain,AXL,8,209,3.83
+Primary subdomain,FUP,12,209,5.74
+Primary subdomain,MDT,14,209,6.7
+Primary subdomain,POC,22,209,10.53
+Primary subdomain,ID,40,209,19.14
+Primary subdomain,SAS,5,209,2.39
+Primary subdomain,COM,9,209,4.31
+Primary subdomain,MAR,4,209,1.91
+Primary phase,Operative,24,209,11.48
+Primary phase,Preoperative,142,209,67.94
+Primary phase,Postoperative,43,209,20.57
+Secondary subdomain,Studies with a secondary assignment,26,209,12.44
+Model family,3D modeling & XR,1,209,0.48
+Model family,Diffusions/GANs,39,209,18.66
+Model family,Foundational model,53,209,25.36
+Model family,Large Language Model (LLM),67,209,32.06
+Model family,Vision-Language-Model (VLM),32,209,15.31
+Model family,RAG & Agentic Systems,17,209,8.13
+Training paradigm,Others (semi-/unsupervised; federated),20,209,9.57
+Training paradigm,Supervised training / fine-tuning,80,209,38.28
+Training paradigm,Weakly-supervised learning,19,209,9.09
+Training paradigm,Inference-only / prompting,80,209,38.28
+Training paradigm,Self-supervised pretraining,10,209,4.78
+Modality (non-exclusive),Exterior breast (RGB),7,209,3.35
+Modality (non-exclusive),MRI,18,209,8.61
+Modality (non-exclusive),Genomics/Transcriptomics,7,209,3.35
+Modality (non-exclusive),Histopathology / Pathology,43,209,20.57
+Modality (non-exclusive),Mammogram,25,209,11.96
+Modality (non-exclusive),Clinical / guideline text,106,209,50.72
+Modality (non-exclusive),Clinical variables,12,209,5.74
+Modality (non-exclusive),Ultrasound,20,209,9.57
+Modality (non-exclusive),CT,6,209,2.87
+Modality scope,Multiple clinical data modalities,34,209,16.27
+Modality scope,One clinical data modality,175,209,83.73
+Evidence indicator,patient_facing,28,209,13.4
+Evidence indicator,patient_endpoint,19,209,9.09
+Evidence indicator,personalized,59,209,28.23
+Evidence indicator,source_controlled,68,209,32.54
+Evidence indicator,extraction,45,209,21.53
+Evidence indicator,faithfulness_audited,46,209,22.01
+Evidence indicator,open_generation,53,209,25.36
+Evidence indicator,public_data,93,209,44.5
+Evidence indicator,specialized,156,209,74.64
+Evidence indicator,benchmarking,188,209,89.95
+Evidence indicator,external_validation,75,209,35.89
+Evidence indicator,workflow_proximity,108,209,51.67
+Evidence indicator,integrated_pipeline,90,209,43.06
+Evidence indicator,deployed,7,209,3.35
+Evidence indicator,real_clinical,173,209,82.78
+Evidence indicator,human_eval,87,209,41.63
+Evidence indicator,prospective,14,209,6.7
+Sample size,Reported evaluated denominator,195,209,93.3
+Sample size,Exact evaluated denominator not established,14,209,6.7
+Appraisal contribution,retain_exploratory,95,209,45.45
+Appraisal contribution,retain_supported,114,209,54.55
+Source,Database searches,202,209,96.65
+Source,Manual search,7,209,3.35
+Publication year,2026,88,209,42.11
+Publication year,2024,36,209,17.22
+Publication year,2025,77,209,36.84
+Publication year,2023,3,209,1.44
+Publication year,2022,1,209,0.48
+Publication year,2021,1,209,0.48
+Publication year,2027,3,209,1.44
+Public resources,Distinct released assets,98,98,100.0
+Public resources by phase (non-exclusive),Preoperative,80,98,81.63
+Public resources by phase (non-exclusive),Operative,20,98,20.41
+Public resources by phase (non-exclusive),Postoperative,23,98,23.47

@@ -1,0 +1,12 @@
+subdomain,clinical_validation,missing_denominator_weight,weighted_study_total,maximum_size_term_increase,clinical_validation_upper_bound
+ID,3.303,2.0,39.5,0.0405,3.344
+TPA,2.984,5.5,63.0,0.0698,3.054
+MDT,2.532,1.0,16.0,0.05,2.582
+SDM,2.643,1.0,21.0,0.0381,2.681
+SAS,3.039,0.0,4.5,0.0,3.039
+MAR,3.488,0.0,3.5,0.0,3.488
+AXL,2.728,1.5,9.5,0.1263,2.854
+REC,2.505,0.0,7.0,0.0,2.505
+POC,2.652,2.0,22.5,0.0711,2.723
+COM,2.619,0.0,7.5,0.0,2.619
+FUP,2.897,1.0,15.0,0.0533,2.95

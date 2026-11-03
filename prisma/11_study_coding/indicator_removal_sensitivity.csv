@@ -1,0 +1,22 @@
+dimension,removed_term,rank_rho,baseline_leader,leader,leader_changed
+Patient-centeredness,patient_facing,0.927,SDM,COM,1
+Patient-centeredness,patient_endpoint,0.991,SDM,SDM,0
+Patient-centeredness,personalized,0.81,SDM,SDM,0
+Grounding & faithfulness,source_controlled,0.909,MDT,FUP,1
+Grounding & faithfulness,extraction,0.964,MDT,MDT,0
+Grounding & faithfulness,faithfulness_audited,0.918,MDT,MDT,0
+Grounding & faithfulness,closed_generation,0.727,MDT,MDT,0
+Data availability,public_data,0.849,TPA,TPA,0
+Data availability,public_dataset_count_norm,0.957,TPA,AXL,1
+Technical maturity,evidence_volume_norm,0.973,TPA,TPA,0
+Technical maturity,specialized,0.9,TPA,TPA,0
+Technical maturity,benchmarking,0.964,TPA,TPA,0
+Technical maturity,external_validation,0.791,TPA,TPA,0
+Workflow integration,workflow_proximity,0.745,COM,MDT,1
+Workflow integration,integrated_pipeline,0.982,COM,COM,0
+Workflow integration,deployed,1.0,COM,COM,0
+Clinical validation,real_clinical,0.582,MAR,MAR,0
+Clinical validation,external_validation,0.873,MAR,SAS,1
+Clinical validation,human_eval,0.855,MAR,ID,1
+Clinical validation,prospective,0.964,MAR,MAR,0
+Clinical validation,sample_size_norm,0.964,MAR,MAR,0
