@@ -3,7 +3,7 @@
 **Authors**: Mohammad Hossein Zolfagharnasab, Felipe Coutinho, Helena Montenegro, Bruno Coelho, Leonardo Ferreira, Eduard-Alexandru Bonci, Helena Vaz Cruz, Helder P. Oliveira, Maria J. Cardoso, Jaime S. Cardoso  
 **Corresponding author**: mohammad.h.zolfagharnasab@inesctec.pt
 
-**Accepted in**: Healthcare Analytics Elsevier Dec 2026 (10.1016/j.health.2026.100519)
+**Accepted in**: Healthcare Analytics Elsevier Dec 2026 ([10.1016/j.health.2026.100519](https://www.sciencedirect.com/science/article/pii/S2772442526000754))
 
 ---
 
